@@ -34,7 +34,9 @@ sections:
     title: "השער"
     title_en: "The Front Page"
     subtitle: "הסיפורים החשובים של הבוקר"
-    feeds: [ynet, walla, haaretz]
+    feeds: [ynet, walla, maariv]
+    signal_feeds: [haaretz]      # כותרות בלבד, לדירוג
+    telegram: [abualiexpress]    # תיבת "מהערוצים"
     max_items: 4                # 3-4 הסיפורים הגדולים בישראל
 
   tech:
@@ -42,7 +44,8 @@ sections:
     title: "המעבדה"
     title_en: "The Lab"
     subtitle: "טכנולוגיה, AI ודאטה"
-    feeds: [geektime, calcalistech, theverge]
+    feeds: [ynet_digital, walla_tech, globes_tech, theverge, bbc_tech, guardian_tech]
+    career_box: true             # תיבת קריירה קטנה
     max_items: 3
 
   economy:
@@ -50,7 +53,8 @@ sections:
     title: "הכלכלן"
     title_en: "The Ledger"
     subtitle: "מה קרה בכלכלה, ומושג אחד ללמוד"
-    feeds: [globes, calcalist, themarker]
+    feeds: [globes, ynet_economy, bbc_business, guardian_business]
+    signal_feeds: [themarker]
     max_items: 3
     explainer: true            # תיבת "מושג היום": Claude מסביר מושג כלכלי שקשור לידיעה
 
@@ -59,7 +63,8 @@ sections:
     title: "היציע"
     title_en: "The Bleachers"
     subtitle: "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל"
-    feeds: [one, sport5, barca_en]
+    feeds: [ynet_sport, one, bbc_football]
+    telegram: [BarcaManiaIL]
     teams: ["ברצלונה", "בית\"ר ירושלים"]
     competitions: ["ליגת האלופות", "ליגת העל", "לה ליגה"]
     max_items: 3
@@ -79,9 +84,10 @@ sections:
   english:
     enabled: true
     title: "English Practice"
-    feeds: [guardian_longread, bbc_future, aeon]
-    level: "B2-C1"
-    vocab_count: 7
+    feeds: [bbc_tech, bbc_business]   # גיבוי; המקור הראשי: Guardian API (טקסט מלא)
+    level: "C1"
+    words: [650, 850]
+    vocab_count: 8
     questions: 3
 
   almanac:                     # מוצג כ"לפני שיוצאים" (Before You Go)

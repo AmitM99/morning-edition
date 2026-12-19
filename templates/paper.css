@@ -1,5 +1,4 @@
-/* Kindle Paperwhite ratio (~3:4), grayscale only. */
-@page { size: 150mm 200mm; margin: 0; }
+/* Kindle Paperwhite ratio (~3:4), grayscale only. Flowing paged layout (WeasyPrint). */
 :root {
   --ink:#111; --muted:#4a4a4a; --soft:#e6e6e6; --paper:#fbfaf6;
   --serif:"FRL","FRL Latin","DejaVu Serif",serif;
@@ -7,14 +6,28 @@
   --en-serif:"Baskerville","FRL Latin",serif;
   --en-display:"Playfair","FRL Latin",serif;
 }
+@page {
+  size: 150mm 200mm; margin: 15mm 10mm 13mm; background: #fbfaf6;
+  @top-right  { font-family:"FRL"; font-weight:900; font-size:9.5pt; vertical-align:bottom; padding-bottom:1.2mm; border-bottom:.6pt solid #111; }
+  @top-center { content:""; border-bottom:.6pt solid #111; }
+  @top-left   { font-family:"Heebo","Heebo Latin"; font-weight:800; font-size:6pt; letter-spacing:.06em; vertical-align:bottom; padding-bottom:1.4mm; border-bottom:.6pt solid #111; }
+  @bottom-right { font-family:"Heebo","Heebo Latin"; font-weight:800; font-size:5.8pt; letter-spacing:.06em; vertical-align:top; padding-top:1.2mm; border-top:.6pt solid #111; }
+  @bottom-center { content:""; border-top:.6pt solid #111; }
+  @bottom-left  { font-family:"Heebo","Heebo Latin"; font-weight:800; font-size:5.8pt; vertical-align:top; padding-top:1.2mm; border-top:.6pt solid #111; }
+}
+@page :first { margin-top: 8mm; @top-right{content:none; border:none} @top-center{content:none; border:none} @top-left{content:none; border:none} }
+@page en {
+  @top-right  { font-family:"Heebo Latin","Heebo"; font-weight:800; font-size:6pt; }
+  @top-left   { font-family:"Playfair"; font-style:italic; font-weight:700; font-size:9.5pt; letter-spacing:0; }
+}
 * { box-sizing:border-box; }
-body { margin:0; background:#d9d6cf; color:var(--ink); font-family:var(--serif); font-size:10.5pt; line-height:1.42; }
-.page { width:150mm; height:200mm; margin:8mm auto; padding:8mm 10mm 13mm; background:var(--paper);
-  position:relative; overflow:hidden; page-break-after:always; box-shadow:0 2px 12px #0003; }
-@media print { body{background:none} .page{margin:0; box-shadow:none} }
+body { margin:0; color:var(--ink); font-family:var(--serif); font-size:10pt; line-height:1.42; }
+section.sec, section.english { break-before: page; }
+section.english { page: en; }
 a { color:inherit; text-decoration:none; }
-p { margin:0 0 1.5mm; }
+p { margin:0 0 1.6mm; text-align:justify; }
 .en { font-family:var(--en-display); font-style:italic; font-weight:700; }
+@media screen { body{background:#d9d6cf} section{background:var(--paper); max-width:150mm; margin:6mm auto; padding:8mm 10mm} }
 
 /* ---------- labels & rules ---------- */
 .label { font-family:var(--label); font-weight:800; font-size:6.5pt; letter-spacing:.08em; }
@@ -159,3 +172,83 @@ blockquote { margin:0; font-family:"FRL"; font-weight:900; font-size:17pt; line-
 .why { font-size:8.8pt; line-height:1.35; border-inline-start:2pt solid var(--ink); padding-inline-start:2mm; margin:1mm 0 1.5mm; color:#222; }
 .why b { font-family:var(--label); font-weight:800; font-size:6.8pt; letter-spacing:.04em; }
 .lead-story .why { font-size:9.4pt; }
+
+
+/* ================= flowing layout (19.12) ================= */
+.cols { columns:2; column-gap:5mm; column-rule:.6pt solid var(--ink); margin-top:2.5mm; }
+.cols .story { padding:0 0 2mm; margin-bottom:2.5mm; border-bottom:.4pt solid #999; }
+.story h3, .upd-group h3 { break-after:avoid; }
+.story h3 { font-family:"FRL"; font-weight:900; font-size:13pt; line-height:1.12; margin:0 0 1.4mm; }
+.story p { font-size:9.8pt; line-height:1.42; orphans:2; widows:2; }
+.cols .src, .front-lead .src { display:block; margin-top:.6mm; }
+.inside-strip { position:static; border-top:none; border-bottom:.6pt solid var(--ink); padding:0 0 1.2mm; margin:-2mm 0 3mm;
+  font-family:var(--label); font-weight:500; font-size:6.8pt; }
+.toc::after { content:" " target-counter(attr(href), page); font-weight:800; }
+.front-lead h2 { font-size:21pt; margin-bottom:2mm; }
+.front-lead .cols p { font-size:10pt; }
+.photo img { max-height:62mm; object-fit:cover; }
+.more-head { font-family:var(--label); font-weight:800; font-size:7pt; letter-spacing:.08em; border-top:2.2pt solid var(--ink); padding-top:1.2mm; margin-top:3mm; }
+.channels ul, .upd-group ul { margin:0; padding-inline-start:4mm; }
+.channels li { font-size:9pt; margin-bottom:1mm; }
+.unver { font-family:var(--label); font-weight:800; font-size:6pt; }
+.sec-title.small { font-size:18pt; }
+
+/* sports */
+.tables { width:100%; border-collapse:collapse; table-layout:fixed; }
+.tables > tbody > tr > td, .tables > tr > td { vertical-align:top; padding:0 0 0 3mm; }
+.tables td:last-child { padding-left:0; }
+.tbl-title { font-family:var(--label); font-weight:800; font-size:7pt; letter-spacing:.06em; margin-bottom:.6mm; }
+.board { font-size:8pt; width:100%; }
+.board th, .board td { padding:.5mm .8mm; text-align:center; }
+.board td.team { text-align:right; font-family:var(--serif); font-weight:500; }
+.board tr.mine td { font-weight:900; background:var(--soft); }
+.board td.pts { font-weight:800; }
+.tbl-src { font-family:var(--label); font-size:5.5pt; color:var(--muted); margin:.8mm 0 1mm; }
+.updates .upd-group { margin-bottom:3mm; }
+.upd-group h3 { font-family:"FRL"; font-weight:900; font-size:12pt; margin:0 0 1mm; border-bottom:1.2pt solid var(--ink); }
+.upd-group li { font-size:9.4pt; margin-bottom:1.2mm; }
+
+/* English */
+.english .sec-head .sec-en { font-family:var(--label); font-style:normal; font-weight:800; font-size:6.5pt; letter-spacing:.06em; max-width:none; }
+.english p { text-align:left; }
+.en-top { width:100%; border-collapse:collapse; border-bottom:2.2pt solid var(--ink); }
+.en-top td { vertical-align:top; padding-bottom:2mm; }
+.en-top td.qrcell { width:24mm; padding-left:4mm; }
+.standfirst { font-family:var(--en-serif); font-style:italic; font-size:10.5pt; line-height:1.35; }
+.why-he { font-family:"FRL"; font-size:8.6pt; color:var(--muted); text-align:right; margin-top:1mm; }
+.en-body p { font-family:var(--en-serif); font-size:9.8pt; line-height:1.5; text-align:justify; hyphens:auto; }
+.en-body b { font-weight:700; }
+.en-body sup { font-family:var(--label); font-size:5.5pt; font-weight:800; }
+.toolkit { break-before:page; }
+.vocab { width:100%; border-collapse:collapse; margin-top:1mm; }
+.vocab td { border-bottom:.4pt solid #999; padding:1mm; vertical-align:top; font-size:8.8pt; }
+.vocab td.n { width:5mm; font-family:var(--label); font-weight:800; font-size:7pt; }
+.vocab td.he { width:38mm; font-family:"FRL"; text-align:right; }
+.vocab .ex { font-style:italic; font-size:8pt; color:#333; }
+.tk-grid { width:100%; table-layout:fixed; border-collapse:separate; margin-top:2mm; }
+.tk-grid td { vertical-align:top; } .tk-grid td.gap { width:3mm; border:none; }
+.pod { font-family:var(--en-display); font-weight:900; font-size:13pt; }
+.english .he { font-family:"FRL"; text-align:right; font-size:8.6pt; }
+.english .note { color:var(--muted); }
+.plain { color:var(--muted); } .better { font-weight:700; }
+.english ol { margin:0; padding-left:4.5mm; font-size:9pt; } .english li { margin-bottom:1.2mm; }
+.ans-note { font-family:var(--label); font-size:6pt; color:var(--muted); margin:1mm 0 0; }
+.answers { margin-top:4mm; border-top:.6pt solid var(--ink); padding-top:1.5mm; font-family:var(--en-serif); font-size:8.4pt; }
+.answers h4 { font-family:var(--label); font-weight:800; font-size:6.5pt; letter-spacing:.08em; margin:0 0 1mm; }
+.answers ol { margin:0; padding-left:4.5mm; }
+
+/* 19.12: CSS columns fragment badly across pages in WeasyPrint -> single column, larger type (Kindle scales the page ~0.71) */
+.cols { columns:auto; column-rule:none; }
+.updates.cols { columns:2; column-gap:5mm; column-rule:.6pt solid var(--ink); }
+.story p, .front-lead .cols p { font-size:11pt; line-height:1.48; }
+.cols .story { padding-bottom:3mm; margin-bottom:3.5mm; }
+.story h3 { font-size:15pt; }
+.en-body p { font-size:10.8pt; line-height:1.52; }
+.channels li, .upd-group li { font-size:10pt; }
+.cols .story { break-inside:auto; }
+.more-head { break-after:avoid; }
+.story h3, .story .tag { break-after:avoid; }
+.box, .upd-group li { break-inside:avoid; }
+.story .tag { display:table; break-after:avoid; }
+.updates.cols { columns:auto; column-rule:none; }
+.vocab td { padding:.7mm 1mm; }

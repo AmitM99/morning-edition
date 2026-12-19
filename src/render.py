@@ -30,6 +30,7 @@ def inline_fonts(css: str) -> str:
 def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
     env.filters["qr"] = qr_data_uri
+    env.filters["paras"] = lambda t: [x.strip() for x in re.split(r"\n\s*\n|\n", t or "") if x.strip()]
     return env
 
 

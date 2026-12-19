@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-19",
+  "weather": {
+    "max": 19,
+    "min": 11,
+    "rain": 20,
+    "code": 1
+  },
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "",
+      "stories": [
+        {
+          "headline": "כותרת דמה מספר 0 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        },
+        {
+          "headline": "כותרת דמה מספר 1 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        },
+        {
+          "headline": "כותרת דמה מספר 2 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        },
+        {
+          "headline": "כותרת דמה מספר 3 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        }
+      ],
+      "channels": [
+        {
+          "text": "פריט דמה מהערוצים.",
+          "channel": "אבו עלי אקספרס",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "stories": [
+        {
+          "headline": "כותרת דמה מספר 0 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        },
+        {
+          "headline": "כותרת דמה מספר 1 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        },
+        {
+          "headline": "כותרת דמה מספר 2 לבדיקת הפריסה",
+          "body": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.\n\nזהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי.",
+          "tag": "בדיקה",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://example.com"
+        }
+      ],
+      "box": {
+        "title": "קריירה",
+        "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי."
+      }
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, בית\"ר",
+      "tables": [
+        {
+          "title": "ליגת העל",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "קבוצה 1",
+              "played": 14,
+              "gd": 3,
+              "pts": 29,
+              "mine": false
+            },
+            {
+              "pos": 2,
+              "team": "קבוצה 2",
+              "played": 14,
+              "gd": 3,
+              "pts": 28,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "קבוצה 3",
+              "played": 14,
+              "gd": 3,
+              "pts": 27,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "קבוצה 4",
+              "played": 14,
+              "gd": 3,
+              "pts": 26,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "קבוצה 5",
+              "played": 14,
+              "gd": 3,
+              "pts": 25,
+              "mine": true
+            },
+            {
+              "pos": 6,
+              "team": "קבוצה 6",
+              "played": 14,
+              "gd": 3,
+              "pts": 24,
+              "mine": false
+            }
+          ]
+        },
+        {
+          "title": "לה ליגה",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "קבוצה 1",
+              "played": 17,
+              "gd": 9,
+              "pts": 47,
+              "mine": true
+            },
+            {
+              "pos": 2,
+              "team": "קבוצה 2",
+              "played": 17,
+              "gd": 9,
+              "pts": 46,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "קבוצה 3",
+              "played": 17,
+              "gd": 9,
+              "pts": 45,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "קבוצה 4",
+              "played": 17,
+              "gd": 9,
+              "pts": 44,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "קבוצה 5",
+              "played": 17,
+              "gd": 9,
+              "pts": 43,
+              "mine": false
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "title": "ברצלונה",
+          "updates": [
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "בארסה מאניה"
+            }
+          ]
+        },
+        {
+          "title": "בית\"ר ירושלים",
+          "updates": [
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "ONE"
+            },
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "ONE"
+            },
+            {
+              "text": "זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט דמה לבדיקת פריסה בלבד ואין בו שום מידע אמיתי. זהו טקסט ד",
+              "source": "ONE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "english": {
+    "title": "Placeholder Title for the English Page",
+    "standfirst": "A placeholder standfirst sentence.",
+    "why_read_he": "משפט דמה.",
+    "topic": "AI",
+    "level": "C1",
+    "minutes": 6,
+    "source": "The Guardian",
+    "url": "https://example.com",
+    "paragraphs_html": [
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more.",
+      "This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more. This is placeholder English text for checking the layout of the practice page, nothing more."
+    ],
+    "vocab": [
+      {
+        "n": 1,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 2,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 3,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 4,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 5,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 6,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 7,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      },
+      {
+        "n": 8,
+        "phrase": "be accountable",
+        "pos": "phrase",
+        "meaning_he": "לשאת באחריות",
+        "example": "Who is accountable for this?"
+      }
+    ],
+    "phrase_of_day": {
+      "phrase": "circle back",
+      "meaning_he": "לחזור לנושא",
+      "example": "Let's circle back.",
+      "note_he": "הערה."
+    },
+    "say_it_better": {
+      "plain": "We can't.",
+      "better": "That's outside our capacity."
+    },
+    "questions": [
+      "Q1?",
+      "Q2?",
+      "Q3?"
+    ],
+    "answers": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "your_turn": "Summarise it."
+  },
+  "almanac": {
+    "word": "leverage",
+    "word_ipa": "/ˈlɛv.ər.ɪdʒ/",
+    "word_meaning": "מינוף",
+    "word_example": "Leverage your network.",
+    "quote": "ציטוט דמה.",
+    "quote_author": "מישהו",
+    "prompt": "שאלת דמה?"
+  },
+  "date_he": "יום שבת, 19 בדצמבר 2026",
+  "number": 1
+}

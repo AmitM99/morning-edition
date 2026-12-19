@@ -18,33 +18,133 @@ HE_DAYS = ["שני", "שלישי", "רביעי", "חמישי", "שישי", "שב
 FIRST_EDITION = dt.date(2026, 12, 19)
 
 
-def build_live(cfg: dict, today: dt.date) -> dict:
+COUNTS = {"front": 4, "tech": 3, "economy": 3, "curious": 3, "sports": 6}
+
+
+def _tables(s: dict) -> list[dict]:
+    """League tables from ONE, trimmed: top rows + the team we follow."""
+    spec = [("ליגת העל", s.get("one_leagues", {}).get("ligat_haal"), 'בית"ר ירושלים', 6),
+            ("לה ליגה", s.get("one_leagues", {}).get("laliga"), "ברצלונה", 5)]
+    out = []
+    for title, lid, mine, top in spec:
+        rows = fetch.fetch_one_table(lid) if lid else []
+        if not rows:
+            continue
+        keep = rows[:top]
+        mine_row = next((r for r in rows if r["team"] == mine), None)
+        if mine_row and mine_row not in keep:
+            keep.append(dict(mine_row, gap=True))
+        for r in keep:
+            r["mine"] = r["team"] == mine
+        out.append({"title": title, "rows": keep})
+    return out
+
+
+def _section(key: str, s: dict, cfg: dict) -> dict | None:
+    from . import compose, telegram
+    feeds, depth, models = cfg["feeds"], cfg["depth"], cfg["models"]
+    raw = fetch.fetch_section(s, feeds)
+    if not raw:
+        print(f"[build] {key}: no items")
+        return None
+    signal = fetch.fetch_section(s, feeds, key="signal_feeds") if s.get("signal_feeds") else []
+    picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"])
+    mat = compose.material(raw, picks, fetch.full_text)
+    base = {"key": key, "title": s["title"], "title_en": s.get("title_en", ""), "subtitle": s["subtitle"],
+            "numbered": s.get("numbered", False)}
+    if s.get("format") == "updates":
+        posts = []
+        for h in s.get("telegram", []):
+            try:
+                posts += telegram.fetch_channel(h, min_chars=40)
+            except Exception as exc:
+                print(f"[build] telegram {h}: {exc}")
+        tables = _tables(s)
+        out = compose.write_sports(s, mat, posts, tables, models["lead"])
+        return {**base, "tables": tables, "groups": [g for g in out.get("groups", []) if g.get("updates")]}
+
+    extra = ""
+    if s.get("explainer"):
+        extra += ('\nבנוסף, מפתח "box": {"title": "מושג היום", "term": מושג כלכלי אחד שקשור לאחת הידיעות, '
+                  '"text": הסבר פשוט ב-3 משפטים עם דוגמה מהידיעה}.')
+    if s.get("career_box"):
+        extra += ('\nבנוסף, מפתח "box": {"title": "קריירה", "text": טיפ מעשי אחד (2–3 משפטים) לסטודנט שמחפש משרה ראשונה '
+                  'בדאטה, מוצר או דיפנס-טק. טיפ כללי, בלי עובדות חדשותיות ובלי שמות חברות}.')
+    if s.get("telegram"):
+        posts = []
+        for h in s["telegram"]:
+            try:
+                posts += telegram.fetch_channel(h, min_chars=80)
+            except Exception as exc:
+                print(f"[build] telegram {h}: {exc}")
+        posts.sort(key=lambda p: p["views"], reverse=True)
+        if posts:
+            tg = "\n".join(f"- ({p['channel']}, {p['views']} צפיות) {p['text'][:350]}" for p in posts[:12])
+            extra += ('\nבנוסף, מפתח "channels": 2–3 דברים גדולים מערוצי הטלגרם שלמטה, כל אחד משפט אחד במילים שלך: '
+                      '[{"text": "", "channel": "שם הערוץ בעברית", "verified": true אם אותו אירוע מופיע גם בכתבות שקיבלת, אחרת false}].'
+                      f'\nטלגרם:\n{tg}')
+    out = compose.write_section(s, mat, depth, models["lead"], extra)
+    stories = out.get("stories", [])
+    images = {src["url"]: src.get("image", "") for st in mat for src in st["sources"]}
+    for st in stories:
+        st["image"] = images.get(st.get("url"), "")
+    if stories and not stories[0]["image"]:  # front photo: any picked source with an image
+        stories[0]["image"] = next((src["image"] for src in mat[0]["sources"] if src.get("image")), "") if mat else ""
+    return {**base, "stories": stories, "box": out.get("box"), "channels": out.get("channels")}
+
+
+def _english(s: dict, cfg: dict) -> dict | None:
     from . import compose
-    client = compose.client()
-    secs, feeds, paper = cfg["sections"], cfg["feeds"], cfg["paper"]
+    pieces = fetch.fetch_guardian()
+    if not pieces:
+        return None
+    e = compose.write_english(s, pieces[:12], cfg["models"]["items"], cfg["models"]["lead"])
+    # number the [[marked]] phrases in order and link them to the vocab list
+    import re
+    from markupsafe import Markup, escape
+    order: dict[str, int] = {}
+    html = []
+    for p in e.get("paragraphs", []):
+        def rep(m):
+            ph = m.group(1)
+            n = order.setdefault(ph.lower(), len(order) + 1)
+            return f"<b>{escape(ph)}</b><sup>{n}</sup>"
+        html.append(Markup(re.sub(r"\[\[(.+?)\]\]", rep, str(escape(p)))))
+    e["paragraphs_html"] = html
+    words = sum(len(p.split()) for p in e.get("paragraphs", []))
+    e["words"], e["minutes"] = words, max(1, round(words / 150))
+    nxt = len(order) + 1
+    for v in e.get("vocab", []):
+        n = order.get(v.get("phrase", "").lower())
+        if n is None:
+            n, nxt = nxt, nxt + 1
+        v["n"] = n
+    e["vocab"] = sorted(e.get("vocab", []), key=lambda v: v["n"])
+    return e
+
+
+def build_live(cfg: dict, today: dt.date) -> dict:
+    from concurrent.futures import ThreadPoolExecutor
+    from . import compose
+    secs, paper = cfg["sections"], cfg["paper"]
     ed = {"sections": [], "english": None, "almanac": None, "weather": None}
+    keys = [k for k, s in secs.items() if s.get("enabled") and k not in ("english", "almanac", "weather")]
 
-    for key, s in secs.items():
-        if not s.get("enabled") or key in ("english", "almanac", "weather"):
-            continue
-        raw = fetch.fetch_section(s, feeds)
-        if not raw:
-            continue
+    def safe(fn, *a):
         try:
-            sec = compose.compose_section(client, key, s, raw, cfg.get("depth"), cfg.get("models"))
-            by_url = {r["url"]: r.get("image", "") for r in raw}
-            if sec.get("lead"):
-                sec["lead"]["image"] = by_url.get(sec["lead"].get("url"), "")
-            ed["sections"].append(sec)
-        except Exception as exc:
-            print(f"[build] section {key} failed: {exc}")
+            return fn(*a)
+        except Exception as exc:  # one failed section must not kill the edition
+            print(f"[build] {fn.__name__}{a[:1]} failed: {exc}")
+            return None
 
-    if secs.get("english", {}).get("enabled"):
-        raw = fetch.fetch_section(secs["english"], feeds)
-        if raw:
-            ed["english"] = compose.compose_english(client, secs["english"], raw)
-    if secs.get("almanac", {}).get("enabled"):
-        ed["almanac"] = compose.compose_almanac(client, today.isoformat())
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        futs = {k: ex.submit(safe, _section, k, secs[k], cfg) for k in keys}
+        f_en = ex.submit(safe, _english, secs["english"], cfg) if secs.get("english", {}).get("enabled") else None
+        f_alm = (ex.submit(safe, compose.compose_almanac, today.isoformat(), cfg["models"]["items"])
+                 if secs.get("almanac", {}).get("enabled") else None)
+        ed["sections"] = [f.result() for f in futs.values() if f.result()]
+        ed["english"] = f_en.result() if f_en else None
+        ed["almanac"] = f_alm.result() if f_alm else None
     if secs.get("weather", {}).get("enabled"):
         ed["weather"] = fetch.fetch_weather(paper["lat"], paper["lon"], paper["timezone"])
     return ed
@@ -76,7 +176,7 @@ def main() -> None:
     ed["number"] = max(1, (today - FIRST_EDITION).days + 1)
 
     # front-page photo, processed for E Ink
-    front = ed["sections"][0].get("lead") if ed.get("sections") else None
+    front = (ed["sections"][0].get("stories") or [None])[0] if ed.get("sections") else None
     if front and front.get("image"):
         src = front["image"] if front["image"].startswith("http") else str(ROOT / front["image"])
         front["image_data"] = images.to_data_uri(src, ratio=0.4)

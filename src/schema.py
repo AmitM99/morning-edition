@@ -59,7 +59,13 @@ def validate(ed: dict) -> list[str]:
         if k not in ed:
             problems.append(f"missing {k}")
     for s in ed.get("sections", []):
-        for it in ([s["lead"]] if s.get("lead") else []) + s.get("items", []):
-            if not it.get("url") or not it.get("source"):
+        for it in s.get("stories") or []:
+            if not it.get("url") or not it.get("sources"):
                 problems.append(f"{s['key']}: story without source/url: {it.get('headline')}")
+            n = len((it.get("body") or "").split())
+            if n < 60:
+                problems.append(f"{s['key']}: short story ({n} words): {it.get('headline')}")
+    e = ed.get("english")
+    if e and e.get("words", 0) < 550:
+        problems.append(f"english: only {e.get('words')} words")
     return problems

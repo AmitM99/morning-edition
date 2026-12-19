@@ -1,12 +1,33 @@
-"""Collect raw material: RSS items and weather. No AI here."""
+"""Collect raw material: RSS items, full article text, Guardian, ONE tables, weather. No AI here.
+
+Every request identifies itself honestly (UA below) and respects robots.txt for article pages.
+"""
 import json
+import os
 import re
+import ssl
+import urllib.parse
 import urllib.request
+import urllib.robotparser
+from functools import lru_cache
 
 import feedparser
 
+try:  # python.org builds on macOS ship without CA certs
+    import certifi
+    os.environ.setdefault("SSL_CERT_FILE", certifi.where())
+    _CTX = ssl.create_default_context(cafile=certifi.where())
+except ImportError:  # pragma: no cover
+    _CTX = ssl.create_default_context()
 
+UA = "MeredTribune/0.2 (personal morning newspaper; one reader)"
 IMG_RE = re.compile(r'<img[^>]+src="([^"]+)"', re.I)
+
+
+def http_get(url: str, timeout: int = 20, headers: dict | None = None) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout, context=_CTX) as r:
+        return r.read()
 
 
 def _image_of(e) -> str:
@@ -22,13 +43,13 @@ def _image_of(e) -> str:
     return m.group(1) if m else ""
 
 
-def fetch_feed(url: str, limit: int = 15) -> list[dict]:
-    parsed = feedparser.parse(url)
+def fetch_feed(url: str, limit: int = 12) -> list[dict]:
+    parsed = feedparser.parse(url, agent=UA)
     out = []
     for e in parsed.entries[:limit]:
         out.append({
             "title": e.get("title", "").strip(),
-            "summary": re.sub(r"<[^>]+>", "", e.get("summary") or "")[:600],
+            "summary": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e.get("summary") or "")).strip()[:500],
             "url": e.get("link", ""),
             "published": e.get("published", ""),
             "image": _image_of(e),
@@ -36,17 +57,102 @@ def fetch_feed(url: str, limit: int = 15) -> list[dict]:
     return out
 
 
-def fetch_section(section_cfg: dict, feeds_cfg: dict) -> list[dict]:
+def fetch_section(section_cfg: dict, feeds_cfg: dict, key: str = "feeds", limit: int = 12) -> list[dict]:
     items = []
-    for key in section_cfg.get("feeds", []):
-        feed = feeds_cfg[key]
+    for fk in section_cfg.get(key, []):
+        feed = feeds_cfg[fk]
         try:
-            for it in fetch_feed(feed["url"]):
+            for it in fetch_feed(feed["url"], limit):
                 it["source"] = feed["name"]
                 items.append(it)
         except Exception as exc:  # one broken feed must not kill the edition
-            print(f"[fetch] {key} failed: {exc}")
+            print(f"[fetch] {fk} failed: {exc}")
+    for i, it in enumerate(items):
+        it["id"] = i
     return items
+
+
+# ---------- full article text ----------
+
+@lru_cache(maxsize=64)
+def _robots(netloc_scheme: str) -> urllib.robotparser.RobotFileParser | None:
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        rp.parse(http_get(f"{netloc_scheme}/robots.txt", timeout=10).decode("utf-8", "ignore").splitlines())
+        return rp
+    except Exception:
+        return None  # no robots.txt reachable: treat as allowed
+
+
+def robots_ok(url: str) -> bool:
+    p = urllib.parse.urlparse(url)
+    rp = _robots(f"{p.scheme}://{p.netloc}")
+    return True if rp is None else rp.can_fetch(UA, url)
+
+
+def full_text(url: str, max_words: int = 1400) -> str:
+    """Main text of an article page, or '' if blocked / not extractable."""
+    if not url or not robots_ok(url):
+        return ""
+    try:
+        import trafilatura
+        html = http_get(url).decode("utf-8", "ignore")
+        text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+    except Exception as exc:
+        print(f"[fetch] text failed {url[:70]}: {exc.__class__.__name__}")
+        return ""
+    words = text.split()
+    return " ".join(words[:max_words]) if len(words) >= 120 else ""
+
+
+# ---------- Guardian Open Platform ----------
+
+def fetch_guardian(days: int = 3, min_words: int = 1100) -> list[dict]:
+    """Recent long pieces (tech, business, science, long read) with full body text."""
+    key = os.getenv("GUARDIAN_API_KEY", "").strip()
+    if not key:
+        print("[fetch] GUARDIAN_API_KEY missing")
+        return []
+    import datetime as dt
+    since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    q = urllib.parse.urlencode({
+        "section": "technology|business|science|news", "from-date": since, "order-by": "newest",
+        "show-fields": "bodyText,wordcount,trailText,thumbnail", "page-size": 50, "api-key": key,
+    })
+    try:
+        res = json.loads(http_get(f"https://content.guardianapis.com/search?{q}"))["response"]["results"]
+    except Exception as exc:
+        print(f"[fetch] guardian failed: {exc.__class__.__name__}")
+        return []
+    out = []
+    for r in res:
+        f = r.get("fields", {})
+        wc = int(f.get("wordcount") or 0)
+        if wc < min_words:
+            continue
+        if r.get("sectionId") == "news" and "the-long-read" not in r.get("id", ""):
+            continue
+        if "/live/" in r.get("id", "") or r.get("type") == "liveblog":
+            continue
+        out.append({"title": r["webTitle"], "url": r["webUrl"], "source": "The Guardian",
+                    "section": r.get("sectionName"), "published": r.get("webPublicationDate", "")[:10],
+                    "words": wc, "trail": re.sub(r"<[^>]+>", "", f.get("trailText", "")),
+                    "text": " ".join(f.get("bodyText", "").split()[:2600])})
+    return out
+
+
+# ---------- ONE league tables (unofficial JSON; robots.txt allows /JSON/) ----------
+
+def fetch_one_table(league_id: int) -> list[dict]:
+    try:
+        d = json.loads(http_get(f"https://www.one.co.il/JSON/v6/League/{league_id}/Standings/"))["Data"]
+        group = d["Tables"][0]["Groups"][0]
+        rows = group.get("Rows") or group.get("Teams") or []
+        return [{"pos": r["Main"].get("Position"), "team": r["Name"]["Main"], "played": r["Main"].get("Matches"),
+                 "pts": r["Main"].get("Points"), "gd": r["Main"].get("GoalDifference")} for r in rows]
+    except Exception as exc:
+        print(f"[fetch] ONE table {league_id} failed: {exc.__class__.__name__}")
+        return []
 
 
 def fetch_weather(lat: float, lon: float, tz: str) -> dict | None:
@@ -57,8 +163,7 @@ def fetch_weather(lat: float, lon: float, tz: str) -> dict | None:
         "&forecast_days=1"
     )
     try:
-        with urllib.request.urlopen(url, timeout=10) as r:
-            d = json.load(r)["daily"]
+        d = json.loads(http_get(url, timeout=10))["daily"]
         return {
             "max": round(d["temperature_2m_max"][0]),
             "min": round(d["temperature_2m_min"][0]),
