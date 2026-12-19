@@ -9,3 +9,4 @@ _site/
 editions/*/material.json
 # layout previews
 editions/*/pages/
+editions/_mock/

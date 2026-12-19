@@ -11,7 +11,7 @@ def main() -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
     SITE.mkdir()
-    days = sorted([d for d in EDITIONS.iterdir() if (d / "edition.html").exists()], reverse=True)
+    days = sorted([d for d in EDITIONS.iterdir() if d.name[:1].isdigit() and (d / "edition.html").exists()], reverse=True)
     if not days:
         (SITE / "index.html").write_text("<p>No edition yet.</p>", encoding="utf-8")
         return

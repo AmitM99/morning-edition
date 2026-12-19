@@ -1,275 +1,538 @@
 {
-  "weather": {
-    "max": 19,
-    "min": 11,
-    "rain": 40,
-    "code": 61
-  },
-  "sections": [
+ "sections": [
+  {
+   "key": "front",
+   "title": "השער",
+   "title_en": "The Front Page",
+   "subtitle": "הסיפורים החשובים של הבוקר",
+   "numbered": false,
+   "stories": [
     {
-      "key": "front",
-      "title": "השער",
-      "title_en": "The Front Page",
-      "subtitle": "הסיפורים החשובים של הבוקר",
-      "lead": {
-        "kicker": "הסיפור של הבוקר",
-        "headline": "כאן תופיע הכותרת הראשית: שתי שורות, חזקה וקצרה",
-        "summary": "זהו טקסט דמה לבדיקת העיצוב בלבד. בריצה אמיתית Claude יבחר את הידיעה החשובה ביותר מתוך מקורות החדשות, ויכתוב תקציר של שלושה עד ארבעה משפטים במילים שלו: מה קרה, למה זה חשוב, ומה צפוי בהמשך.",
-        "source": "דוגמה · ynet",
-        "url": "https://example.com/front",
-        "image": "sample/placeholder_photo.jpg",
-        "image_caption": "תמונה לדוגמה (נוצרה במחשב). בריצה אמיתית: תמונת הכתבה מה-RSS, בגווני אפור"
-      },
-      "items": [
-        {
-          "headline": "ידיעה שנייה בחשיבותה מחדשות היום",
-          "summary": "תקציר דמה של שניים-שלושה משפטים, כדי לבדוק איך נראה טור צר עם טקסט עברי ושבירת שורות.",
-          "source": "דוגמה · וואלה",
-          "url": "https://example.com/1"
-        },
-        {
-          "headline": "ידיעה שלישית: כותרת קצת יותר ארוכה מהרגיל",
-          "summary": "עוד תקציר דמה. כאן תופיע ידיעה מתחום אחר כדי שהשער ירגיש מגוון.",
-          "source": "דוגמה · הארץ",
-          "url": "https://example.com/2"
-        },
-        {
-          "headline": "ידיעה רביעית בשער",
-          "summary": "תקציר דמה קצר לבדיקת יישור הטורים בתחתית העמוד.",
-          "source": "דוגמה · ynet",
-          "url": "https://example.com/3"
-        }
-      ]
+     "headline": "התרעה ביו\"ש: צה\"ל הגביר כוחות, ההתרעה צומצמה לאזור מוגדר",
+     "body": "ההתרעה על פיגוע ביהודה ושומרון הבוקר (שבת) לא הייתה ממוקדת, ובצה\"ל בחרו שלא לקחת סיכונים. בפיקוד המרכז הועלתה במהלך הלילה רמת הכוננות והכוחות בגזרה תוגברו. לפי ynet, הצבא פתח בפעילות התקפית הכוללת איסוף מודיעין מוגבר באמצעות כטב\"מים ורחפנים, והוקפצו יחידות מובחרות. בצה\"ל מציינים כי הם בקשר שוטף עם גורמי הביטחון ברשויות וביישובים.\n\nynet מקשר את ההחלטה ללקחי 7 באוקטובר. לפי מעריב, גורמים באוגדת יהודה ושומרון מצביעים על מאמצים גוברים של איראן, חיזבאללה ומפקדות חמאס בחו\"ל לקדם פיגועים בזירה. לדבריהם, מגמה זו עומדת מאחורי מעצרם של מאות חשודים בשבועות האחרונים. ביום חמישי הודיעו צה\"ל ושב\"כ על חשיפת תשתית טרור גדולה של חמאס: 25 חשודים נעצרו והוגשו 20 כתבי אישום.\n\nבשטח נחסמו צירים. כוחות צה\"ל חסמו בסוללות עפר את הכביש בין דיר ע'אסנה לא-דיכ, וקב\"טים ורבש\"צים הונחו להגביר דריכות. במועצה המקומית קדומים ביקשו מהתושבים שלא לצאת מהיישוב. בצה\"ל מבהירים כי לא ניתנה הנחיה כללית לתושבים להישאר בבתיהם, ואילו דיווחים פלסטיניים מדברים על סגר נרחב על ערים וכפרים בשומרון. לפנות בוקר נעצרו 12 פלסטינים בפשיטה על ענאתא.\n\nאחרי הערכת מצב של שר הביטחון ליברמן, הרמטכ\"ל זמיר וראש שב\"כ זיני, נמסר כי ההתרעה ממוקדת באזור מתוחם, שם נפרסו כוחות ותוגברו. הפעילות נמשכת, והעורף בשגרה וללא הנחיות מיוחדות. צה\"ל קורא להימנע מפרסומים לא רשמיים.",
+     "tag": "ביטחון",
+     "sources": [
+      "ynet",
+      "מעריב"
+     ],
+     "url": "https://www.ynet.co.il/news/article/rymbfaxb7l",
+     "qr": true,
+     "flag": true,
+     "image": "sample/placeholder_photo.jpg"
     },
     {
-      "key": "tech",
-      "title": "המעבדה",
-      "title_en": "The Lab",
-      "subtitle": "טכנולוגיה, AI ודאטה",
-      "lead": {
-        "tag": "AI",
-        "headline": "הידיעה המרכזית בעולם הבינה המלאכותית תופיע כאן",
-        "summary": "טקסט דמה. כאן Claude יסכם את הידיעה החשובה בטכנולוגיה ויסביר במשפט אחד למה היא רלוונטית למי שעובד עם דאטה ומוצר. התקציר נכתב במילים שלו, והכתבה המלאה זמינה דרך הקוד.",
-        "source": "דוגמה · גיקטיים",
-        "url": "https://example.com/tech"
-      },
-      "items": [
-        {
-          "tag": "סטארט-אפים",
-          "headline": "חברה ישראלית בתחום הדאטה השלימה גיוס",
-          "summary": "תקציר דמה של ידיעה מהאקוסיסטם המקומי.",
-          "source": "דוגמה · כלכליסט טק",
-          "url": "https://example.com/t1"
-        },
-        {
-          "tag": "כלים",
-          "headline": "כלי חדש למפתחים שכדאי להכיר",
-          "summary": "תקציר דמה: מה הכלי עושה ולמי הוא מתאים.",
-          "source": "דוגמה · The Verge",
-          "url": "https://example.com/t2"
-        },
-        {
-          "tag": "מחקר",
-          "headline": "מחקר חדש על מודלי שפה",
-          "summary": "תקציר דמה של ממצא מחקרי בשני משפטים.",
-          "source": "דוגמה · גיקטיים",
-          "url": "https://example.com/t3"
-        },
-        {
-          "tag": "חומרה",
-          "headline": "שבבים, מעבדים ומה שביניהם",
-          "summary": "תקציר דמה נוסף לבדיקת צפיפות העמוד.",
-          "source": "דוגמה · The Verge",
-          "url": "https://example.com/t4"
-        }
-      ]
+     "headline": "וושינגטון מקדמת עסקאות נשק לישראל לפני פגישת איזנקוט וטראמפ",
+     "body": "מחלקת המדינה האמריקאית הודיעה לקונגרס על עסקאות נשק לישראל, כך לפי מסמכים שהגיעו לידי עיתון אמריקאי, כפי שדווח במעריב. בין היתר 40 אלף פצצות במשקל כ-907 ק\"ג ו-20 אלף ראשי קרב חודרי בונקרים בשווי 2.8 מיליארד דולר, חימוש מונחה למטוסי קרב מבואינג בשווי 3.2 מיליארד, וטילי יירוט בשווי מיליארד. ynet מדווח על עסקה בהיקף 7 מיליארד דולר, שמגיעה לפני ביקורו של ראש הממשלה איזנקוט במאר א-לאגו ביום שלישי.\n\nשאהין מתחה ביקורת על קידום העסקאות סמוך לסיום כהונת הקונגרס, וטענה שהמהלך נועד לעקוף עיכובים שהטילה. במחלקת המדינה דחו זאת ואמרו כי הייתה התייעצות מלאה. לקונגרס 15 ימים לחסום את העסקאות, והתקופה צפויה להסתיים זמן קצר לפני שהדמוקרטים יקבלו את השליטה ב-3 בינואר.",
+     "tag": "ארה\"ב",
+     "sources": [
+      "מעריב",
+      "ynet"
+     ],
+     "url": "https://www.maariv.co.il/news/world/article-1400167",
+     "qr": false,
+     "flag": false,
+     "image": ""
     },
     {
-      "key": "economy",
-      "title": "הכלכלן",
-      "title_en": "The Ledger",
-      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
-      "lead": {
-        "tag": "מאקרו",
-        "headline": "הידיעה הכלכלית המרכזית של הבוקר",
-        "summary": "טקסט דמה. Claude יסכם את הידיעה ויסביר אותה בשפה פשוטה, בלי להניח ידע מוקדם. המטרה: ללמוד משהו חדש כל בוקר, לא רק לדעת מה קרה.",
-        "source": "דוגמה · גלובס",
-        "url": "https://example.com/eco"
-      },
-      "items": [
-        {
-          "tag": "שוק ההון",
-          "headline": "ידיעה משוק ההון",
-          "summary": "תקציר דמה של שני משפטים.",
-          "source": "דוגמה · כלכליסט",
-          "url": "https://example.com/e1"
-        },
-        {
-          "tag": "נדל\"ן",
-          "headline": "ידיעה מתחום הדיור",
-          "summary": "תקציר דמה של שני משפטים.",
-          "source": "דוגמה · TheMarker",
-          "url": "https://example.com/e2"
-        },
-        {
-          "tag": "עולם",
-          "headline": "ידיעה מהכלכלה העולמית",
-          "summary": "תקציר דמה של שני משפטים.",
-          "source": "דוגמה · גלובס",
-          "url": "https://example.com/e3"
-        }
-      ],
-      "box": {
-        "title": "מושג היום",
-        "term": "אינפלציה",
-        "text": "טקסט דמה להסבר מושג: עלייה כללית ומתמשכת ברמת המחירים במשק. בריצה אמיתית Claude יבחר מושג שקשור לאחת הידיעות בעמוד ויסביר אותו עם דוגמה מהידיעה."
-      }
+     "headline": "ועדת המעקב דורשת הגנה בינלאומית על האזרחים הערבים",
+     "body": "ועדת המעקב העליונה של הציבור הערבי דורשת הגנה בינלאומית דחופה על האזרחים הערבים בישראל, לנוכח מה שהיא מגדירה כגל של אלימות גזענית נגדם. בישיבת חירום באום אל-פחם אמר יו\"ר הוועדה, ד\"ר ג'מאל זחאלקה, כי \"הגענו למצב של חברה בסכנה\". לפי וואלה, הוחלט לפנות לשגרירויות ולגופים בינלאומיים ולשלוח מכתבים לנשיא המדינה, לראש הממשלה ליועצת המשפטית ולשר לביטחון לאומי.\n\nעוד הוחלט על הפגנות מקומיות ביישובים הערביים לקראת הפגנה ארצית, הקמת מטה חירום בכל יישוב וגוף מתאם ארצי. הוועדה תקים גם גוף לאיגוד תנועות הסטודנטים הערבים. בטור דעה ב-ynet נכתב כי במוצ\"ש בקפלן נשמעו קריאות \"מוות לערבים\", חמישה שוטרים נפצעו ו-30 מפגינים נעצרו.",
+     "tag": "חברה",
+     "sources": [
+      "וואלה",
+      "ynet"
+     ],
+     "url": "https://www.walla.co.il/news/israel/383966668",
+     "qr": false,
+     "flag": false,
+     "image": ""
     },
     {
-      "key": "sports",
-      "title": "היציע",
-      "title_en": "The Bleachers",
-      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
-      "board": [
-        {
-          "team": "ברצלונה",
-          "last": "דוגמה 2:1",
-          "next": "לה ליגה · שבת 21:00"
-        },
-        {
-          "team": "בית\"ר ירושלים",
-          "last": "דוגמה 1:1",
-          "next": "ליגת העל · שני 20:30"
-        },
-        {
-          "team": "ליגת האלופות",
-          "last": "שלב הליגה",
-          "next": "המחזור הבא בינואר"
-        }
-      ],
-      "lead": {
-        "tag": "ברצלונה",
-        "headline": "כותרת ראשית מעולם הספורט תופיע כאן",
-        "summary": "טקסט דמה. Claude יבחר את הסיפור הגדול של הבוקר מתוך הקבוצות והמסגרות שבחרת, ויכתוב תקציר קצר עם ההקשר.",
-        "source": "דוגמה · ONE",
-        "url": "https://example.com/s"
-      },
-      "items": [
-        {
-          "tag": "בית\"ר",
-          "headline": "ידיעה על בית\"ר ירושלים",
-          "summary": "תקציר דמה.",
-          "source": "דוגמה · ספורט 5",
-          "url": "https://example.com/s1"
-        },
-        {
-          "tag": "ליגת העל",
-          "headline": "אירוע מעניין בליגת העל",
-          "summary": "תקציר דמה.",
-          "source": "דוגמה · ONE",
-          "url": "https://example.com/s2"
-        },
-        {
-          "tag": "אירופה",
-          "headline": "ידיעה מליגת האלופות",
-          "summary": "תקציר דמה.",
-          "source": "דוגמה · ONE",
-          "url": "https://example.com/s3"
-        }
-      ]
-    },
-    {
-      "key": "curious",
-      "title": "עוד משהו",
-      "title_en": "Odds & Ends",
-      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
-      "numbered": true,
-      "items": [
-        {
-          "tag": "מדע",
-          "headline": "תגלית מדעית קטנה ומפתיעה",
-          "summary": "תקציר דמה של ידיעה מעניינת מעולם המדע, בשניים-שלושה משפטים.",
-          "source": "דוגמה · מכון דוידסון",
-          "url": "https://example.com/c1"
-        },
-        {
-          "tag": "היסטוריה",
-          "headline": "סיפור היסטורי שלא הכרת",
-          "summary": "תקציר דמה של סיפור מהעבר.",
-          "source": "דוגמה · Smithsonian",
-          "url": "https://example.com/c2"
-        },
-        {
-          "tag": "מקומות",
-          "headline": "מקום מוזר בעולם",
-          "summary": "תקציר דמה על מקום מיוחד.",
-          "source": "דוגמה · Atlas Obscura",
-          "url": "https://example.com/c3"
-        },
-        {
-          "tag": "טבע",
-          "headline": "עובדה מפתיעה מהטבע",
-          "summary": "תקציר דמה.",
-          "source": "דוגמה · מכון דוידסון",
-          "url": "https://example.com/c4"
-        },
-        {
-          "tag": "תרבות",
-          "headline": "משהו מעולם התרבות",
-          "summary": "תקציר דמה.",
-          "source": "דוגמה · Smithsonian",
-          "url": "https://example.com/c5"
-        }
-      ]
+     "headline": "CNN: ארה\"ב בוחנת מבצע צבאי אפשרי בקובה",
+     "body": "לפי דיווח של CNN מפי שלושה בכירים אמריקאים מכהנים ובכיר לשעבר, בארצות הברית מתנהל תכנון צבאי בדרג בכיר לקראת אפשרות של מבצע בקובה. מטרותיו ומועדו עדיין אינם ברורים, והדיונים, שמתמקדים בעיקר בהפעלת כוחות מיוחדים, נשמרים בסודיות. בפנטגון סירבו להתייחס. לפי ניתוח נתוני טיסה של הרשת, מספר טיסות המטען הצבאיות לגואנטנמו כמעט שולש בחודש האחרון.\n\nהממשל מהדק את הלחץ הכלכלי והאנרגטי על הוואנה, וקיים באוקטובר שיחות שקטות עם גורמים קובניים. האספה הלאומית של קובה הצהירה כי המדינה תגיב \"בכל כוחנו\" למבצע צבאי. רוביו אמר כי המעבר לדמוקרטיה בקובה יהיה תהליך ולא אירוע חד-פעמי.",
+     "tag": "העולם",
+     "sources": [
+      "מעריב"
+     ],
+     "url": "https://www.maariv.co.il/news/world/article-1400210",
+     "qr": false,
+     "flag": false,
+     "image": ""
     }
-  ],
-  "english": {
-    "title": "[Sample] A long read worth your morning coffee",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/news/series/the-long-read",
-    "level": "B2–C1",
-    "teaser": "This is placeholder text for layout testing. In a live run, Claude picks one engaging long-form piece and introduces it in three or four sentences of its own. Then you scan the code and read the full article on your phone.",
-    "why_read": "טקסט דמה: משפט אחד בעברית למה שווה לקרוא.",
-    "vocab": [
-      {
-        "word": "meticulous",
-        "meaning_he": "קפדני, מדוקדק",
-        "example": "She kept meticulous notes on every experiment."
-      },
-      {
-        "word": "to undermine",
-        "meaning_he": "לערער, להחליש",
-        "example": "Constant interruptions undermine deep work."
-      },
-      {
-        "word": "nuance",
-        "meaning_he": "דקות, ניואנס",
-        "example": "The report missed the nuance of the debate."
-      },
-      {
-        "word": "trade-off",
-        "meaning_he": "פשרה בין חלופות",
-        "example": "Every design choice involves a trade-off."
-      },
-      {
-        "word": "to hinge on",
-        "meaning_he": "להיות תלוי ב-",
-        "example": "The deal hinges on one signature."
-      }
-    ],
-    "questions": [
-      "What is the main argument of the piece?",
-      "Which example surprised you most, and why?",
-      "Do you agree with the author's conclusion?"
-    ]
+   ],
+   "box": null,
+   "channels": [
+    {
+     "text": "נתניהו קרא לציבור להגיע להפגנה בתל אביב במוצאי שבת, ואמר שאין מקום לאלימות בהפגנות של מחנהו.",
+     "channel": "עמית סגל",
+     "verified": true
+    },
+    {
+     "text": "השר לביטחון הפנים יאיר גולן נפגש עם היועצת המשפטית לממשלה כדי לדון באירועי האלימות האחרונים ובגיבוש מדיניות אכיפה נחושה.",
+     "channel": "עמית סגל",
+     "verified": false
+    },
+    {
+     "text": "שני נערים בני 14 ו-16 שנעצרו בחסימה בכניסה לירושלים שוחררו על ידי בית המשפט למעצר בית, והמשטרה מערערת על ההחלטה.",
+     "channel": "עמית סגל",
+     "verified": false
+    }
+   ]
   },
-  "almanac": {
-    "word": "serendipity",
-    "word_ipa": "/ˌser.ənˈdɪp.ə.ti/",
-    "word_meaning": "מזל טוב בלתי צפוי, תגלית מקרית",
-    "word_example": "Finding that article was pure serendipity.",
-    "quote": "הדרך הטובה ביותר לחזות את העתיד היא ליצור אותו.",
-    "quote_author": "מיוחס לפיטר דרוקר",
-    "prompt": "מה הדבר האחד שאם תעשה היום, השבוע ירגיש מוצלח?"
+  {
+   "key": "tech",
+   "title": "המעבדה",
+   "title_en": "The Lab",
+   "subtitle": "טכנולוגיה, AI ודאטה",
+   "numbered": false,
+   "stories": [
+    {
+     "headline": "צו זמני: מטא לא תגביל סוכני AI בוואטסאפ בישראל",
+     "body": "בית הדין לתחרות בירושלים הוציא ביום רביעי צו מניעה זמני, במעמד צד אחד, האוסר על מטא ועל וואטסאפ להגביל את פעילותם של סוכני בינה מלאכותית בישראל. לפי ההחלטה של השופטת דנה כהן-לקח, אסור לנתק את הסוכנים, לשבש את חיבורם, להרע את תנאי השימוש או להעלות תעריפים. הצו ניתן לבקשת הממונה על התחרות והוא חל על כלל הסוכנים, לא רק על אינסטינקט, שחסימתו עוררה את הפרשה.\n\nהרקע הוא שינוי מדיניות של מטא בממשק העסקי של וואטסאפ, שבעקבותיו נחסם בישראל אינסטינקט מ-14 בדצמבר. מטא היא גם הבעלים של וואטסאפ וגם מפתחת שירותי AI מתחרים, והחשש הוא שתעדיף את שלה. לפי איגוד האינטרנט הישראלי, כ-99% מהישראלים המחוברים לרשת משתמשים באפליקציה. האיחוד האירופי, ברזיל וטורקיה הוחרגו מראש מהמגבלות, ישראל לא. גם בבריטניה הורתה רשות התחרות למטא לאפשר לסוכנים מתחרים להמשיך לפעול.\n\nמטא מסרה כי אין סיבה להתערבות הרשות בממשק, וכי הטענה שהוא ערוץ הפצה מרכזי לצ'אטבוטים \"מבוססת על הנחה שגויה\". השופטת ציינה כי מהבקשה עולה לכאורה חשש להפרת סעיפים 29 ו-29א לחוק התחרות הכלכלית, אך מדובר בהחלטת ביניים שניתנה לפני ששמעה את החברות. עו\"ד צחי יגור אמר לגלובס כי ההחלטה נראית \"רק תחילתו של המאבק המשפטי\".\n\nמטא ו-וואטסאפ נדרשות להגיש תגובה עד יום שני, 21 בדצמבר, ודיון במעמד הצדדים נקבע ל-24 בדצמבר. עד אז נותרה שאלה פתוחה: הצו אוסר הטלת מגבלות נוספות, אך אינו מורה במפורש לבטל מגבלות שכבר הוטלו, ולכן לא ברור אם שירותים שנחסמו יחזרו לפעול. בית הדין גם סירב בשלב זה להחיל על הסוכנים בישראל את תנאי השימוש החלים באיחוד האירופי.",
+     "tag": "רגולציה",
+     "sources": [
+      "ynet דיגיטל",
+      "גלובס טכנולוגיה"
+     ],
+     "url": "https://www.ynet.co.il/digital/technews/article/sk0rytjz7l",
+     "qr": true,
+     "flag": true,
+     "image": ""
+    },
+    {
+     "headline": "גוגל תשלם מיליארד דולר ותציע חיפוש בלי AI לבתי ספר",
+     "body": "גוגל תשלם מיליארד דולר במסגרת הסדר עם נציבות הסחר הפדרלית בארה\"ב, ותאפשר לבתי ספר ולהורים לבחור בגרסת חיפוש ללא כלי בינה מלאכותית. לפי הרשויות, החברה הפעילה את ג'מיני אוטומטית בחשבונות של ילדים מתחת לגיל 13 ואספה מהם מידע אישי בלי הסכמת ההורים, בניגוד לחוק להגנת פרטיות ילדים ברשת. זהו הקנס הגבוה ביותר שהוסכם אי פעם לפי החוק הזה.\n\nההסדר מגיע אחרי סערה, כשגוגל טענה בחודש שעבר כי אי אפשר להפריד בין החיפוש לבינה המלאכותית, ובתי ספר בניו יורק, לוס אנג'לס ושיקגו איימו לעבור למתחרים. בחודשים הקרובים תתווסף אפשרות לבחור בגרסה בלי סיכומי AI ובלי ג'מיני, וגוגל מסרה שהיא תוצע בעולם כולו. גוגל לא הודתה בטענות.",
+     "tag": "פרטיות",
+     "sources": [
+      "ynet דיגיטל",
+      "The Guardian"
+     ],
+     "url": "https://www.ynet.co.il/digital/technews/article/hkcnhzzb7e",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    },
+    {
+     "headline": "האיחוד האירופי קנס את טיקטוק ב-1.91 מיליארד יורו",
+     "body": "נציבות האיחוד האירופי קנסה את טיקטוק ב-1.91 מיליארד יורו, הקנס הגבוה ביותר עד כה לפי חוק השירותים הדיגיטליים של האיחוד, כמעט פי ארבעה מהקנס של 550 מיליון יורו על עליאקספרס ביולי. לפי הנציבות, החברה התעלמה מהשפעת העיצוב הממכר של האפליקציה, בעיקר על קטינים ועל מבוגרים פגיעים, ולא נקטה צעדים סבירים ויעילים להפחתת הסיכון. נציבת הטכנולוגיה הנה וירקונן אמרה כי האפליקציה פועלת כמו מכונת מזל.\n\nהנציבות הורתה לטיקטוק להשבית מאפיינים מרכזיים כמו גלילה אינסופית, להוסיף הפסקות מסך ולמנוע מילדים להשתמש בשירות בלילה. עד סוף מאי 2027 עליה להגיש תוכנית פעולה. טיקטוק, שיש לה 189 מיליון משתמשים באיחוד, הודיעה שאינה מסכימה להחלטה ותערער עליה לבתי המשפט של האיחוד.",
+     "tag": "רגולציה",
+     "sources": [
+      "The Guardian",
+      "BBC"
+     ],
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    }
+   ],
+   "box": {
+    "title": "קריירה",
+    "text": "במשרה ראשונה בדאטה, במוצר או בדיפנס-טק מחפשים הוכחה ליכולת עבודה, לא רק ציונים. בנו פרויקט קטן מקצה לקצה, למשל ניתוח נתונים אמיתיים שמסתיים בהמלצה עסקית ברורה, והסבירו בקצרה בקורות החיים איזו החלטה הוא תומך בה. בראיונות תרגלו להסביר את הפרויקט בשתי דקות לאדם שאינו טכני."
+   },
+   "channels": null
+  },
+  {
+   "key": "economy",
+   "title": "הכלכלן",
+   "title_en": "The Ledger",
+   "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+   "numbered": false,
+   "stories": [
+    {
+     "headline": "מיקרון עקפה ציפיות, אך המניה ירדה במסחר המאוחר",
+     "body": "מיקרון, ענקית שבבי הזיכרון, דיווחה הלילה על הכנסות של 63.6 מיליארד דולר ברבעון הפיסקלי הראשון של 2027, מעל תחזית האנליסטים, שעמדה על 62.16 מיליארד. הרווח המתואם למניה הסתכם ב-39.9 דולר, לעומת 38.44 דולר שנצפו. ברבעון המקביל אשתקד הכניסה החברה 13.64 מיליארד דולר בלבד. למרות זאת, המניה ירדה בכ-4% במסחר המאוחר.\n\nהציפיות היו גבוהות במיוחד. יום קודם עלתה המניה בכ-8% וחצתה שווי שוק של 900 מיליארד דולר, אחרי שנחשף הסכם עם אפל: אפל תשלם 8.5 מיליארד דולר על פיתוח וייצור שבבי זיכרון למודם הסלולרי, במפעלים חדשים בווירג'יניה. ההסכם עשוי להפחית במידה מסוימת את השימוש במעבדים של אנבידיה. מתחילת השנה עלתה המניה ב-181%, אך היא נמצאת 36% מתחת לשיא של יוני, 1,255 דולר. התחזית לרבעון הבא, הכנסות של 66.5–69.5 מיליארד דולר, הועמדה מול ציפייה של 67.26 מיליארד.\n\nהאנליסטים נשארים אופטימיים, ומחיר היעד שלהם עומד על 1,394 דולר, כ-74% מעל הסגירה ביום רביעי. בוול סטריט חלוקים לגבי הראלי האחרון. ברט קנוול מ-eToro אמר ל\"וול סטריט ג'ורנל\" שהמשקיעים מתחילים להתמקם לקראת 2027. צ'רלי מקליגוט מנומורה ראה בזינוק הקלה טכנית, בין היתר בשל איזון מחדש של קרנות פנסיה בסוף השנה.\n\nהסיכונים נותרו על כנם: אינפלציה של 3.7% בנובמבר, שוק שמתמחר כ-80% סיכוי להעלאת ריבית נוספת של הפד בינואר, והשאלה אם הוצאות מרכזי הנתונים יתורגמו לרווחים. לפי ynet, נותרו שבועיים של מסחר ב-2026.",
+     "tag": "שבבים",
+     "sources": [
+      "גלובס",
+      "ynet כלכלה"
+     ],
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567899#utm_source=RSS",
+     "qr": true,
+     "flag": true,
+     "image": ""
+    },
+    {
+     "headline": "יפן העלתה ריבית ל-1.5%, הגבוהה מזה 31 שנה",
+     "body": "הבנק המרכזי של יפן העלה לפנות בוקר את הריבית ברבע נקודת אחוז, ל-1.5%, ברוב של 7 מול 2. זו ההעלאה השלישית השנה, לראשונה מאז 1989. המהלך היה צפוי: כל 70 הכלכלנים בסקר רויטרס העריכו שהבנק יעלה את הריבית.\n\nברקע עומדת אינפלציה שמתחזקת. בנובמבר היא טיפסה ל-2.5% מ-2.3%, ומדד הליבה הגיע ל-2.6%. מחירי האנרגיה זינקו ב-7.7%. הבנק ציין שחברות ממשיכות לגלגל את עליות השכר אל המחירים. הין נסחר סביב 161 ליחידת דולר. משקיעים עוקבים אחרי ההחלטה גם בגלל עסקאות Carry Trade: באוגוסט 2024, אחרי העלאה קודמת, התחזק הין בחדות ומדד ניקיי צנח ב-12.4% ביום אחד. כשלושה רבעים מהכלכלנים צופים העלאה נוספת ל-1.75% עד סוף מרץ.",
+     "tag": "יפן",
+     "sources": [
+      "גלובס",
+      "BBC Business"
+     ],
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567919#utm_source=RSS",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    },
+    {
+     "headline": "אלביט חתמה על עסקת ענק עם גרמניה",
+     "body": "משרד הביטחון, אלביט, חברת Diehl Defence ומשרד ההגנה הגרמני חתמו על עסקה בהיקף של כ-5 מיליארד דולר לאספקת טילי קרקע-קרקע מדויקים וטילי אימונים לצבא היבשה הגרמני. לפי גלובס, זו עסקת הייצוא הביטחוני הגדולה בתולדות ישראל. היא כוללת הסכם בין הממשלות בהיקף של כ-955 מיליון דולר, וחוזה מסחרי של כ-4 מיליארד דולר להקמת קו ייצור משותף בגרמניה.\n\nהחתימה באה יום אחרי שהפרלמנט הגרמני אישר 15 רכישות צבאיות בסך כ-21 מיליארד אירו, ובהן רקטות אקסטרא של אלביט. גרמניה מרחיבה את יכולותיה הצבאיות מאז פלישת רוסיה לאוקראינה ב-2022. הרקטות משוגרות ממשגרי PULS, ולפי גלובס טווח אקסטרא S מגיע עד 150 קילומטרים.",
+     "tag": "ביטחון",
+     "sources": [
+      "גלובס"
+     ],
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567864#utm_source=RSS",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    }
+   ],
+   "box": {
+    "title": "מושג היום",
+    "term": "Carry Trade",
+    "text": "זו אסטרטגיה שבה משקיעים לווים כסף במטבע עם ריבית נמוכה, כמו הין היפני, ומשקיעים אותו בנכסים בשווקים אחרים עם תשואה גבוהה יותר. כשהריבית ביפן עולה או כשהין מתחזק, ההלוואה מתייקרת, ומשקיעים עלולים למכור נכסים כדי לפרוע אותה. כך קרה באוגוסט 2024, כשהין התחזק אחרי העלאת ריבית ומדד ניקיי צנח ב-12.4% ביום אחד."
+   },
+   "channels": null
+  },
+  {
+   "key": "sports",
+   "title": "היציע",
+   "title_en": "The Bleachers",
+   "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+   "numbered": false,
+   "tables": [
+    {
+     "title": "ליגת העל",
+     "rows": [
+      {
+       "pos": 1,
+       "team": "מכבי ת\"א",
+       "played": 14,
+       "pts": 34,
+       "gd": 27,
+       "mine": false
+      },
+      {
+       "pos": 2,
+       "team": "הפועל ת\"א",
+       "played": 14,
+       "pts": 29,
+       "gd": 16,
+       "mine": false
+      },
+      {
+       "pos": 3,
+       "team": "הפועל ב\"ש",
+       "played": 14,
+       "pts": 29,
+       "gd": 9,
+       "mine": false
+      },
+      {
+       "pos": 4,
+       "team": "מכבי חיפה",
+       "played": 14,
+       "pts": 25,
+       "gd": 4,
+       "mine": false
+      },
+      {
+       "pos": 5,
+       "team": "בית\"ר ירושלים",
+       "played": 14,
+       "pts": 25,
+       "gd": 4,
+       "mine": true
+      },
+      {
+       "pos": 6,
+       "team": "מכבי נתניה",
+       "played": 14,
+       "pts": 23,
+       "gd": 10,
+       "mine": false
+      }
+     ]
+    },
+    {
+     "title": "לה ליגה",
+     "rows": [
+      {
+       "pos": 1,
+       "team": "ברצלונה",
+       "played": 17,
+       "pts": 48,
+       "gd": 50,
+       "mine": true
+      },
+      {
+       "pos": 2,
+       "team": "ריאל מדריד",
+       "played": 17,
+       "pts": 40,
+       "gd": 30,
+       "mine": false
+      },
+      {
+       "pos": 3,
+       "team": "אתלטיקו מדריד",
+       "played": 17,
+       "pts": 35,
+       "gd": 15,
+       "mine": false
+      },
+      {
+       "pos": 4,
+       "team": "בטיס",
+       "played": 16,
+       "pts": 31,
+       "gd": 5,
+       "mine": false
+      },
+      {
+       "pos": 5,
+       "team": "סביליה",
+       "played": 16,
+       "pts": 26,
+       "gd": 5,
+       "mine": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "ברצלונה",
+     "updates": [
+      {
+       "text": "ברצלונה מארחת הערב (שבת, 22:00) את ריאל סוסיאדד בקאמפ נואו, במחזור ה-18 של לה ליגה, ובכך סוגרת את 2026. ניצחון יהיה ה-12 ברציפות בכל המסגרות, שיא בתקופתו של האנזי פליק, ויעניק לקבוצה 51 נקודות ויתרון זמני של 11 נקודות על ריאל מדריד.",
+       "source": "ONE"
+      },
+      {
+       "text": "פדרי וצ'אבי אספאר צפויים לחזור לסגל במשחק. פדרי החמיץ שלושה משחקים מאז פציעתו מול סלטה ויגו ב-5 בדצמבר, ואספאר נעדר 11 משחקים מאז הקלאסיקו ב-25 באוקטובר. פליק אישר ששניהם יתחילו על הספסל ועשויים לקבל דקות במחצית השנייה.",
+       "source": "ONE"
+      },
+      {
+       "text": "ב'מונדו דפורטיבו' מעריכים כי פליק ישתמש בהרכב החזק ביותר: ז'ואן גארסיה בשער, קונדה, קוברסי, אריק גארסיה ומרטין בהגנה, רודרי, אולמו ופרמין בקישור, ואדיימי, ראפיניה וגורדון בהתקפה. פרמין בסיכון להחמיץ את הדרבי מול אספניול ב-2 בינואר אם יראה כרטיס צהוב נוסף.",
+       "source": "ONE"
+      },
+      {
+       "text": "פליק מאמין שלאמין ימאל יחזור בזמן לדרבי מול אספניול.",
+       "source": "בארסה מאניה, מונדו דפורטיבו"
+      },
+      {
+       "text": "בהגרלת שמינית גמר הגביע ברצלונה תפגוש את ספורטינג חיחון, והמשחק ייערך באל מולינון.",
+       "source": "בארסה מאניה"
+      },
+      {
+       "text": "אברימה טונקרה וז'ורדי פסקה, שחזרו מהמונדיאל עד גיל 17, יקבלו מנוחה בסוף השבוע. לפי SPORT, פליק מעוניין להמשיך לשלב אותם באימוני הבוגרים.",
+       "source": "בארסה מאניה"
+      },
+      {
+       "text": "אוריין גורן, שחקן לה מאסיה, רשם הופעה רשמית ראשונה בקבוצה הבוגרת כשנכנס במחצית השנייה בניצחון 3:0 על סראגוסה בגביע המלך. הוא הישראלי השני בהיסטוריה שמשחק רשמית בברצלונה, אחרי גיא אסולין.",
+       "source": "TFD"
+      },
+      {
+       "text": "לפי 'מונדו דפורטיבו', בברצלונה נוטים לוותר על רכש בלם בחלון ינואר. ליסנדרו מרטינס ממנצ'סטר יונייטד וניקו שלוטרבק מדורטמונד היו בין השמות שעלו, ושלוטרבק מגיע עם תג מחיר של כ-60 מיליון יורו.",
+       "source": "ynet ספורט"
+      },
+      {
+       "text": "לפי אל מונדו, הפרקליטות המחוזית בברצלונה הגישה תביעה פלילית נגד המועדון, נגד הנהלת ברתומאו ונגד סוכנים, ובהם רודריגו מסי, בגין עבירות מס בשנים 2020–2021. לפי כתב התביעה, שהוגש בספטמבר, מדובר בחוזי תיווך וסקאוטינג פיקטיביים.",
+       "source": "בארסה מאניה"
+      }
+     ]
+    },
+    {
+     "title": "בית\"ר ירושלים",
+     "updates": [
+      {
+       "text": "בית\"ר ירושלים מתארחת הערב (שבת, 19:30, ספורט2) אצל מכבי נתניה באצטדיון מרים. בסיבוב הראשון הפסידה 4:1 בבלומפילד. בשבוע שעבר ניצחה 0:1 את הפועל ת\"א בטדי, בשער של נאנא אנטווי, שנבחר ל-Winner של המחזור ה-14 בבחירת גולשי ONE.",
+       "source": "BeitarNews"
+      },
+      {
+       "text": "לפי הדיווחים, אלמוג כהן צפוי להשאיר בהרכב את בוריס אנו, דניאל וורקו, אורי עזו וג'ונבוסקו קאלו. בהמשך דווח על יוספי ואנסה בתמונת ההרכב במקום קאלו ומוצ'ה.",
+       "source": "BeitarNews, beitarfans"
+      },
+      {
+       "text": "אלכסיס סרנה עבר ניתוח ארתרוסקופיה בעקבות קרע במניסקוס, ויחל שיקום של 4–5 שבועות לאחר עשרה ימי החלמה. הוא צפוי לחזור בסוף ינואר או בתחילת פברואר. ירדן שועה עדיין לא חזר לאימונים וצפוי לחזור לסגל בעוד שבועיים עד שלושה.",
+       "source": "BeitarNews, beitarfans"
+      },
+      {
+       "text": "בית\"ר מבקשת להאיץ את ההכרה ביוג'ין אנסה כתושב ארעי, כדי שישחק על תקן ישראלי ותוכל לצרף זר נוסף בינואר. לפי דיווח, הבעלים ברק אברמוב מעוניין בחלוץ זר ברמה גבוהה, וגם הודיע לצוות המקצועי שבכוונתו לרכוש את אורי עזו ב-900 אלף שקל.",
+       "source": "BeitarNews, beitarfans"
+      },
+      {
+       "text": "קראבלי מתקרב לחוזה חדש עם 350 אלף יורו לעונה.",
+       "source": "beitarfans"
+      }
+     ]
+    },
+    {
+     "title": "ליגת העל",
+     "updates": [
+      {
+       "text": "אלי דסה הושעה ממכבי חיפה מהאימונים עד יום שלישי, בעקבות ויכוח עם המאמן רן בן שמעון באימון ביום שישי. הוא יחמיץ את המשחק מול מכבי ת\"א, ויילה בטאי צפוי לפתוח במקומו. איאד חלאילי צפוי להחליף את סילבה קאני.",
+       "source": "ynet ספורט, ONE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "curious",
+   "title": "עוד משהו",
+   "title_en": "Odds & Ends",
+   "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+   "numbered": true,
+   "stories": [
+    {
+     "headline": "בינה מלאכותית כבר משתתפת בבניית הדור הבא של עצמה",
+     "body": "חברות AI מדווחות כי מערכות בינה מלאכותית משתתפות כבר בבניית הדור הבא של עצמן. הן מריצות ניסויים, מנתחות תוצאות ומאתרות תקלות.\n\nעד לאחרונה שימשה הבינה המלאכותית בעיקר ככלי בידי חוקרים: כתיבת קוד, סיכום מאמרים וניתוח נתונים. את המשימות שהיא מבצעת עכשיו הם עשו בעבר בשעות או בימים של עבודה.\n\nדריו אמודיי, מנכ\"ל Anthropic, כתב בספטמבר שצריך להאט את קצב שיפור היכולות של המודלים. לדבריו, אם ההתקדמות תימשך ללא בקרה, היא עלולה לעקוף את היכולת להבין את המערכות ולשלוט בהן.\n\nלפי אפוק, נותרה שאלה פתוחה: מה יקרה כשהבינה המלאכותית עצמה תבחר את הצעד הבא.",
+     "tag": "בינה מלאכותית",
+     "sources": [
+      "אפוק"
+     ],
+     "url": "https://epoch.org.il/history/634182/",
+     "qr": true,
+     "flag": true,
+     "image": ""
+    },
+    {
+     "headline": "חוקרים משחזרים תמונות מתוך פעילות המוח",
+     "body": "חוקרים מצליחים לשחזר בעזרת בינה מלאכותית תמונות שאנשים ראו, על סמך סריקת פעילות המוח בלבד. לפי אפוק, מחקר חדש של מכון ויצמן מוסיף התקדמות בתחום. השאלה שנותרה פתוחה היא אם בעתיד אפשר יהיה לצפות גם בזיכרונות, בחלומות ובמחשבות של אנשים אחרים.\n\nהכתבה נפתחת בעלילה של סיפור מתח בדיוני. בו פסיכולוגית נכנסת בעזרת טכנולוגיה ניסיונית לתודעתו של רוצח סדרתי בתרדמת, כדי לגלות היכן הוא מחזיק קורבן.",
+     "tag": "מדע",
+     "sources": [
+      "אפוק"
+     ],
+     "url": "https://epoch.org.il/science-and-technology/636287/",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    },
+    {
+     "headline": "שוד הקריפטו בביינאנס: מאות מיליוני דולרים ברבע שעה",
+     "body": "ב-29 באוקטובר הועברו בתוך ארבע דקות מטבעות דיגיטליים בשווי כ-296 מיליון דולר מחמישה חשבונות בבורסה ביינאנס לכתובת חיצונית אחת. איש בבורסה לא אישר את ההעברות. זמן קצר אחר כך החלו לצאת סכומים גדולים גם מחשבונות נוספים, וההיקף החריג הפעיל התרעה במערכות הבקרה. צוות האבטחה פתח בבדיקה, אך הסכומים המשיכו לגדול בזמן שהיא נמשכה.\n\nלפי אפוק, זה שוד המטבעות הדיגיטליים הגדול בהיסטוריה. בכותרת הכתבה הוא מיוחס לצפון קוריאה. הבלוקצ'יין עצמו פעל כמתוכנן ואימת חתימות דיגיטליות, אך מאחורי הוראות ההעברה עמדו האקרים.",
+     "tag": "קריפטו",
+     "sources": [
+      "אפוק"
+     ],
+     "url": "https://epoch.org.il/history/638199/",
+     "qr": false,
+     "flag": false,
+     "image": ""
+    }
+   ],
+   "box": null,
+   "channels": null
   }
+ ],
+ "english": {
+  "title": "The doctors teaching AI to do their jobs",
+  "standfirst": "Hundreds of thousands of physicians are earning serious money training medical AI, even as many of them worry the technology could one day hurt the patients they treat.",
+  "why_read_he": "כתבה שמראה איך AI נכנס לרפואה, מי מרוויח מזה, ולמה גם המאמנים שלו חוששים ממנו, עם אוצר מילים עסקי שימושי.",
+  "topic": "AI",
+  "paragraphs": [
+   "For about 20 hours a week, Jeffrey Huang stops treating patients and teaches artificial intelligence to read CT scans and MRIs the way a radiologist would. He says he wants to help make these systems safe and, ideally, better for patients. The $400 an hour he earns is hardly a drawback. Huang is one of hundreds of thousands of medical professionals worldwide who have found a lucrative [[side hustle]]: teaching medicine to machines.",
+   "Thanks to [[a slew of]] new platforms that appeared during the AI boom, radiologists, cardiologists, hospitalists and other doctors are now being recruited to coach chatbots. They help them give expert-approved answers, read scans, summarise patient visits and assist with diagnosis. The work reflects a wider push across medicine to automate routine tasks and bring down rising costs. Yet several doctors interviewed by the Guardian and Proof News fear a future in which algorithms replace human judgment and overlook or misdiagnose illness.",
+   "Huang compares the danger to his own Tesla. Its self-driving mode, he admits, \"probably does drive safer\", but he refuses to rely on it because he worries he would forget how to drive. He applies the same logic to his profession: if AI takes over radiology, there may eventually be nobody left who really knows how to do the job. Even so, he believes that careful implementation could widen access to care in underserved communities. Staying involved in training, he argues, lets physicians shape the products and build in [[safeguards]].",
+   "The business behind all this is booming. Micro1, the platform Huang works with, says it has signed up more than 200,000 medical professionals. Its CEO, Ali Ansari, said the company passed $1bn in [[gross annualized revenue]] in October. Rival Handshake hit the same mark in April, and Mercor reported roughly three times that figure in November, around the time it announced a $750m fundraise at a $20bn valuation. Mercor says 60,000 medical professionals have worked with it, and that OpenAI, Anthropic and Meta have been among its customers.",
+   "Supporters insist the aim is not to replace physicians. Paola Rodríguez, who directs medical research at Micro1, says the biggest impact so far is happening in the background. Algorithms flag possible strokes or brain bleeds on CT scans so radiologists see them first, and early-warning models can spot signs of sepsis. Mercor's Heidi Hagberg notes that health systems already use AI for [[rote work]] such as charting and scribing, which raises the need for professionals to check that the output is accurate. Some startups go further. Clara uses AI to pull lab results and suggest care plans for a physician to review, while the founder of Certuma told Forbes he wants to build an FDA-approved \"AI doctor\" for low-risk conditions.",
+   "Many experts remain unconvinced. Ahmed Hassoon of Johns Hopkins University points out that large language models mainly learn statistical patterns in language, which is not the same as encoding human judgment. In September, 150 physicians at Allina Health Mercy hospital near Minneapolis went on a four-day strike and named AI as one of their top concerns. One of them, John Wust, said doctors are not against the technology but do not want to trust its output blindly. A contract agreement followed later that month. Rebecca Givan of Rutgers University expects AI to become an issue at the [[bargaining table]] for physicians everywhere.",
+   "Meanwhile, patients are already turning to chatbots. Google estimates that 7% of all searches are health-related, more than a billion queries a day, and over 230 million people ask ChatGPT about health every week. OpenAI launched ChatGPT Health this year and says it is not meant for diagnosis or treatment, yet the company has been sued at least twice over allegations of dangerous advice, one case linked to a death. Roxanna Daneshjou of Stanford says knowledge should be democratized, but in a way that takes patient safety into account.",
+   "The trainers see the flaws up close. Krystal Lin has noticed mistakes that no physician would make, and Melania Poonacha says the AI sometimes reached the right conclusion for the wrong reasons. Poonacha began this work in 2025 because she did not want to stay [[on the sidelines]] of a technology boom centred in her city. One anonymous doctor said the output of clinical-note tools still needs significant [[human oversight]]. Retired pediatrician Wlodzimierz Wisniewski, by contrast, enjoys \"breaking AI\" with tricky invented cases, and even believes it is probably better than the average physician.",
+   "Poonacha brushes off friends who warn that she is training her own replacement. She expects AI to absorb some of medicine's administrative burden, and her real worry is different: patients trusting doctors less and chatbots more. Families already record visits and feed the notes to chatbots for second opinions. She jokes that patients attend medical school at Wikipedia and finish their residency at Google, but she warns that a chatbot diagnosis can mislead because it misses the nuance."
+  ],
+  "vocab": [
+   {
+    "phrase": "side hustle",
+    "pos": "noun",
+    "meaning_he": "עבודה צדדית להכנסה נוספת לצד העבודה הראשית",
+    "example": "I'm doing a data-labelling side hustle in the evenings, so I may reply to emails late.",
+    "n": 1
+   },
+   {
+    "phrase": "a slew of",
+    "pos": "phrase",
+    "meaning_he": "שפע של, הרבה מאוד (דברים)",
+    "example": "We received a slew of feedback after the product demo.",
+    "n": 2
+   },
+   {
+    "phrase": "safeguards",
+    "pos": "noun",
+    "meaning_he": "אמצעי הגנה ובקרה",
+    "example": "Before launch, we need to put safeguards in place to protect customer data.",
+    "n": 3
+   },
+   {
+    "phrase": "gross annualized revenue",
+    "pos": "noun phrase",
+    "meaning_he": "הכנסה שנתית ברוטו (הערכה שנתית על בסיס קצב נוכחי)",
+    "example": "Our gross annualized revenue is on track to double by the end of Q2.",
+    "n": 4
+   },
+   {
+    "phrase": "rote work",
+    "pos": "noun",
+    "meaning_he": "עבודה שגרתית ומכנית שחוזרת על עצמה",
+    "example": "Let's automate the rote work so the team can focus on analysis.",
+    "n": 5
+   },
+   {
+    "phrase": "bargaining table",
+    "pos": "noun",
+    "meaning_he": "שולחן המשא ומתן (בין עובדים להנהלה)",
+    "example": "Remote-work policy will definitely come up at the bargaining table this year.",
+    "n": 6
+   },
+   {
+    "phrase": "on the sidelines",
+    "pos": "phrase",
+    "meaning_he": "בצד, בלי להיות מעורב בפעולה",
+    "example": "I don't want to sit on the sidelines while the team launches the new model.",
+    "n": 7
+   },
+   {
+    "phrase": "human oversight",
+    "pos": "noun phrase",
+    "meaning_he": "פיקוח אנושי",
+    "example": "The tool is useful, but its outputs still require human oversight before we send them to clients.",
+    "n": 8
+   }
+  ],
+  "phrase_of_day": {
+   "phrase": "to take into account",
+   "meaning_he": "לקחת בחשבון",
+   "example": "Please take into account the legal team's concerns when you finalise the proposal.",
+   "note_he": "מתאים לאימיילים ולפגישות כשרוצים לבקש התחשבות בגורם מסוים. אפשר להחליף ב-factor in במשפטים פחות רשמיים. אל תשתמשו בו כשמדובר בסתם ״לשים לב״ לפרט קטן, שם notice או note מתאימים יותר."
+  },
+  "say_it_better": {
+   "plain": "I think AI is useful, but we have to be careful and check what it does.",
+   "better": "AI can add real value, provided we build in safeguards and keep meaningful human oversight."
+  },
+  "questions": [
+   "Why does Jeffrey Huang refuse to rely on his Tesla's self-driving mode, and how does this relate to his view of AI in radiology?",
+   "What are some background tasks that, according to Paola Rodríguez, AI already performs in hospitals?",
+   "Why did physicians at Allina Health Mercy hospital strike, and what does Rebecca Givan predict about the future?"
+  ],
+  "answers": [
+   "He fears he would forget how to drive. Likewise, if AI takes over radiology, there may be no radiologists left who know how to do the work.",
+   "It flags possible strokes or brain bleeds on CT scans, runs early-warning models for sepsis, drafts clinical notes, sends medication-interaction alerts, organizes patient messages, predicts no-shows and screens pathology slides.",
+   "They named AI as one of their top bargaining concerns, as they did not want to trust its output blindly. Givan predicts AI will be an issue at every physician bargaining table."
+  ],
+  "your_turn": "Imagine your manager is considering an AI tool for your team. In two or three sentences, explain one benefit and one risk, and use at least two phrases from today's vocabulary.",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+  "level": "C1",
+  "words": 816,
+  "minutes": 5
+ },
+ "almanac": {
+  "word": "mitigate",
+  "word_ipa": "/ˈmɪtɪɡeɪt/",
+  "word_meaning": "למתן, להקל או לצמצם סיכון, נזק או השפעה שלילית",
+  "word_example": "We added a backup server to mitigate the risk of downtime during the launch.",
+  "quote": "אם אין אני לי, מי לי?",
+  "quote_author": "",
+  "prompt": "מה דבר אחד שתרצה שיהיה מוכן לפני שאתה יוצא מהבית היום?"
+ },
+ "weather": {
+  "max": 19,
+  "min": 6,
+  "rain": 0,
+  "code": 3
+ },
+ "date": "2026-12-19",
+ "date_he": "יום שבת, 19 בדצמבר 2026",
+ "number": 1
 }

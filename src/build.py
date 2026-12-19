@@ -185,7 +185,7 @@ def main() -> None:
     if problems:
         print("[build] validation:", *problems, sep="\n  ")
 
-    out_dir = ROOT / "editions" / today.isoformat()
+    out_dir = ROOT / "editions" / ("_mock" if args.mock else today.isoformat())  # mock never overwrites a real edition
     out_dir.mkdir(parents=True, exist_ok=True)
     material = {s["key"]: s.pop("material", None) for s in ed.get("sections", [])}
     if any(material.values()):  # keep the raw material so any story can be audited later
