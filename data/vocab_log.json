@@ -1,50 +1,50 @@
 [
  {
   "date": "2026-12-19",
-  "phrase": "side hustle",
-  "meaning_he": "עבודה צדדית להכנסה נוספת לצד העבודה הראשית",
-  "example": "I'm doing a data-labelling side hustle in the evenings, so I may reply to emails late."
+  "phrase": "lucrative",
+  "meaning_he": "רווחי, משתלם מאוד",
+  "example": "Our new consulting arm has turned into a lucrative line of business."
  },
  {
   "date": "2026-12-19",
-  "phrase": "a slew of",
-  "meaning_he": "שפע של, הרבה מאוד (דברים)",
-  "example": "We received a slew of feedback after the product demo."
+  "phrase": "behind the scenes",
+  "meaning_he": "מאחורי הקלעים, לא גלוי לציבור",
+  "example": "A lot of the analysis happens behind the scenes, so clients rarely see it."
  },
  {
   "date": "2026-12-19",
-  "phrase": "safeguards",
-  "meaning_he": "אמצעי הגנה ובקרה",
-  "example": "Before launch, we need to put safeguards in place to protect customer data."
+  "phrase": "contract agreement",
+  "meaning_he": "הסכם (קיבוצי או חוזי) שנחתם",
+  "example": "We reached a contract agreement with the vendor late on Friday."
  },
  {
   "date": "2026-12-19",
-  "phrase": "gross annualized revenue",
-  "meaning_he": "הכנסה שנתית ברוטו (הערכה שנתית על בסיס קצב נוכחי)",
-  "example": "Our gross annualized revenue is on track to double by the end of Q2."
+  "phrase": "place less trust in",
+  "meaning_he": "לתת פחות אמון ב-",
+  "example": "If the data keeps changing, stakeholders will place less trust in our dashboard."
  },
  {
   "date": "2026-12-19",
-  "phrase": "rote work",
-  "meaning_he": "עבודה שגרתית ומכנית שחוזרת על עצמה",
-  "example": "Let's automate the rote work so the team can focus on analysis."
+  "phrase": "rush to automate",
+  "meaning_he": "הלהיטות/המהירות לאוטומציה",
+  "example": "The rush to automate reporting left us with several unchecked errors."
  },
  {
   "date": "2026-12-19",
-  "phrase": "bargaining table",
-  "meaning_he": "שולחן המשא ומתן (בין עובדים להנהלה)",
-  "example": "Remote-work policy will definitely come up at the bargaining table this year."
+  "phrase": "stay in the loop",
+  "meaning_he": "להישאר מעודכן ומעורב",
+  "example": "Please keep me in the loop on the client's feedback."
  },
  {
   "date": "2026-12-19",
-  "phrase": "on the sidelines",
-  "meaning_he": "בצד, בלי להיות מעורב בפעולה",
-  "example": "I don't want to sit on the sidelines while the team launches the new model."
+  "phrase": "administrative burden",
+  "meaning_he": "נטל אדמיניסטרטיבי",
+  "example": "The new template should reduce the administrative burden on the team."
  },
  {
   "date": "2026-12-19",
-  "phrase": "human oversight",
-  "meaning_he": "פיקוח אנושי",
-  "example": "The tool is useful, but its outputs still require human oversight before we send them to clients."
+  "phrase": "valuation",
+  "meaning_he": "שווי (של חברה)",
+  "example": "The startup's valuation doubled after the latest funding round."
  }
 ]
