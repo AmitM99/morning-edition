@@ -41,7 +41,7 @@
     <b>בגיליון:</b>
     {% for s in secs[1:] %}{{ s.title }} <span>{{ loop.index + 1 }}</span> · {% endfor %}
     {% if ed.english %}English <span>{{ n_secs + 1 }}</span> · {% endif %}
-    {% if ed.almanac %}האלמנך <span>{{ n_secs + 2 }}</span>{% endif %}
+    {% if ed.almanac %}לפני שיוצאים <span>{{ n_secs + 2 }}</span>{% endif %}
   </div>
   <footer class="pfoot"><span>{{ paper.edition_prefix }} {{ ed.number }} · נדפס על ידי Claude</span><span>1</span></footer>
 </section>
@@ -124,7 +124,7 @@
 {% if ed.almanac %}{% set ns.page = ns.page + 1 %}{% set a = ed.almanac %}
 <section class="page almanac">
   <div class="runhead"><span class="mini">{{ paper.name }}</span><span class="meta">{{ ed.date_he }} · עמוד {{ ns.page }}</span></div>
-  <div class="sec-head"><h2 class="sec-title">האלמנך</h2><div class="sec-en" dir="ltr">The Almanac</div></div>
+  <div class="sec-head"><h2 class="sec-title">לפני שיוצאים</h2><div class="sec-en" dir="ltr">Before You Go</div></div>
   <p class="sec-dek">מילה, שאלה ומשפט לדרך</p>
   <table class="alm-grid"><tr>
     <td class="box"><h4>מילת היום</h4><div class="word">{{ a.word }}</div><div class="ipa">{{ a.word_ipa or '' }}</div><p style="margin-top:1.5mm">{{ a.word_meaning }}</p><p class="ipa">“{{ a.word_example }}”</p></td>

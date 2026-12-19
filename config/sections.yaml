@@ -17,8 +17,8 @@ models:
   items: claude-haiku-5-5      # הרחבת ידיעות רגילות (זול)
 
 depth:
-  lead_words: [120, 180]       # טווח מילים לראש מדור
-  item_words: [70, 110]        # טווח מילים לידיעה
+  lead_words: [200, 260]       # 19.12: אורך אחיד, כ-230 מילים (חצי עמוד) לכל ידיעה
+  item_words: [200, 260]       # זהה לראש מדור, בלי כתבה אחת גדולה
   analysis: false              # נדחה 19.12: מעדיפים טקסט רציף וטבעי
 
 telegram:                      # ערוצים ציבוריים; משמשים כסיגנל + תיבת "מהערוצים"
@@ -34,7 +34,7 @@ sections:
     title_en: "The Front Page"
     subtitle: "הסיפורים החשובים של הבוקר"
     feeds: [ynet, walla, haaretz]
-    max_items: 3
+    max_items: 4                # 3-4 הסיפורים הגדולים בישראל
 
   tech:
     enabled: true
@@ -81,7 +81,7 @@ sections:
     vocab_count: 7
     questions: 3
 
-  almanac:
+  almanac:                     # מוצג כ"לפני שיוצאים" (Before You Go)
     enabled: true
 
   weather:
