@@ -7,7 +7,12 @@ name: Daily edition
 on:
   schedule:
     - cron: "0 4 * * *"
-  workflow_dispatch: {}          # manual button + external scheduler
+  workflow_dispatch:             # manual button + external scheduler
+    inputs:
+      force:
+        description: "Rebuild even if today's edition exists"
+        type: boolean
+        default: false
   repository_dispatch:
     types: [build-edition]
 
@@ -56,7 +61,7 @@ jobs:
       - name: Skip if today's edition already exists
         id: check
         run: |
-          if [ -f "editions/$(date +%F)/edition.html" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ inputs.force }}" != "true" ] && [ -f "editions/$(date +%F)/edition.html" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Build edition
         if: steps.check.outputs.done != 'true'
