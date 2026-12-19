@@ -2,7 +2,7 @@
 
 Telegram posts are short (often one line), so we use them as a SIGNAL, not as depth:
 - which events are big right now (views, repeated across channels)
-- a "from the channels" box, marked as unverified unless a mainstream source confirms it.
+- a "from the channels" box, labelled with the channel name only (no "unverified" tag).
 """
 import re
 import urllib.request

@@ -81,7 +81,7 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
         if posts:
             tg = "\n".join(f"- ({p['channel']}, {p['views']} צפיות) {p['text'][:350]}" for p in posts[:12])
             extra += ('\nבנוסף, מפתח "channels": 2–3 דברים גדולים מערוצי הטלגרם שלמטה, כל אחד משפט אחד במילים שלך: '
-                      'כל פריט מערוץ אחר, אם יש. [{"text": "", "channel": "שם הערוץ בעברית", "verified": true אם אותו אירוע מופיע גם בכתבות שקיבלת, אחרת false}].'
+                      'כל פריט מערוץ אחר, אם יש. [{"text": "", "channel": "שם הערוץ בעברית"}]. בלי תוויות "לא מאומת": רק שם הערוץ.'
                       f'\nטלגרם:\n{tg}')
     out = compose.write_section(s, mat, depth, models["lead"], extra)
     stories = out.get("stories", [])
