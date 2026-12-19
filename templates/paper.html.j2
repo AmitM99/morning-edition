@@ -77,6 +77,14 @@
   <div class="sec-head"><h2 class="sec-title">{{ s.title }}</h2><div class="sec-en" dir="ltr">{{ s.title_en }}</div></div>
   <p class="sec-dek">{{ s.subtitle }}</p>
 
+  {% if s.board %}
+  <table class="board fixtures">
+    <tr><th>קבוצה</th><th>משחק אחרון</th><th>המשחק הבא</th></tr>
+    {% for b in s.board %}<tr><td class="team">{{ b.team }}</td>
+      <td>{% if b.last %}{{ b.last.home }} <b>{{ b.last.hs }}</b>, {{ b.last.away }} <b>{{ b.last.as }}</b><div class="fx-meta">{{ b.last.comp }} · {{ b.last.date }}</div>{% endif %}</td>
+      <td>{% if b.next %}{{ b.next.home }} – {{ b.next.away }}<div class="fx-meta">{{ b.next.comp }} · {{ b.next.date }} {{ b.next.time }}{% if b.next.tv %} · {{ b.next.tv }}{% endif %}</div>{% endif %}</td></tr>{% endfor %}
+  </table>
+  {% endif %}
   {% if s.tables %}
   <table class="tables"><tr>
     {% for t in s.tables %}

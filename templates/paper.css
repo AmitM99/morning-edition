@@ -272,3 +272,7 @@ section.sec .sec-head { break-after:avoid; margin-top:1mm; }
 .sec-dek { break-after:avoid; }
 section.sec-sports .tables { break-inside:avoid; }
 section.almanac { break-before:page; border-top:none; margin-top:0; }
+.fixtures { margin:1mm 0 3mm; font-size:9pt; }
+.fixtures td { text-align:right; vertical-align:top; }
+.fixtures td.team { width:24mm; font-weight:900; }
+.fx-meta { font-family:var(--label); font-size:6.2pt; color:var(--muted); }

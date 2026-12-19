@@ -70,6 +70,7 @@ sections:
     max_items: 3
     board: true                # טבלאות: ONE JSON (League/1 ליגת העל, League/10 לה ליגה). API-FOOTBALL חינמי לא מכסה עונה נוכחית
     one_leagues: {ligat_haal: 1, laliga: 10}
+    one_teams: {"ברצלונה": 135, "בית\"ר ירושלים": 2}   # ONE Team/<id>/Matches: משחק אחרון והבא, בכל המסגרות
     format: updates            # 19.12: עדכונים קצרים (תוצאות, פציעות, טבלה), לא כתבות של 230 מילים
 
   curious:

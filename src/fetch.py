@@ -179,6 +179,32 @@ def fetch_one_table(league_id: int) -> list[dict]:
         return []
 
 
+def fetch_team_board(team_id: int, name: str) -> dict | None:
+    """Last result and next match across all competitions, from ONE's team matches JSON."""
+    try:
+        d = json.loads(http_get(f"https://www.one.co.il/JSON/v6/Team/{team_id}/Matches/"))["Data"]
+    except Exception as exc:
+        print(f"[fetch] ONE matches {team_id} failed: {exc.__class__.__name__}")
+        return None
+    ms = sorted(((L["Name"]["Main"], m) for L in d.get("Leagues", []) for m in L.get("Matches", [])),
+                key=lambda x: x[1].get("DateStartEpoch", 0))
+
+    def row(lg: str, m: dict, with_score: bool) -> dict:
+        home, away = m["Home"]["Name"]["Main"], m["Away"]["Name"]["Main"]
+        when = m.get("DateStart", "")  # local Israel time
+        out = {"comp": lg, "home": home, "away": away, "date": when[8:10] + "." + when[5:7], "time": when[11:16]}
+        if with_score:
+            out["hs"], out["as"] = m["Home"]["Score"]["Match"], m["Away"]["Score"]["Match"]
+        tv = (m.get("TVChannel") or {}).get("Name", {}).get("Main")
+        if tv and not with_score:
+            out["tv"] = tv
+        return out
+
+    done = [x for x in ms if x[1].get("State") == 3]
+    todo = [x for x in ms if x[1].get("State") == 1]
+    return {"team": name, "last": row(*done[-1], True) if done else None, "next": row(*todo[0], False) if todo else None}
+
+
 def fetch_weather(lat: float, lon: float, tz: str) -> dict | None:
     url = (
         "https://api.open-meteo.com/v1/forecast"

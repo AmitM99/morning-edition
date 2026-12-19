@@ -98,8 +98,11 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
             except Exception as exc:
                 print(f"[build] telegram {h}: {exc}")
         tables = _tables(s)
+        board = [b for b in (fetch.fetch_team_board(tid, name) for name, tid in s.get("one_teams", {}).items()) if b]
+        tables = {"tables": tables, "board": board}
         out = compose.write_sports(s, mat, posts, tables, models["lead"])
-        return {**base, "tables": tables, "groups": [g for g in out.get("groups", []) if g.get("updates")],
+        return {**base, "tables": tables["tables"], "board": board,
+                "groups": [g for g in out.get("groups", []) if g.get("updates")],
                 "material": {"articles": mat, "telegram": posts}}
 
     extra = ""
