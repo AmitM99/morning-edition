@@ -271,3 +271,4 @@ section.sec { break-before:auto; margin-top:7mm; padding-top:2mm; border-top:3pt
 section.sec .sec-head { break-after:avoid; margin-top:1mm; }
 .sec-dek { break-after:avoid; }
 section.sec-sports .tables { break-inside:avoid; }
+section.almanac { break-before:page; border-top:none; margin-top:0; }

@@ -19,6 +19,44 @@ FIRST_EDITION = dt.date(2026, 12, 19)
 
 
 COUNTS = {"front": 4, "tech": 3, "economy": 3, "curious": 3, "sports": 6}
+VOCAB_LOG = ROOT / "data" / "vocab_log.json"
+REVIEW_WEEKDAY = 4  # Friday
+
+
+def _vocab_log() -> list[dict]:
+    try:
+        return json.loads(VOCAB_LOG.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def _remember_vocab(ed: dict) -> None:
+    """Append today's phrases to data/vocab_log.json (committed by the daily workflow)."""
+    e = ed.get("english")
+    if not e or not e.get("vocab"):
+        return
+    log = [x for x in _vocab_log() if x["date"] != ed["date"]]
+    log += [{"date": ed["date"], "phrase": v["phrase"], "meaning_he": v.get("meaning_he", ""),
+             "example": v.get("example", "")} for v in e["vocab"]]
+    VOCAB_LOG.parent.mkdir(exist_ok=True)
+    VOCAB_LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def _weekly_review(today: dt.date, n: int = 5) -> list[dict]:
+    """On Fridays: n phrases from the past 7 days (not today), spread across days."""
+    if today.weekday() != REVIEW_WEEKDAY:
+        return []
+    week = [x for x in _vocab_log()
+            if 1 <= (today - dt.date.fromisoformat(x["date"])).days <= 7]
+    by_day: dict[str, list] = {}
+    for x in week:
+        by_day.setdefault(x["date"], []).append(x)
+    picked, i = [], 0
+    while len(picked) < n and any(by_day.values()):
+        for d in sorted(by_day):
+            if by_day[d] and len(picked) < n:
+                picked.append(by_day[d].pop(i % 1))
+    return picked
 
 
 def _tables(s: dict) -> list[dict]:
@@ -105,7 +143,9 @@ def _english(s: dict, cfg: dict) -> dict | None:
     pieces = fetch.fetch_guardian()
     if not pieces:
         return None
-    e = compose.write_english(s, pieces[:12], cfg["models"]["items"], cfg["models"]["lead"])
+    log = _vocab_log()
+    e = compose.write_english(s, pieces[:12], cfg["models"]["items"], cfg["models"]["lead"],
+                              known=[x["phrase"] for x in log])
     import re
     order: dict[str, int] = {}
     for p in e.get("paragraphs", []):
@@ -144,6 +184,8 @@ def build_live(cfg: dict, today: dt.date) -> dict:
                  if secs.get("almanac", {}).get("enabled") else None)
         ed["sections"] = [f.result() for f in futs.values() if f.result()]
         ed["english"] = f_en.result() if f_en else None
+        if ed["english"]:
+            ed["english"]["review"] = _weekly_review(today)
         ed["almanac"] = f_alm.result() if f_alm else None
     if secs.get("weather", {}).get("enabled"):
         ed["weather"] = fetch.fetch_weather(paper["lat"], paper["lon"], paper["timezone"])
@@ -187,6 +229,8 @@ def main() -> None:
 
     out_dir = ROOT / "editions" / ("_mock" if args.mock else today.isoformat())  # mock never overwrites a real edition
     out_dir.mkdir(parents=True, exist_ok=True)
+    if not (args.mock or args.src):
+        _remember_vocab(ed)
     material = {s["key"]: s.pop("material", None) for s in ed.get("sections", [])}
     if any(material.values()):  # keep the raw material so any story can be audited later
         (out_dir / "material.json").write_text(json.dumps(material, ensure_ascii=False, indent=1), encoding="utf-8")

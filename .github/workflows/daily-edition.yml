@@ -72,7 +72,7 @@ jobs:
         run: |
           git config user.name "morning-edition-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add editions/
+          git add editions/ data/
           git commit -m "Edition $(date +%F)" || echo "nothing to commit"
           git push
 

@@ -515,7 +515,34 @@
   "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
   "level": "C1",
   "words": 816,
-  "minutes": 5
+  "minutes": 5,
+  "review": [
+   {
+    "phrase": "side hustle",
+    "meaning_he": "עבודה צדדית להכנסה נוספת לצד העבודה הראשית",
+    "example": "I'm doing a data-labelling side hustle in the evenings, so I may reply to emails late."
+   },
+   {
+    "phrase": "a slew of",
+    "meaning_he": "שפע של, הרבה מאוד (דברים)",
+    "example": "We received a slew of feedback after the product demo."
+   },
+   {
+    "phrase": "safeguards",
+    "meaning_he": "אמצעי הגנה ובקרה",
+    "example": "Before launch, we need to put safeguards in place to protect customer data."
+   },
+   {
+    "phrase": "gross annualized revenue",
+    "meaning_he": "הכנסה שנתית ברוטו (הערכה שנתית על בסיס קצב נוכחי)",
+    "example": "Our gross annualized revenue is on track to double by the end of Q2."
+   },
+   {
+    "phrase": "rote work",
+    "meaning_he": "עבודה שגרתית ומכנית שחוזרת על עצמה",
+    "example": "Let's automate the rote work so the team can focus on analysis."
+   }
+  ]
  },
  "almanac": {
   "word": "mitigate",

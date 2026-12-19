@@ -158,6 +158,9 @@
     <div class="box"><h4>COMPREHENSION</h4><ol>{% for q in e.questions %}<li>{{ q }}</li>{% endfor %}</ol>
       <p class="ans-note">Answers on the last page.</p></div>
     {% if e.your_turn %}<div class="box shade"><h4>YOUR TURN</h4><p>{{ e.your_turn }}</p></div>{% endif %}
+    {% if e.review %}<div class="box review"><h4>REVIEW OF THE WEEK</h4>
+      <p class="ans-note">What does it mean? Say one sentence of your own with it. Meanings on the last page.</p>
+      <ol>{% for r in e.review %}<li><b>{{ r.phrase }}</b></li>{% endfor %}</ol></div>{% endif %}
   </div>
 </section>
 {% endif %}
@@ -174,7 +177,9 @@
   <div class="box shade"><h4>משפט לדרך</h4><blockquote>{{ a.quote }}</blockquote><p class="src" style="margin-top:1.5mm">— {{ a.quote_author }}</p></div>
   {% if ed.english and ed.english.answers %}
   <div class="answers" dir="ltr" lang="en"><h4>ANSWERS · ENGLISH PRACTICE</h4>
-    <ol>{% for x in ed.english.answers %}<li>{{ x }}</li>{% endfor %}</ol></div>
+    <ol>{% for x in ed.english.answers %}<li>{{ x }}</li>{% endfor %}</ol>
+    {% if ed.english.review %}<h4 style="margin-top:2mm">REVIEW OF THE WEEK</h4>
+    <ol>{% for r in ed.english.review %}<li><b>{{ r.phrase }}</b> · <span dir="rtl">{{ r.meaning_he }}</span> · <i>{{ r.example }}</i></li>{% endfor %}</ol>{% endif %}</div>
   {% endif %}
   <div class="fin">❧ סוף הגיליון ❧</div>
 </section>
