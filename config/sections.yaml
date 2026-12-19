@@ -25,6 +25,7 @@ telegram:                      # ערוצים ציבוריים; משמשים כ�
   enabled: false
   channels:
     - {handle: abualiexpress, name: "אבו עלי אקספרס"}
+    - {handle: BarcaManiaIL, name: "בארסה מאניה"}   # 52.5K, פוסטים קצרים; סיגנל לברצלונה
     # להשלים: אבו צאלח, ג'רוזלם סנטר, חדשות 301 העולם הערבי (צריך את הלינקים)
 
 sections:
@@ -98,7 +99,7 @@ feeds:
   globes:            {url: "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585", name: "גלובס"}
   calcalist:         {url: "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml", name: "כלכליסט"}
   themarker:         {url: "https://www.themarker.com/srv/tm-news", name: "TheMarker"}
-  one:               {url: "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx", name: "ONE"}
+  one:               {url: "https://www.one.co.il/rss", name: "ONE"}   # 19.12: כתובת חדשה, פתוח
   sport5:            {url: "https://www.sport5.co.il/rss.aspx", name: "ספורט 5"}
   barca_en:          {url: "https://www.fcbarcelona.com/en/rss", name: "FC Barcelona"}
   davidson:          {url: "https://davidson.weizmann.ac.il/rss.xml", name: "מכון דוידסון"}
@@ -114,3 +115,14 @@ feeds:
   timesofisrael:     {url: "https://www.timesofisrael.com/feed/", name: "Times of Israel"}
   jpost:             {url: "https://rss.jpost.com/rss/rssfeedsfrontpage.aspx", name: "Jerusalem Post"}
   ynetnews:          {url: "https://www.ynetnews.com/RSS/5.xml", name: "Ynetnews"}
+  # נמצאו ונבדקו 19.12 (5 כתבות לכל פיד, ראה docs/SOURCE_AUDIT.md)
+  ynet_sport:        {url: "https://www.ynet.co.il/Integration/StoryRss3.xml", name: "ynet ספורט"}
+  ynet_economy:      {url: "https://www.ynet.co.il/Integration/StoryRss6.xml", name: "ynet כלכלה"}
+  ynet_digital:      {url: "https://www.ynet.co.il/Integration/StoryRss544.xml", name: "ynet דיגיטל"}
+  walla_tech:        {url: "https://www.walla.co.il/rss/feed/tech", name: "וואלה טק"}
+  globes_tech:       {url: "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=594", name: "גלובס טכנולוגיה"}
+  bbc_business:      {url: "https://feeds.bbci.co.uk/news/business/rss.xml", name: "BBC Business"}
+  bbc_tech:          {url: "https://feeds.bbci.co.uk/news/technology/rss.xml", name: "BBC Technology"}
+  bbc_football:      {url: "https://feeds.bbci.co.uk/sport/football/rss.xml", name: "BBC Football"}
+  guardian_business: {url: "https://www.theguardian.com/uk/business/rss", name: "The Guardian Business"}
+  guardian_tech:     {url: "https://www.theguardian.com/uk/technology/rss", name: "The Guardian Technology"}
