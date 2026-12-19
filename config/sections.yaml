@@ -107,3 +107,10 @@ feeds:
   guardian_longread: {url: "https://www.theguardian.com/news/series/the-long-read/rss", name: "The Guardian"}
   bbc_future:        {url: "https://feeds.bbci.co.uk/future/rss.xml", name: "BBC Future"}
   aeon:              {url: "https://aeon.co/feed.rss", name: "Aeon"}
+  # מועמדים (19.12, מתוך danielrosehill/Israel-News-RSS-Feeds). עוד לא משויכים למדור; נבחרים אחרי audit_sources.py
+  maariv:            {url: "https://www.maariv.co.il/Rss/RssChadashot", name: "מעריב"}
+  israelhayom:       {url: "https://www.israelhayom.co.il/rss.xml", name: "ישראל היום"}
+  themarker_all:     {url: "https://www.themarker.com/srv/tm-all-articles", name: "TheMarker (כל הכתבות)"}
+  timesofisrael:     {url: "https://www.timesofisrael.com/feed/", name: "Times of Israel"}
+  jpost:             {url: "https://rss.jpost.com/rss/rssfeedsfrontpage.aspx", name: "Jerusalem Post"}
+  ynetnews:          {url: "https://www.ynetnews.com/RSS/5.xml", name: "Ynetnews"}
