@@ -65,7 +65,7 @@
   {% endif %}
   {% if front.channels %}
   <div class="box shade channels"><h4>מהערוצים</h4>
-    <ul>{% for c in front.channels %}<li>{{ c.text }}{% if not c.verified %} <span class="unver">· לא מאומת</span>{% endif %} <span class="src">{{ c.channel }}</span></li>{% endfor %}</ul>
+    <ul>{% for c in front.channels %}<li>{{ c.text }} <span class="src">{{ c.channel }}</span></li>{% endfor %}</ul>
   </div>
   {% endif %}
   {% endif %}
