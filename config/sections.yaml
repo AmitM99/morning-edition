@@ -63,14 +63,15 @@ sections:
     teams: ["ברצלונה", "בית\"ר ירושלים"]
     competitions: ["ליגת האלופות", "ליגת העל", "לה ליגה"]
     max_items: 3
-    board: true                # טבלת "משחק אחרון / הבא". מקור נתונים: football-data.org (להחליט)
+    board: true                # טבלאות ותוצאות: API-FOOTBALL (מפתח חינמי)
+    format: updates            # 19.12: עדכונים קצרים (תוצאות, פציעות, טבלה), לא כתבות של 230 מילים
 
   curious:
     enabled: true
     title: "עוד משהו"
     title_en: "Odds & Ends"
     subtitle: "ידיעות מעניינות שלא תמצא בכותרות"
-    feeds: [davidson, atlas_obscura, smithsonian]
+    feeds: [epoch]              # 19.12: atlas/smithsonian חוסמים, דוידסון עבר כתובת
     max_items: 3
     numbered: true
 
@@ -126,3 +127,4 @@ feeds:
   bbc_football:      {url: "https://feeds.bbci.co.uk/sport/football/rss.xml", name: "BBC Football"}
   guardian_business: {url: "https://www.theguardian.com/uk/business/rss", name: "The Guardian Business"}
   guardian_tech:     {url: "https://www.theguardian.com/uk/technology/rss", name: "The Guardian Technology"}
+  epoch:             {url: "https://epoch.org.il/feed/", name: "אפוק"}   # חוסם User-Agent של Python; לשלוח UA מזוהה
