@@ -261,3 +261,13 @@ blockquote { margin:0; font-family:"FRL"; font-weight:900; font-size:17pt; line-
 .shead td { vertical-align:top; }
 .shead td.qrs { width:17mm; padding-inline-start:3mm; text-align:center; font-family:var(--label); font-weight:800; font-size:5pt; }
 .shead td.qrs img { width:14mm; height:14mm; display:block; margin:0 auto .5mm; }
+.vocab tr { break-inside:avoid; }
+.story.flag h3 { font-size:17pt; line-height:1.08; }
+.story.brief h3 { font-size:13pt; }
+.story.brief p { font-size:10.6pt; }
+
+/* 19.12: sections flow (no forced page per section) to avoid half-empty pages */
+section.sec { break-before:auto; margin-top:7mm; padding-top:2mm; border-top:3pt double var(--ink); }
+section.sec .sec-head { break-after:avoid; margin-top:1mm; }
+.sec-dek { break-after:avoid; }
+section.sec-sports .tables { break-inside:avoid; }

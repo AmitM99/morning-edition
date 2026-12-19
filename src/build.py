@@ -61,7 +61,8 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
                 print(f"[build] telegram {h}: {exc}")
         tables = _tables(s)
         out = compose.write_sports(s, mat, posts, tables, models["lead"])
-        return {**base, "tables": tables, "groups": [g for g in out.get("groups", []) if g.get("updates")]}
+        return {**base, "tables": tables, "groups": [g for g in out.get("groups", []) if g.get("updates")],
+                "material": {"articles": mat, "telegram": posts}}
 
     extra = ""
     if s.get("explainer"):
@@ -72,25 +73,31 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
                   'בדאטה, מוצר או דיפנס-טק. טיפ כללי, בלי עובדות חדשותיות ובלי שמות חברות}.')
     if s.get("telegram"):
         posts = []
-        for h in s["telegram"]:
+        for h in s["telegram"]:  # top 3 per channel, so one big channel can't fill the box
             try:
-                posts += telegram.fetch_channel(h, min_chars=80)
+                posts += sorted(telegram.fetch_channel(h, min_chars=80), key=lambda p: p["views"], reverse=True)[:3]
             except Exception as exc:
                 print(f"[build] telegram {h}: {exc}")
-        posts.sort(key=lambda p: p["views"], reverse=True)
         if posts:
             tg = "\n".join(f"- ({p['channel']}, {p['views']} צפיות) {p['text'][:350]}" for p in posts[:12])
             extra += ('\nבנוסף, מפתח "channels": 2–3 דברים גדולים מערוצי הטלגרם שלמטה, כל אחד משפט אחד במילים שלך: '
-                      '[{"text": "", "channel": "שם הערוץ בעברית", "verified": true אם אותו אירוע מופיע גם בכתבות שקיבלת, אחרת false}].'
+                      'כל פריט מערוץ אחר, אם יש. [{"text": "", "channel": "שם הערוץ בעברית", "verified": true אם אותו אירוע מופיע גם בכתבות שקיבלת, אחרת false}].'
                       f'\nטלגרם:\n{tg}')
     out = compose.write_section(s, mat, depth, models["lead"], extra)
     stories = out.get("stories", [])
+    for k, st in enumerate(stories):  # the QR / link must be one of the picked sources, never a model guess
+        allowed = [src["url"] for src in mat[k]["sources"]] if k < len(mat) else []
+        if allowed and st.get("url") not in allowed:
+            st["url"] = allowed[0]
+    for k, st in enumerate(stories):  # QR only on the flagship (story 1)
+        st["qr"] = k == 0
+        st["flag"] = k == 0
     images = {src["url"]: src.get("image", "") for st in mat for src in st["sources"]}
     for st in stories:
         st["image"] = images.get(st.get("url"), "")
     if stories and not stories[0]["image"]:  # front photo: any picked source with an image
         stories[0]["image"] = next((src["image"] for src in mat[0]["sources"] if src.get("image")), "") if mat else ""
-    return {**base, "stories": stories, "box": out.get("box"), "channels": out.get("channels")}
+    return {**base, "stories": stories, "box": out.get("box"), "channels": out.get("channels"), "material": mat}
 
 
 def _english(s: dict, cfg: dict) -> dict | None:
@@ -180,6 +187,9 @@ def main() -> None:
 
     out_dir = ROOT / "editions" / today.isoformat()
     out_dir.mkdir(parents=True, exist_ok=True)
+    material = {s["key"]: s.pop("material", None) for s in ed.get("sections", [])}
+    if any(material.values()):  # keep the raw material so any story can be audited later
+        (out_dir / "material.json").write_text(json.dumps(material, ensure_ascii=False, indent=1), encoding="utf-8")
     (out_dir / "edition.json").write_text(json.dumps(ed, ensure_ascii=False, indent=2), encoding="utf-8")
 
     html = render.render_html(ed, cfg["paper"])

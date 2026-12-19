@@ -17,8 +17,8 @@ models:
   items: claude-haiku-5-5      # הרחבת ידיעות רגילות (זול)
 
 depth:
-  lead_words: [200, 260]       # 19.12: אורך אחיד, כ-230 מילים (חצי עמוד) לכל ידיעה
-  item_words: [200, 260]       # זהה לראש מדור, בלי כתבה אחת גדולה
+  lead_words: [210, 250]       # 19.12 (אחרי המהדורה הראשונה): ידיעת דגל אחת לכל מדור, ~230 מילים + QR
+  item_words: [100, 130]       # שאר הידיעות קצרות. יעד: 12–14 עמודים, ~20 דקות
   analysis: false              # נדחה 19.12: מעדיפים טקסט רציף וטבעי
 
 telegram:                      # ערוצים ציבוריים; משמשים כסיגנל + תיבת "מהערוצים"
@@ -36,7 +36,7 @@ sections:
     subtitle: "הסיפורים החשובים של הבוקר"
     feeds: [ynet, walla, maariv]
     signal_feeds: [haaretz]      # כותרות בלבד, לדירוג
-    telegram: [abualiexpress]    # תיבת "מהערוצים"
+    telegram: [abualiexpress, arabworld301news, amitsegal, News_cabinet_news]    # תיבת "מהערוצים"
     max_items: 4                # 3-4 הסיפורים הגדולים בישראל
 
   tech:
@@ -64,7 +64,7 @@ sections:
     title_en: "The Bleachers"
     subtitle: "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל"
     feeds: [ynet_sport, one, bbc_football]
-    telegram: [BarcaManiaIL]
+    telegram: [BarcaManiaIL, beitarfans, BeitarNews, tfdchannel, HaMenorahBeitar]
     teams: ["ברצלונה", "בית\"ר ירושלים"]
     competitions: ["ליגת האלופות", "ליגת העל", "לה ליגה"]
     max_items: 3
@@ -77,7 +77,8 @@ sections:
     title: "עוד משהו"
     title_en: "Odds & Ends"
     subtitle: "ידיעות מעניינות שלא תמצא בכותרות"
-    feeds: [epoch]              # 19.12: atlas/smithsonian חוסמים, דוידסון עבר כתובת
+    feeds: [epoch_science, epoch_psychology, epoch_history]   # מגזין אפוק: רק פתיח קצר פתוח (~150–200 מילים)
+    item_words: [70, 130]      # ידיעות קצרות: המקור קצר
     max_items: 3
     numbered: true
 
@@ -135,3 +136,6 @@ feeds:
   guardian_business: {url: "https://www.theguardian.com/uk/business/rss", name: "The Guardian Business"}
   guardian_tech:     {url: "https://www.theguardian.com/uk/technology/rss", name: "The Guardian Technology"}
   epoch:             {url: "https://epoch.org.il/feed/", name: "אפוק"}   # חוסם User-Agent של Python; לשלוח UA מזוהה
+  epoch_science:     {url: "https://epoch.org.il/category/science-and-technology/feed/", name: "אפוק"}
+  epoch_psychology:  {url: "https://epoch.org.il/category/psychology/feed/", name: "אפוק"}
+  epoch_history:     {url: "https://epoch.org.il/category/history/feed/", name: "אפוק"}

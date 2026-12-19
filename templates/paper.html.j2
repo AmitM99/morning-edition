@@ -94,7 +94,7 @@
   <div class="cols updates">
     {% for g in s.groups %}
     <div class="upd-group"><h3>{{ g.title }}</h3>
-      <ul>{% for u in g.updates %}<li>{{ u.text }} <span class="src">{{ u.source }}</span></li>{% endfor %}</ul>
+      <ul>{% for u in g.updates[:5] %}<li>{{ u.text }} <span class="src">{{ u.source }}</span></li>{% endfor %}</ul>
     </div>
     {% endfor %}
   </div>
@@ -103,7 +103,7 @@
   {% if s.stories %}
   <div class="cols">
     {% for it in s.stories %}
-    <article class="story">
+    <article class="story{{ ' flag' if it.flag else ' brief' }}">
       {{ head(it, (loop.index ~ '. ') if s.numbered else '') }}
       {% for p in it.body | paras %}<p>{{ p }}</p>{% endfor %}
       {{ foot(it) }}
