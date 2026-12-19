@@ -1,0 +1,12 @@
+{% from "_masthead.j2" import masthead with context %}
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><style>{{ fonts_css | safe }}{{ css | safe }}</style></head>
+<body>
+<section class="page">
+  <div class="compare">
+  {% for v, label in [('classic','א · עברית קלאסית (פרנק-ריהל)'), ('gothic','ב · גותי, כמו בסרטון'), ('rashi','ג · כתב רש"י')] %}
+    <div class="cell"><span class="label">{{ label }}</span>{{ masthead(paper, ed, v) }}</div>
+  {% endfor %}
+  </div>
+</section>
+</body></html>

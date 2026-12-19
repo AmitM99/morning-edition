@@ -1,0 +1,22 @@
+{% macro masthead(paper, ed, variant) -%}
+<header class="mh-{{ variant }}">
+  <div class="ears">
+    <div class="ear"><div class="in">
+      {% if ed.weather %}<b><bdi dir="ltr">{{ ed.weather.max }}°/{{ ed.weather.min }}°</bdi></b>{{ paper.city }}<br>{{ weather_text.get(ed.weather.code, '') }}{% else %}<b>—</b>{{ paper.city }}{% endif %}
+    </div></div>
+    <div class="logo-wrap">
+      {% if variant == 'gothic' %}
+        <h1 class="logo" dir="ltr">{{ paper.name_en }}</h1>
+        <div class="logo-he">{{ paper.name }}</div>
+      {% else %}
+        <h1 class="logo">{{ paper.name }}</h1>
+      {% endif %}
+      <div class="motto">{{ paper.motto }}</div>
+    </div>
+    <div class="ear"><div class="in">
+      <b>{{ paper.edition_prefix }} {{ ed.number }}</b>מהדורת בוקר<br>מחיר: כוס קפה
+    </div></div>
+  </div>
+  <div class="mast-line"><span>{{ ed.date_he }}</span><span>{{ paper.tagline }}</span><span>{{ ed.hebdate or '' }}</span></div>
+</header>
+{%- endmacro %}

@@ -1,0 +1,275 @@
+{
+  "weather": {
+    "max": 19,
+    "min": 11,
+    "rain": 40,
+    "code": 61
+  },
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "הסיפורים החשובים של הבוקר",
+      "lead": {
+        "kicker": "הסיפור של הבוקר",
+        "headline": "כאן תופיע הכותרת הראשית: שתי שורות, חזקה וקצרה",
+        "summary": "זהו טקסט דמה לבדיקת העיצוב בלבד. בריצה אמיתית Claude יבחר את הידיעה החשובה ביותר מתוך מקורות החדשות, ויכתוב תקציר של שלושה עד ארבעה משפטים במילים שלו: מה קרה, למה זה חשוב, ומה צפוי בהמשך.",
+        "source": "דוגמה · ynet",
+        "url": "https://example.com/front",
+        "image": "sample/placeholder_photo.jpg",
+        "image_caption": "תמונה לדוגמה (נוצרה במחשב). בריצה אמיתית: תמונת הכתבה מה-RSS, בגווני אפור"
+      },
+      "items": [
+        {
+          "headline": "ידיעה שנייה בחשיבותה מחדשות היום",
+          "summary": "תקציר דמה של שניים-שלושה משפטים, כדי לבדוק איך נראה טור צר עם טקסט עברי ושבירת שורות.",
+          "source": "דוגמה · וואלה",
+          "url": "https://example.com/1"
+        },
+        {
+          "headline": "ידיעה שלישית: כותרת קצת יותר ארוכה מהרגיל",
+          "summary": "עוד תקציר דמה. כאן תופיע ידיעה מתחום אחר כדי שהשער ירגיש מגוון.",
+          "source": "דוגמה · הארץ",
+          "url": "https://example.com/2"
+        },
+        {
+          "headline": "ידיעה רביעית בשער",
+          "summary": "תקציר דמה קצר לבדיקת יישור הטורים בתחתית העמוד.",
+          "source": "דוגמה · ynet",
+          "url": "https://example.com/3"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "lead": {
+        "tag": "AI",
+        "headline": "הידיעה המרכזית בעולם הבינה המלאכותית תופיע כאן",
+        "summary": "טקסט דמה. כאן Claude יסכם את הידיעה החשובה בטכנולוגיה ויסביר במשפט אחד למה היא רלוונטית למי שעובד עם דאטה ומוצר. התקציר נכתב במילים שלו, והכתבה המלאה זמינה דרך הקוד.",
+        "source": "דוגמה · גיקטיים",
+        "url": "https://example.com/tech"
+      },
+      "items": [
+        {
+          "tag": "סטארט-אפים",
+          "headline": "חברה ישראלית בתחום הדאטה השלימה גיוס",
+          "summary": "תקציר דמה של ידיעה מהאקוסיסטם המקומי.",
+          "source": "דוגמה · כלכליסט טק",
+          "url": "https://example.com/t1"
+        },
+        {
+          "tag": "כלים",
+          "headline": "כלי חדש למפתחים שכדאי להכיר",
+          "summary": "תקציר דמה: מה הכלי עושה ולמי הוא מתאים.",
+          "source": "דוגמה · The Verge",
+          "url": "https://example.com/t2"
+        },
+        {
+          "tag": "מחקר",
+          "headline": "מחקר חדש על מודלי שפה",
+          "summary": "תקציר דמה של ממצא מחקרי בשני משפטים.",
+          "source": "דוגמה · גיקטיים",
+          "url": "https://example.com/t3"
+        },
+        {
+          "tag": "חומרה",
+          "headline": "שבבים, מעבדים ומה שביניהם",
+          "summary": "תקציר דמה נוסף לבדיקת צפיפות העמוד.",
+          "source": "דוגמה · The Verge",
+          "url": "https://example.com/t4"
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "הכלכלן",
+      "title_en": "The Ledger",
+      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+      "lead": {
+        "tag": "מאקרו",
+        "headline": "הידיעה הכלכלית המרכזית של הבוקר",
+        "summary": "טקסט דמה. Claude יסכם את הידיעה ויסביר אותה בשפה פשוטה, בלי להניח ידע מוקדם. המטרה: ללמוד משהו חדש כל בוקר, לא רק לדעת מה קרה.",
+        "source": "דוגמה · גלובס",
+        "url": "https://example.com/eco"
+      },
+      "items": [
+        {
+          "tag": "שוק ההון",
+          "headline": "ידיעה משוק ההון",
+          "summary": "תקציר דמה של שני משפטים.",
+          "source": "דוגמה · כלכליסט",
+          "url": "https://example.com/e1"
+        },
+        {
+          "tag": "נדל\"ן",
+          "headline": "ידיעה מתחום הדיור",
+          "summary": "תקציר דמה של שני משפטים.",
+          "source": "דוגמה · TheMarker",
+          "url": "https://example.com/e2"
+        },
+        {
+          "tag": "עולם",
+          "headline": "ידיעה מהכלכלה העולמית",
+          "summary": "תקציר דמה של שני משפטים.",
+          "source": "דוגמה · גלובס",
+          "url": "https://example.com/e3"
+        }
+      ],
+      "box": {
+        "title": "מושג היום",
+        "term": "אינפלציה",
+        "text": "טקסט דמה להסבר מושג: עלייה כללית ומתמשכת ברמת המחירים במשק. בריצה אמיתית Claude יבחר מושג שקשור לאחת הידיעות בעמוד ויסביר אותו עם דוגמה מהידיעה."
+      }
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+      "board": [
+        {
+          "team": "ברצלונה",
+          "last": "דוגמה 2:1",
+          "next": "לה ליגה · שבת 21:00"
+        },
+        {
+          "team": "בית\"ר ירושלים",
+          "last": "דוגמה 1:1",
+          "next": "ליגת העל · שני 20:30"
+        },
+        {
+          "team": "ליגת האלופות",
+          "last": "שלב הליגה",
+          "next": "המחזור הבא בינואר"
+        }
+      ],
+      "lead": {
+        "tag": "ברצלונה",
+        "headline": "כותרת ראשית מעולם הספורט תופיע כאן",
+        "summary": "טקסט דמה. Claude יבחר את הסיפור הגדול של הבוקר מתוך הקבוצות והמסגרות שבחרת, ויכתוב תקציר קצר עם ההקשר.",
+        "source": "דוגמה · ONE",
+        "url": "https://example.com/s"
+      },
+      "items": [
+        {
+          "tag": "בית\"ר",
+          "headline": "ידיעה על בית\"ר ירושלים",
+          "summary": "תקציר דמה.",
+          "source": "דוגמה · ספורט 5",
+          "url": "https://example.com/s1"
+        },
+        {
+          "tag": "ליגת העל",
+          "headline": "אירוע מעניין בליגת העל",
+          "summary": "תקציר דמה.",
+          "source": "דוגמה · ONE",
+          "url": "https://example.com/s2"
+        },
+        {
+          "tag": "אירופה",
+          "headline": "ידיעה מליגת האלופות",
+          "summary": "תקציר דמה.",
+          "source": "דוגמה · ONE",
+          "url": "https://example.com/s3"
+        }
+      ]
+    },
+    {
+      "key": "curious",
+      "title": "עוד משהו",
+      "title_en": "Odds & Ends",
+      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+      "numbered": true,
+      "items": [
+        {
+          "tag": "מדע",
+          "headline": "תגלית מדעית קטנה ומפתיעה",
+          "summary": "תקציר דמה של ידיעה מעניינת מעולם המדע, בשניים-שלושה משפטים.",
+          "source": "דוגמה · מכון דוידסון",
+          "url": "https://example.com/c1"
+        },
+        {
+          "tag": "היסטוריה",
+          "headline": "סיפור היסטורי שלא הכרת",
+          "summary": "תקציר דמה של סיפור מהעבר.",
+          "source": "דוגמה · Smithsonian",
+          "url": "https://example.com/c2"
+        },
+        {
+          "tag": "מקומות",
+          "headline": "מקום מוזר בעולם",
+          "summary": "תקציר דמה על מקום מיוחד.",
+          "source": "דוגמה · Atlas Obscura",
+          "url": "https://example.com/c3"
+        },
+        {
+          "tag": "טבע",
+          "headline": "עובדה מפתיעה מהטבע",
+          "summary": "תקציר דמה.",
+          "source": "דוגמה · מכון דוידסון",
+          "url": "https://example.com/c4"
+        },
+        {
+          "tag": "תרבות",
+          "headline": "משהו מעולם התרבות",
+          "summary": "תקציר דמה.",
+          "source": "דוגמה · Smithsonian",
+          "url": "https://example.com/c5"
+        }
+      ]
+    }
+  ],
+  "english": {
+    "title": "[Sample] A long read worth your morning coffee",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/news/series/the-long-read",
+    "level": "B2–C1",
+    "teaser": "This is placeholder text for layout testing. In a live run, Claude picks one engaging long-form piece and introduces it in three or four sentences of its own. Then you scan the code and read the full article on your phone.",
+    "why_read": "טקסט דמה: משפט אחד בעברית למה שווה לקרוא.",
+    "vocab": [
+      {
+        "word": "meticulous",
+        "meaning_he": "קפדני, מדוקדק",
+        "example": "She kept meticulous notes on every experiment."
+      },
+      {
+        "word": "to undermine",
+        "meaning_he": "לערער, להחליש",
+        "example": "Constant interruptions undermine deep work."
+      },
+      {
+        "word": "nuance",
+        "meaning_he": "דקות, ניואנס",
+        "example": "The report missed the nuance of the debate."
+      },
+      {
+        "word": "trade-off",
+        "meaning_he": "פשרה בין חלופות",
+        "example": "Every design choice involves a trade-off."
+      },
+      {
+        "word": "to hinge on",
+        "meaning_he": "להיות תלוי ב-",
+        "example": "The deal hinges on one signature."
+      }
+    ],
+    "questions": [
+      "What is the main argument of the piece?",
+      "Which example surprised you most, and why?",
+      "Do you agree with the author's conclusion?"
+    ]
+  },
+  "almanac": {
+    "word": "serendipity",
+    "word_ipa": "/ˌser.ənˈdɪp.ə.ti/",
+    "word_meaning": "מזל טוב בלתי צפוי, תגלית מקרית",
+    "word_example": "Finding that article was pure serendipity.",
+    "quote": "הדרך הטובה ביותר לחזות את העתיד היא ליצור אותו.",
+    "quote_author": "מיוחס לפיטר דרוקר",
+    "prompt": "מה הדבר האחד שאם תעשה היום, השבוע ירגיש מוצלח?"
+  }
+}

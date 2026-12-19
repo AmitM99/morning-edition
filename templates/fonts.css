@@ -1,0 +1,22 @@
+/* Local fonts (SIL OFL). render.py inlines them as data URIs, so HTML and PDF work offline. */
+@font-face { font-family:"FRL"; font-weight:400; src:url(fonts/frank-ruhl-libre-hebrew-400-normal.woff); }
+@font-face { font-family:"FRL"; font-weight:500; src:url(fonts/frank-ruhl-libre-hebrew-500-normal.woff); }
+@font-face { font-family:"FRL"; font-weight:700; src:url(fonts/frank-ruhl-libre-hebrew-700-normal.woff); }
+@font-face { font-family:"FRL"; font-weight:900; src:url(fonts/frank-ruhl-libre-hebrew-900-normal.woff); }
+@font-face { font-family:"FRL Latin"; font-weight:400; src:url(fonts/frank-ruhl-libre-latin-400-normal.woff); }
+@font-face { font-family:"FRL Latin"; font-weight:700; src:url(fonts/frank-ruhl-libre-latin-700-normal.woff); }
+@font-face { font-family:"FRL Latin"; font-weight:900; src:url(fonts/frank-ruhl-libre-latin-900-normal.woff); }
+@font-face { font-family:"Rashi"; font-weight:700; src:url(fonts/noto-rashi-hebrew-hebrew-700-normal.woff); }
+@font-face { font-family:"Rashi"; font-weight:900; src:url(fonts/noto-rashi-hebrew-hebrew-900-normal.woff); }
+@font-face { font-family:"Gothic"; font-weight:400; src:url(fonts/unifrakturmaguntia-latin-400-normal.woff); }
+@font-face { font-family:"Playfair"; font-weight:400; src:url(fonts/playfair-display-latin-400-normal.woff); }
+@font-face { font-family:"Playfair"; font-weight:900; src:url(fonts/playfair-display-latin-900-normal.woff); }
+@font-face { font-family:"Playfair"; font-weight:700; font-style:italic; src:url(fonts/playfair-display-latin-700-italic.woff); }
+@font-face { font-family:"Playfair"; font-weight:900; font-style:italic; src:url(fonts/playfair-display-latin-900-italic.woff); }
+@font-face { font-family:"Baskerville"; font-weight:400; src:url(fonts/libre-baskerville-latin-400-normal.woff); }
+@font-face { font-family:"Baskerville"; font-weight:700; src:url(fonts/libre-baskerville-latin-700-normal.woff); }
+@font-face { font-family:"Baskerville"; font-weight:400; font-style:italic; src:url(fonts/libre-baskerville-latin-400-italic.woff); }
+@font-face { font-family:"Heebo"; font-weight:500; src:url(fonts/heebo-hebrew-500-normal.woff); }
+@font-face { font-family:"Heebo"; font-weight:800; src:url(fonts/heebo-hebrew-800-normal.woff); }
+@font-face { font-family:"Heebo Latin"; font-weight:500; src:url(fonts/heebo-latin-500-normal.woff); }
+@font-face { font-family:"Heebo Latin"; font-weight:800; src:url(fonts/heebo-latin-800-normal.woff); }

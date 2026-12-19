@@ -1,0 +1,109 @@
+# הגדרות העיתון. כל מדור ניתן להפעלה/כיבוי עם enabled. סדר המדורים = סדר העמודים.
+paper:
+  name: "דואר הבוקר"          # השם בעברית (נבחר זמנית, אפשר להחליף)
+  name_en: "The Mered Tribune" # לראש הגותי
+  motto: "כל מה שצריך לדעת, ולא יותר"
+  tagline: "עיתון אישי · מהדורה יומית"
+  edition_prefix: "גיליון"
+  masthead: gothic             # classic | gothic | rashi
+  city: "תל אביב"
+  lat: 32.0853
+  lon: 34.7818
+  timezone: "Asia/Jerusalem"
+  device: kindle               # Kindle Paperwhite 12th gen: 7", 1264x1680, 300ppi, 16 גווני אפור
+
+models:
+  lead: claude-sonnet-5-5      # שער + ראשי מדורים
+  items: claude-haiku-5-5      # הרחבת ידיעות רגילות (זול)
+
+depth:
+  lead_words: [120, 180]       # טווח מילים לראש מדור
+  item_words: [70, 110]        # טווח מילים לידיעה
+  analysis: false              # נדחה 19.12: מעדיפים טקסט רציף וטבעי
+
+telegram:                      # ערוצים ציבוריים; משמשים כסיגנל + תיבת "מהערוצים"
+  enabled: false
+  channels:
+    - {handle: abualiexpress, name: "אבו עלי אקספרס"}
+    # להשלים: אבו צאלח, ג'רוזלם סנטר, חדשות 301 העולם הערבי (צריך את הלינקים)
+
+sections:
+  front:
+    enabled: true
+    title: "השער"
+    title_en: "The Front Page"
+    subtitle: "הסיפורים החשובים של הבוקר"
+    feeds: [ynet, walla, haaretz]
+    max_items: 3
+
+  tech:
+    enabled: true
+    title: "המעבדה"
+    title_en: "The Lab"
+    subtitle: "טכנולוגיה, AI ודאטה"
+    feeds: [geektime, calcalistech, theverge]
+    max_items: 3
+
+  economy:
+    enabled: true
+    title: "הכלכלן"
+    title_en: "The Ledger"
+    subtitle: "מה קרה בכלכלה, ומושג אחד ללמוד"
+    feeds: [globes, calcalist, themarker]
+    max_items: 3
+    explainer: true            # תיבת "מושג היום": Claude מסביר מושג כלכלי שקשור לידיעה
+
+  sports:
+    enabled: true
+    title: "היציע"
+    title_en: "The Bleachers"
+    subtitle: "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל"
+    feeds: [one, sport5, barca_en]
+    teams: ["ברצלונה", "בית\"ר ירושלים"]
+    competitions: ["ליגת האלופות", "ליגת העל", "לה ליגה"]
+    max_items: 3
+    board: true                # טבלת "משחק אחרון / הבא". מקור נתונים: football-data.org (להחליט)
+
+  curious:
+    enabled: true
+    title: "עוד משהו"
+    title_en: "Odds & Ends"
+    subtitle: "ידיעות מעניינות שלא תמצא בכותרות"
+    feeds: [davidson, atlas_obscura, smithsonian]
+    max_items: 3
+    numbered: true
+
+  english:
+    enabled: true
+    title: "English Practice"
+    feeds: [guardian_longread, bbc_future, aeon]
+    level: "B2-C1"
+    vocab_count: 7
+    questions: 3
+
+  almanac:
+    enabled: true
+
+  weather:
+    enabled: true
+
+# כתובות RSS: לאמת בסשן הראשון (חלקן עלולות להשתנות)
+feeds:
+  ynet:              {url: "https://www.ynet.co.il/Integration/StoryRss2.xml", name: "ynet"}
+  walla:             {url: "https://rss.walla.co.il/feed/1", name: "וואלה"}
+  haaretz:           {url: "https://www.haaretz.co.il/srv/htz---all-articles", name: "הארץ"}
+  geektime:          {url: "https://www.geektime.co.il/feed/", name: "גיקטיים"}
+  calcalistech:      {url: "https://www.calcalist.co.il/GeneralRSS/0,16335,L-4,00.xml", name: "כלכליסט טק"}
+  theverge:          {url: "https://www.theverge.com/rss/index.xml", name: "The Verge"}
+  globes:            {url: "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585", name: "גלובס"}
+  calcalist:         {url: "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml", name: "כלכליסט"}
+  themarker:         {url: "https://www.themarker.com/srv/tm-news", name: "TheMarker"}
+  one:               {url: "https://www.one.co.il/cat/coop/xml/rss/newsfeed.aspx", name: "ONE"}
+  sport5:            {url: "https://www.sport5.co.il/rss.aspx", name: "ספורט 5"}
+  barca_en:          {url: "https://www.fcbarcelona.com/en/rss", name: "FC Barcelona"}
+  davidson:          {url: "https://davidson.weizmann.ac.il/rss.xml", name: "מכון דוידסון"}
+  atlas_obscura:     {url: "https://www.atlasobscura.com/feeds/latest", name: "Atlas Obscura"}
+  smithsonian:       {url: "https://www.smithsonianmag.com/rss/latest_articles/", name: "Smithsonian"}
+  guardian_longread: {url: "https://www.theguardian.com/news/series/the-long-read/rss", name: "The Guardian"}
+  bbc_future:        {url: "https://feeds.bbci.co.uk/future/rss.xml", name: "BBC Future"}
+  aeon:              {url: "https://aeon.co/feed.rss", name: "Aeon"}

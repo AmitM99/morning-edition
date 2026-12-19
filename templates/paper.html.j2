@@ -1,0 +1,139 @@
+{% from "_masthead.j2" import masthead with context %}
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ paper.name }} · {{ ed.date }}</title>
+<style>{{ fonts_css | safe }}{{ css | safe }}</style>
+</head>
+<body>
+{% set ns = namespace(page=1) %}
+{% set secs = ed.sections %}
+{% set n_secs = secs|length %}
+
+{# ================= FRONT PAGE ================= #}
+<section class="page front">
+  {{ masthead(paper, ed, paper.masthead) }}
+  {% set front = secs[0] if secs else None %}
+  {% if front and front.lead %}
+  <article class="front-lead">
+    <div class="kicker">{{ front.lead.kicker or 'הסיפור של הבוקר' }}</div>
+    <h2>{{ front.lead.headline }}</h2>
+    {% if front.lead.image_data %}
+    <figure class="photo"><img src="{{ front.lead.image_data }}" alt="">
+      <figcaption>{{ front.lead.image_caption or ('צילום: ' ~ front.lead.source) }}</figcaption></figure>
+    {% endif %}
+    <p class="dek">{{ front.lead.summary }}</p>
+    <span class="src">{{ front.lead.source }}</span>
+  </article>
+  <table class="front-cols"><tr>
+    {% for it in front["items"][:3] %}
+    <td class="story">
+      <h3>{{ it.headline }}</h3>
+      <p>{{ it.summary }}</p>
+      <span class="src">{{ it.source }}</span>
+    </td>
+    {% endfor %}
+  </tr></table>
+  {% endif %}
+  <div class="inside-strip">
+    <b>בגיליון:</b>
+    {% for s in secs[1:] %}{{ s.title }} <span>{{ loop.index + 1 }}</span> · {% endfor %}
+    {% if ed.english %}English <span>{{ n_secs + 1 }}</span> · {% endif %}
+    {% if ed.almanac %}האלמנך <span>{{ n_secs + 2 }}</span>{% endif %}
+  </div>
+  <footer class="pfoot"><span>{{ paper.edition_prefix }} {{ ed.number }} · נדפס על ידי Claude</span><span>1</span></footer>
+</section>
+
+{# ================= SECTION PAGES ================= #}
+{% for s in secs[1:] %}{% set ns.page = ns.page + 1 %}
+<section class="page sec-{{ s.key }}">
+  <div class="runhead"><span class="mini">{{ paper.name }}</span><span class="meta">{{ ed.date_he }} · עמוד {{ ns.page }}</span></div>
+  <div class="sec-head"><h2 class="sec-title">{{ s.title }}</h2><div class="sec-en" dir="ltr">{{ s.title_en }}</div></div>
+  <p class="sec-dek">{{ s.subtitle }}</p>
+
+  {% if s.lead %}
+  <table class="story lead-story"><tr>
+    <td>
+      {% if s.lead.tag %}<span class="tag">{{ s.lead.tag }}</span>{% endif %}
+      <h3>{{ s.lead.headline }}</h3>
+      <p>{{ s.lead.summary }}</p>
+      <span class="src">{{ s.lead.source }}</span>
+    </td>
+    <td class="qrcell"><img class="qr" src="{{ s.lead.url | qr }}" alt=""><div class="qr-cap">לכתבה המלאה</div></td>
+  </tr></table>
+  {% endif %}
+
+  {% if s.board %}
+  <table class="board">
+    <tr><th>קבוצה</th><th>משחק אחרון</th><th>המשחק הבא</th></tr>
+    {% for b in s.board %}<tr><td class="team">{{ b.team }}</td><td class="res">{{ b.last }}</td><td>{{ b.next }}</td></tr>{% endfor %}
+  </table>
+  {% endif %}
+
+  <div class="cols">
+    {% for it in s["items"] %}
+    <article class="story">
+      {% if it.tag %}<span class="tag">{{ it.tag }}</span>{% endif %}
+      <h3>{% if s.numbered %}<span class="num">{{ loop.index }}</span>{% endif %}{{ it.headline }}</h3>
+      <p>{{ it.summary }}</p>
+      <span class="src">{{ it.source }}</span>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% if s.box %}
+  <div class="box shade">
+    <h4>{{ s.box.title }}</h4>
+    <div class="term">{{ s.box.term }}</div>
+    <p>{{ s.box.text }}</p>
+  </div>
+  {% endif %}
+  <footer class="pfoot"><span>{{ paper.edition_prefix }} {{ ed.number }} · נדפס על ידי Claude</span><span>{{ ns.page }}</span></footer>
+</section>
+{% endfor %}
+
+{# ================= ENGLISH ================= #}
+{% if ed.english %}{% set ns.page = ns.page + 1 %}{% set e = ed.english %}
+<section class="page english" dir="ltr" lang="en">
+  <div class="runhead"><span class="mini">The Morning Read</span><span class="meta">PAGE {{ ns.page }}</span></div>
+  <div class="sec-head"><h2 class="sec-title">English Practice</h2><div class="sec-en" dir="rtl">{{ e.why_read }}</div></div>
+  <p class="sec-dek">One good read a day · level {{ e.level or 'B2–C1' }}</p>
+  <table class="lead-story"><tr>
+    <td>
+      <span class="tag">{{ e.source | upper }}</span>
+      <h3 class="en-title">{{ e.title }}</h3>
+      <p class="en-teaser">{{ e.teaser }}</p>
+    </td>
+    <td class="qrcell"><img class="qr" style="width:22mm;height:22mm" src="{{ e.url | qr }}" alt=""><div class="qr-cap">THE FULL STORY</div></td>
+  </tr></table>
+  <div class="en-grid">
+    <div class="vocab"><div class="label">WORDS TO WATCH</div>
+      <dl>{% for v in e.vocab %}<dt>{{ v.word }} <span class="he" dir="rtl">· {{ v.meaning_he }}</span></dt><dd>{{ v.example }}</dd>{% endfor %}</dl>
+    </div>
+    <div class="questions"><div class="label">AFTER READING</div>
+      <ol>{% for q in e.questions %}<li>{{ q }}</li>{% endfor %}</ol>
+    </div>
+  </div>
+  <footer class="pfoot"><span>NO. {{ ed.number }} · PRINTED BY CLAUDE</span><span>{{ ns.page }}</span></footer>
+</section>
+{% endif %}
+
+{# ================= ALMANAC ================= #}
+{% if ed.almanac %}{% set ns.page = ns.page + 1 %}{% set a = ed.almanac %}
+<section class="page almanac">
+  <div class="runhead"><span class="mini">{{ paper.name }}</span><span class="meta">{{ ed.date_he }} · עמוד {{ ns.page }}</span></div>
+  <div class="sec-head"><h2 class="sec-title">האלמנך</h2><div class="sec-en" dir="ltr">The Almanac</div></div>
+  <p class="sec-dek">מילה, שאלה ומשפט לדרך</p>
+  <table class="alm-grid"><tr>
+    <td class="box"><h4>מילת היום</h4><div class="word">{{ a.word }}</div><div class="ipa">{{ a.word_ipa or '' }}</div><p style="margin-top:1.5mm">{{ a.word_meaning }}</p><p class="ipa">“{{ a.word_example }}”</p></td>
+    <td class="gap"></td><td class="box inverse"><h4>שאלת היום</h4><p class="prompt">{{ a.prompt }}</p><p style="font-size:8pt">במחברת. עשר דקות, בלי עריכה.</p></td>
+  </tr></table>
+  <div class="box shade"><h4>משפט לדרך</h4><blockquote>{{ a.quote }}</blockquote><p class="src" style="margin-top:1.5mm">— {{ a.quote_author }}</p></div>
+  <div class="fin">❧ סוף הגיליון ❧</div>
+  <footer class="pfoot"><span>{{ paper.edition_prefix }} {{ ed.number }} · נדפס על ידי Claude</span><span>{{ ns.page }}</span></footer>
+</section>
+{% endif %}
+</body>
+</html>

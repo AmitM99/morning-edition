@@ -1,0 +1,260 @@
+{
+  "weather": null,
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "הסיפורים החשובים של הבוקר",
+      "lead": {
+        "kicker": "ירושלים · לילה של עימותים",
+        "headline": "מחאת חרדים נגד עבודות הרכבת הקלה הסלימה לאלימות",
+        "summary": "מפגינים נגד עבודות הקו ברחוב בר אילן הציתו תחנות והשחיתו רכבים. שוטרים ולוחמי מג\"ב השתמשו ברימוני הלם, ויו\"ר הכנסת הזהיר מהידרדרות השיח לאלימות.",
+        "source": "זמן ישראל · הארץ",
+        "url": "https://www.zman.co.il/751163/",
+        "image": "sample/placeholder_photo.jpg",
+        "image_caption": "מקום לתמונת הכתבה. בגרסה האוטומטית תיכנס כאן התמונה מה-RSS, מעובדת לגווני אפור"
+      },
+      "items": [
+        {
+          "headline": "איזנקוט: לא נעמוד מנגד מול אלימות נגד אזרחים ערבים",
+          "summary": "ראש הממשלה גינה את הפגנות הימין האלימות של השבוע והזהיר שהן עלולות לגבות מחיר דמים.",
+          "source": "הארץ",
+          "url": "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000?liveBlogItemId=527307518"
+        },
+        {
+          "headline": "ניסוי שיגור של מערכת הנעה רקטית במרכז",
+          "summary": "משרד הביטחון מסר שהניסוי, שבוצע מבסיס במרכז הארץ, תוכנן מראש והתנהל כמתוכנן. מי שראו שובל בשמיים יכולים להירגע.",
+          "source": "i24NEWS",
+          "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-18"
+        },
+        {
+          "headline": "מועצת הביטחון: ליוניפי\"ל יישארו סמכויות גם אחרי המנדט",
+          "summary": "ההצעה הצרפתית מאפשרת לכוח להמשיך לדווח על יישום החלטה 1701 ולסייע בפינוי מוקשים.",
+          "source": "הארץ",
+          "url": "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000?liveBlogItemId=442900754"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "lead": {
+        "tag": "AI · מדע",
+        "headline": "Anthropic מציעה עד 100 מיליון דולר לבדיקת השערות של Claude",
+        "summary": "Anthropic השיקה את Claude Conjectures, קטלוג פתוח של \"תגליות מועמדות\" בביולוגיה שהמודל ניסח ושעוד לא עברו ביקורת עמיתים. במקביל החברה מציעה מענקים בהיקף כולל של עד 100 מיליון דולר למדענים שיבדקו את ההשערות במעבדה. במילים אחרות, במקום לבקש מה-AI לסכם מחקר קיים, נותנים לו להציע כיווני מחקר ומשלמים לבני אדם שיאששו או יפריכו אותם. באותו יום החברה הרחיבה גם את יכולות הקול של Claude, עם הכתבה מהירה ושליטה במשימות בדיבור.",
+        "source": "The Neuron · KillTheAI",
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+      },
+      "items": [
+        {
+          "tag": "סייבר",
+          "headline": "גוגל משחררת מודל סייבר רק לשותפים נבחרים",
+          "summary": "Gemini Titanium זמין רק לגופים שעברו סינון, ולא לציבור. לפי הנתונים שגוגל פרסמה, חברת Wiz מצאה בעזרתו בתוך 10 שעות חולשות שמודל קודם פספס אחרי יותר מ-400 שעות סריקה. בניסוי של 48 שעות, חמישה חוקרים חיצוניים איתרו יותר מ-100 חולשות קריטיות שלא היו ידועות.",
+          "source": "DataForge",
+          "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-18/"
+        },
+        {
+          "tag": "רגולציה",
+          "headline": "ארבע מדינות בארה\"ב מבקשות לעצור אימון מודלים",
+          "summary": "ארבע מדינות פנו לבית המשפט בבקשה להשהות את אימון המודלים המתקדמים במעבדות הגדולות. באותו יום מיקרוסופט ואמזון הצטרפו לאמנת הבטיחות הוולונטרית של הבית הלבן, שעליה חתמו קודם שש חברות.",
+          "source": "DataForge · KillTheAI",
+          "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-18/"
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "הכלכלן",
+      "title_en": "The Ledger",
+      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+      "lead": {
+        "tag": "תקציב",
+        "headline": "דיוני תקציב 2027 נפתחים ביום ראשון, עם בור היסטורי",
+        "summary": "לפי דיווח בכלכליסט, האוצר ייכנס לדיונים כשהפער בין ההוצאות המתוכננות להכנסות גדול במיוחד. המשמעות: הממשלה החדשה תצטרך לבחור בין קיצוצים, העלאת מסים או הגדלת החוב.",
+        "source": "כלכליסט",
+        "url": "http://calcalist.co.il/"
+      },
+      "items": [
+        {
+          "tag": "שוק ההון",
+          "headline": "ת\"א 35 עלה, הדולר ירד ל-3.36 שקלים",
+          "summary": "ביום חמישי המניות הגדולות הובילו עלייה של כ-0.85% במדד, אף שרוב המניות בשוק ירדו. השקל התחזק מול הדולר והיורו.",
+          "source": "SKN · TheMarker",
+          "url": "https://www.themarker.com/markets/2026-12-17/ty-article-live/000001a2-82f3-d2a0-a7f3-9bf77de60000"
+        },
+        {
+          "tag": "סחר",
+          "headline": "איזנקוט למודי: נקדם הסכם סחר חופשי עם הודו",
+          "summary": "בשיחה עם ראש ממשלת הודו התחייב ראש הממשלה לקדם הסכם שיוריד מכסים בין המדינות.",
+          "source": "הארץ",
+          "url": "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000?liveBlogItemId=1882988817"
+        }
+      ],
+      "box": {
+        "title": "מושג היום",
+        "term": "גירעון תקציבי",
+        "text": "כשהמדינה מוציאה יותר ממה שהיא גובה במסים, ההפרש הוא גירעון, ומממנים אותו בהלוואות. גירעון מתמשך מגדיל את החוב ואת הריבית עליו. זה ה\"בור\" שעליו ידונו ביום ראשון."
+      }
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+      "board": [
+        {
+          "team": "ברצלונה",
+          "last": "3:0 על סרגוסה (גביע)",
+          "next": "לה ליגה · ריאל סוסיאדד · שבת"
+        },
+        {
+          "team": "בית\"ר ירושלים",
+          "last": "1:0 על הפועל ת\"א",
+          "next": "מכבי נתניה (ח) · שבת 19:30"
+        },
+        {
+          "team": "ליגת האלופות",
+          "last": "ברצה 2:1 על סיטי",
+          "next": "שלב הליגה נמשך"
+        }
+      ],
+      "lead": {
+        "tag": "גביע המלך",
+        "headline": "ההגרלה נפלה: ברצלונה תתארח אצל ספורטינג חיחון",
+        "summary": "בהגרלת שמינית הגמר שנערכה היום שובצה ברצלונה מול קבוצה מהליגה השנייה, במשחק יחיד בחוץ שייערך ב-5 עד 7 בינואר. גם ריאל מדריד ואטלטיקו קיבלו יריבות מליגות נמוכות.",
+        "source": "beIN Sports · Yahoo Sports",
+        "url": "https://www.beinsports.com/en-us/soccer/copa-del-rey/articles/2026-27-copa-del-rey-draw-all-the-round-of-16-matchups-2026-12-18"
+      },
+      "items": [
+        {
+          "tag": "בית\"ר",
+          "headline": "אנטווי הכריע: בית\"ר ניצחה את הפועל ת\"א",
+          "summary": "שער בדקה ה-71, אחרי קרן של תומר יוספי, פתח לבית\"ר את הסיבוב השני בניצחון יוקרתי בטדי. הקבוצה במקום החמישי עם 25 נקודות.",
+          "source": "הארץ · ספורט 5",
+          "url": "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-763a-df23-afba-7efef2390000"
+        },
+        {
+          "tag": "ברצלונה",
+          "headline": "פדרי חזר להתאמן עם הקבוצה",
+          "summary": "הקשר השתתף באימון הקבוצתי לקראת המשחק מול סוסיאדד. ימאל צפוי לחזור רק לדרבי מול אספניול.",
+          "source": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/amp/news/fc-barcelona-news-and-rumors-today-december-17-2026/"
+        },
+        {
+          "tag": "ליגת האלופות",
+          "headline": "ברצלונה עלתה לפסגה אחרי 2:1 על סיטי",
+          "summary": "שער הניצחון של רפיניה בקאמפ נואו העלה את הקבוצה ל-15 נקודות בשלב הליגה. סיטי צנחה מחוץ לשמונה הראשונות.",
+          "source": "NewsLantern",
+          "url": "https://newslantern.com/news/27498/2026-12-08/barcelona-go-top-of-champions-league-after-raphinha-s-winner-sinks"
+        }
+      ]
+    },
+    {
+      "key": "curious",
+      "title": "עוד משהו",
+      "title_en": "Odds & Ends",
+      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+      "numbered": true,
+      "items": [
+        {
+          "tag": "היסטוריה",
+          "headline": "רוזלינד פרנקלין הבינה את הסליל הכפול לפני \"התמונה\"",
+          "summary": "מחקר שחזר למחברות המעבדה שלה מראה שהיא זיהתה את מבנה ה-DNA עוד לפני הצילום המפורסם, ומערער על הטענה שלא הבינה את תגליתה.",
+          "source": "מכון דוידסון · ynet",
+          "url": "https://www.ynet.co.il/topics/%D7%9E%D7%9B%D7%95%D7%9F_%D7%93%D7%95%D7%99%D7%93%D7%A1%D7%95%D7%9F"
+        },
+        {
+          "tag": "אנרגיה",
+          "headline": "פאנלים סולריים שעובדים בעומק עשרה מטרים",
+          "summary": "מדענים פיתחו תאים שמנצלים ביעילות את האור הכחול שחודר למים, מה שיכול להזין חיישנים וציוד תת-ימי.",
+          "source": "מכון דוידסון · ynet",
+          "url": "https://www.ynet.co.il/topics/%D7%9E%D7%9B%D7%95%D7%9F_%D7%93%D7%95%D7%99%D7%93%D7%A1%D7%95%D7%9F"
+        },
+        {
+          "tag": "חלל",
+          "headline": "וויאג'ר 1 עומדת לשבור עוד שיא",
+          "summary": "החללית הראשונה שיצאה ממערכת השמש ממשיכה להתרחק, כמעט חמישים שנה אחרי השיגור.",
+          "source": "מכון דוידסון · ynet",
+          "url": "https://www.ynet.co.il/environment-science/article/b1sjhnncmg"
+        },
+        {
+          "tag": "מוח",
+          "headline": "יד דומיננטית: עניין של תרגול?",
+          "summary": "מחקר מצא ראיות לכך שהמיומנות של היד החזקה נובעת בעיקר מניסיון, ופחות מיתרון מולד של המוח.",
+          "source": "מכון דוידסון · ynet",
+          "url": "https://www.ynet.co.il/environment-science/category/2142"
+        },
+        {
+          "tag": "כלכלה",
+          "headline": "ישראל, מעצמת פאות עולמית",
+          "summary": "פאות יוקרה נמכרות בעשרות אלפי שקלים, והלקוחות כבר מזמן לא רק חרדיות.",
+          "source": "הארץ",
+          "url": "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000"
+        }
+      ]
+    }
+  ],
+  "english": {
+    "title": "Crime Pays: How ‘Grand Theft Auto’ Became a Cultural Colossus",
+    "source": "The Guardian (via Longreads)",
+    "url": "https://longreads.com/tag/the-guardian/",
+    "level": "B2–C1",
+    "teaser": "A long look at a video game series that has broken industry rules since the late 1990s. The piece follows how its satire, pop-culture references and open-world freedom turned a controversial game into one of the biggest entertainment brands in the world. A good read on product, culture and why some brands outlive their critics.",
+    "why_read": "קריאה טובה על מוצר, מותג ותרבות. ומתאים לסוף שבוע.",
+    "vocab": [
+      {
+        "word": "colossus",
+        "meaning_he": "ענק, דבר עצום בהשפעתו",
+        "example": "The startup grew into a colossus of the industry."
+      },
+      {
+        "word": "satire",
+        "meaning_he": "סאטירה, ביקורת דרך הומור",
+        "example": "The show uses satire to mock politicians."
+      },
+      {
+        "word": "to tear up the rulebook",
+        "meaning_he": "לשבור את הכללים המקובלים",
+        "example": "The new coach tore up the rulebook on tactics."
+      },
+      {
+        "word": "sprawling",
+        "meaning_he": "מתפשט, רחב ידיים",
+        "example": "They built a sprawling city with no clear centre."
+      },
+      {
+        "word": "controversy",
+        "meaning_he": "מחלוקת ציבורית",
+        "example": "The decision caused a lot of controversy."
+      },
+      {
+        "word": "franchise",
+        "meaning_he": "סדרה/מותג מסחרי מתמשך",
+        "example": "The franchise has sold millions of copies."
+      },
+      {
+        "word": "to outlive",
+        "meaning_he": "לשרוד יותר זמן מ-",
+        "example": "Good ideas often outlive their creators."
+      }
+    ],
+    "questions": [
+      "Why did the series break the industry's rules, according to the piece?",
+      "What role does satire play in its success?",
+      "Which lesson from GTA could apply to building any product?"
+    ]
+  },
+  "almanac": {
+    "word": "momentum",
+    "word_ipa": "/məˈmen.təm/",
+    "word_meaning": "תנופה; כוח ההמשך שנוצר מהצלחות קודמות",
+    "word_example": "Two wins in a row gave the team real momentum.",
+    "quote": "לא משום שהדברים קשים איננו מעזים; משום שאיננו מעזים, הם קשים.",
+    "quote_author": "סנקה, איגרות אל לוקיליוס",
+    "prompt": "סוף שבוע: מה הדבר האחד שתעשה השבת רק בשבילך, בלי מסכים?"
+  },
+  "date": "2026-12-18"
+}

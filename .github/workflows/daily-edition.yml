@@ -1,0 +1,81 @@
+# Builds the paper every morning and publishes it to GitHub Pages.
+# Times are UTC. 04:00 UTC = 06:00 Israel (winter) / 07:00 (summer).
+# GitHub cron can run late, so we start early and also allow an external trigger
+# (cron-job.org -> workflow_dispatch API). See docs/HOSTING.md.
+name: Daily edition
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}          # manual button + external scheduler
+  repository_dispatch:
+    types: [build-edition]
+
+permissions:
+  contents: write                # commit the edition (also keeps the repo "active")
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Jerusalem
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODEL: ${{ vars.MODEL || 'claude-sonnet-5-5' }}
+      DELIVERY: ${{ vars.DELIVERY || 'none' }}          # set to kindle_email in repo Variables
+      KINDLE_EMAIL: ${{ secrets.KINDLE_EMAIL }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System libs for PDF + Hebrew fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu culmus
+
+      - run: pip install -r requirements.txt
+
+      - name: Skip if today's edition already exists
+        id: check
+        run: |
+          if [ -f "editions/$(date +%F)/edition.html" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Build edition
+        if: steps.check.outputs.done != 'true'
+        run: python -m src.build
+
+      - name: Commit edition to repo
+        if: steps.check.outputs.done != 'true'
+        run: |
+          git config user.name "morning-edition-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add editions/
+          git commit -m "Edition $(date +%F)" || echo "nothing to commit"
+          git push
+
+      - name: Prepare site
+        run: python scripts/make_site.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

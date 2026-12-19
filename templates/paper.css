@@ -1,0 +1,161 @@
+/* Kindle Paperwhite ratio (~3:4), grayscale only. */
+@page { size: 150mm 200mm; margin: 0; }
+:root {
+  --ink:#111; --muted:#4a4a4a; --soft:#e6e6e6; --paper:#fbfaf6;
+  --serif:"FRL","FRL Latin","DejaVu Serif",serif;
+  --label:"Heebo","Heebo Latin","DejaVu Sans",sans-serif;
+  --en-serif:"Baskerville","FRL Latin",serif;
+  --en-display:"Playfair","FRL Latin",serif;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:#d9d6cf; color:var(--ink); font-family:var(--serif); font-size:10.5pt; line-height:1.42; }
+.page { width:150mm; height:200mm; margin:8mm auto; padding:8mm 10mm 13mm; background:var(--paper);
+  position:relative; overflow:hidden; page-break-after:always; box-shadow:0 2px 12px #0003; }
+@media print { body{background:none} .page{margin:0; box-shadow:none} }
+a { color:inherit; text-decoration:none; }
+p { margin:0 0 1.5mm; }
+.en { font-family:var(--en-display); font-style:italic; font-weight:700; }
+
+/* ---------- labels & rules ---------- */
+.label { font-family:var(--label); font-weight:800; font-size:6.5pt; letter-spacing:.08em; }
+.tag { display:inline-block; background:var(--ink); color:var(--paper); font-family:var(--label); font-weight:800;
+  font-size:6pt; padding:.4mm 1.6mm; letter-spacing:.06em; margin-bottom:1.2mm; }
+.rule-thick { border-top:2.2pt solid var(--ink); }
+.rule-double { border-top:3pt double var(--ink); }
+.rule-thin { border-top:.6pt solid var(--ink); }
+.src { font-family:var(--label); font-weight:800; font-size:6pt; letter-spacing:.06em; color:var(--muted); }
+.jump { font-family:var(--label); font-weight:500; font-size:6.5pt; color:var(--muted); }
+
+/* ---------- masthead (shared) ---------- */
+.ears { display:table; width:100%; table-layout:fixed; }
+.ears > div { display:table-cell; vertical-align:middle; }
+.ear { width:22mm; font-family:var(--label); font-weight:500; font-size:6pt; line-height:1.35; text-align:center; }
+.ear .in { border-top:.6pt solid var(--ink); border-bottom:.6pt solid var(--ink); padding:1mm 0; }
+.ear b { display:block; font-weight:800; font-size:9pt; font-family:var(--serif); }
+.logo-wrap { flex:1; text-align:center; }
+.logo { margin:0; line-height:1; white-space:nowrap; }
+.mast-line { display:flex; justify-content:space-between; font-family:var(--label); font-weight:800; font-size:6.5pt;
+  letter-spacing:.05em; padding:1.2mm 0; border-top:.6pt solid var(--ink); border-bottom:2.2pt solid var(--ink); margin:2mm 0 4mm; }
+.motto { font-family:var(--serif); font-size:7pt; font-style:normal; margin-top:1mm; color:var(--muted); }
+
+/* variant: classic Hebrew */
+.mh-classic .logo { font-family:"FRL"; font-weight:900; font-size:44pt; letter-spacing:-.01em; }
+/* variant: gothic (like the reference) */
+.mh-gothic .logo { font-family:"Gothic"; font-weight:400; font-size:25pt; letter-spacing:0; }
+.mh-gothic .logo-he { font-family:"FRL"; font-weight:700; font-size:9pt; letter-spacing:.25em; margin-top:1mm; }
+/* variant: Rashi script */
+.mh-rashi .logo { font-family:"Rashi"; font-weight:900; font-size:40pt; }
+
+/* ---------- front page ---------- */
+.kicker { font-family:var(--label); font-weight:800; font-size:7pt; letter-spacing:.08em; margin-bottom:1mm; }
+.front-lead h2 { font-family:"FRL"; font-weight:900; font-size:26pt; line-height:1.02; margin:0 0 2.5mm; letter-spacing:-.01em; }
+.front-lead .dek { font-size:11.5pt; line-height:1.35; font-weight:500; margin-bottom:2mm; }
+.front-cols { width:100%; table-layout:fixed; border-collapse:collapse; margin-top:3mm; border-top:2.2pt solid var(--ink); }
+.front-cols td { vertical-align:top; }
+.front-cols .story { padding:2mm 2.5mm; border-inline-start:.6pt solid var(--ink); }
+.front-cols .story:first-child { border-inline-start:none; padding-inline-start:0; }
+.front-cols .story:last-child { padding-inline-end:0; }
+.inside { margin-top:3mm; border:.6pt solid var(--ink); padding:2mm 3mm; }
+.inside h4 { margin:0 0 1mm; font-family:var(--label); font-weight:800; font-size:7pt; letter-spacing:.1em; }
+.inside ol { list-style:none; padding:0; margin:0; columns:2; column-gap:6mm; }
+.inside li { display:flex; justify-content:space-between; gap:2mm; font-size:9pt; padding:.6mm 0; border-bottom:.4pt dotted #777; break-inside:avoid; }
+.inside li span { font-family:var(--label); font-weight:800; font-size:6.5pt; }
+
+/* drop cap */
+
+
+/* ---------- inner pages ---------- */
+.runhead { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:1.2mm; border-bottom:.6pt solid var(--ink); }
+.runhead .mini { font-family:"FRL"; font-weight:900; font-size:9.5pt; }
+.runhead .meta { font-family:var(--label); font-weight:800; font-size:6pt; letter-spacing:.06em; }
+.sec-head { display:flex; justify-content:space-between; align-items:flex-end; margin:3mm 0 1mm; }
+.sec-title { font-family:"FRL"; font-weight:900; font-size:30pt; line-height:.95; margin:0; letter-spacing:-.015em; white-space:nowrap; }
+.sec-en { font-family:var(--en-display); font-style:italic; font-weight:700; font-size:10pt; color:var(--muted); text-align:left; max-width:45mm; line-height:1.2; }
+.sec-dek { font-size:9pt; font-style:normal; color:var(--muted); padding-bottom:2mm; border-bottom:2.2pt solid var(--ink); margin-bottom:3mm; }
+
+.story h3 { font-family:"FRL"; font-weight:900; font-size:12.5pt; line-height:1.12; margin:0 0 1.2mm; }
+.story p { font-size:9.6pt; }
+.lead-story { width:100%; border-collapse:collapse; border-bottom:.6pt solid var(--ink); }
+.lead-story td { vertical-align:top; padding:0 0 3mm; }
+.lead-story td.qrcell { width:24mm; padding-inline-start:4mm; }
+.lead-story h3 { font-size:17pt; line-height:1.05; }
+.lead-story p { font-size:10.2pt; }
+.qr { width:18mm; height:18mm; display:block; }
+.qr-cap { font-family:var(--label); font-weight:800; font-size:5.5pt; text-align:center; margin-top:.8mm; letter-spacing:.04em; }
+
+.cols { columns:2; column-gap:5mm; column-rule:.6pt solid var(--ink); margin-top:2.5mm; }
+.cols .story { break-inside:avoid; padding:1.5mm 0 2mm; border-bottom:.4pt solid #999; margin-bottom:1mm; }
+.num { font-family:var(--label); font-weight:800; font-size:8pt; float:left; margin-inline-start:1mm; }
+
+/* boxes */
+.box { border:.6pt solid var(--ink); padding:2.5mm 3mm; margin-top:3mm; }
+.box.shade { background:var(--soft); }
+.box.inverse { background:var(--ink); color:var(--paper); }
+.box h4 { margin:0 0 1.2mm; font-family:var(--label); font-weight:800; font-size:7pt; letter-spacing:.1em; }
+.box .term { font-family:"FRL"; font-weight:900; font-size:15pt; line-height:1; margin-bottom:1mm; }
+
+/* sports scoreboard */
+.board { width:100%; border-collapse:collapse; font-size:8.8pt; margin-top:1mm; }
+.board th { font-family:var(--label); font-weight:800; font-size:6pt; letter-spacing:.06em; text-align:right; border-bottom:1.2pt solid var(--ink); padding:.8mm 1mm; }
+.board td { border-bottom:.4pt solid #999; padding:1mm; vertical-align:top; }
+.board td.team { font-family:"FRL"; font-weight:900; }
+.board td.res { font-family:var(--label); font-weight:800; white-space:nowrap; }
+
+/* footer */
+.pfoot { position:absolute; bottom:5mm; left:10mm; right:10mm; display:flex; justify-content:space-between;
+  border-top:.6pt solid var(--ink); padding-top:1.2mm; font-family:var(--label); font-weight:800; font-size:5.8pt; letter-spacing:.06em; }
+
+/* ---------- English page ---------- */
+.english { font-family:var(--en-serif); }
+.english .sec-title { font-family:var(--en-display); font-style:italic; font-weight:900; font-size:30pt; }
+.english .sec-en { font-family:"FRL"; font-style:normal; font-weight:500; text-align:right; }
+.english .runhead .mini { font-family:var(--en-display); font-style:italic; }
+.en-title { font-family:var(--en-display); font-weight:900; font-size:18pt; line-height:1.08; margin:0 0 2mm; }
+.en-teaser { font-size:10pt; line-height:1.45; }
+
+.en-grid { display:flex; gap:5mm; margin-top:3mm; border-top:2.2pt solid var(--ink); padding-top:2.5mm; }
+.vocab dt { font-weight:700; font-size:9.4pt; margin-top:1.4mm; }
+.vocab dt .he { font-family:"FRL"; font-weight:500; }
+.vocab dd { margin:0; font-size:8.2pt; font-style:italic; color:#333; }
+.questions ol { margin:0; padding-inline-start:4.5mm; font-size:9pt; }
+.questions li { margin-bottom:2mm; }
+
+/* ---------- almanac ---------- */
+.alm-grid { width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0; }
+.alm-grid td { vertical-align:top; }
+.alm-grid td.gap { width:4mm; border:none; }
+.word { font-family:var(--en-display); font-weight:900; font-size:20pt; line-height:1; direction:ltr; text-align:right; }
+.ipa { font-family:var(--en-serif); font-style:italic; font-size:8pt; direction:ltr; text-align:right; color:var(--muted); }
+.prompt { font-family:"FRL"; font-weight:900; font-size:13pt; line-height:1.2; }
+blockquote { margin:0; font-family:"FRL"; font-weight:900; font-size:17pt; line-height:1.15; }
+.fin { text-align:center; font-family:"FRL"; font-weight:900; font-size:14pt; margin-top:4mm; letter-spacing:.3em; }
+
+/* ---------- masthead comparison sheet ---------- */
+.compare { display:flex; flex-direction:column; gap:6mm; }
+.compare .cell { border:.6pt dashed #888; padding:3mm; }
+.compare .cell .label { display:block; margin-bottom:1.5mm; color:var(--muted); }
+
+.en-grid .vocab { flex:1.35; } .en-grid .questions { flex:1; }
+.english .sec-title { font-size:28pt; }
+.compare .page-tight .mast-line{margin-bottom:0}
+
+/* front photo + contents strip */
+.photo { margin:0 0 2mm; }
+.photo img { width:100%; display:block; border:.6pt solid var(--ink); }
+.photo figcaption { font-family:var(--label); font-weight:500; font-size:6pt; color:var(--muted); margin-top:.8mm; }
+.front-lead h2 { font-size:23pt; }
+.front-lead .dek { font-size:10.5pt; }
+.front-cols h3 { font-size:11pt; }
+.front-cols p { font-size:8.8pt; }
+.inside-strip { position:absolute; bottom:11mm; left:10mm; right:10mm; border-top:2.2pt solid var(--ink); padding-top:1.2mm;
+  font-family:var(--label); font-weight:500; font-size:6.8pt; }
+.inside-strip b { font-weight:800; }
+.inside-strip span { font-weight:800; }
+.front-lead h2 { font-size:21pt; margin-bottom:2mm; }
+.front .mast-line { margin-bottom:3mm; }
+.front-cols td.story { padding-top:1.5mm; }
+
+/* analysis line */
+.why { font-size:8.8pt; line-height:1.35; border-inline-start:2pt solid var(--ink); padding-inline-start:2mm; margin:1mm 0 1.5mm; color:#222; }
+.why b { font-family:var(--label); font-weight:800; font-size:6.8pt; letter-spacing:.04em; }
+.lead-story .why { font-size:9.4pt; }
