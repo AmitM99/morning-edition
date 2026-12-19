@@ -99,19 +99,12 @@ def _english(s: dict, cfg: dict) -> dict | None:
     if not pieces:
         return None
     e = compose.write_english(s, pieces[:12], cfg["models"]["items"], cfg["models"]["lead"])
-    # number the [[marked]] phrases in order and link them to the vocab list
     import re
-    from markupsafe import Markup, escape
     order: dict[str, int] = {}
-    html = []
     for p in e.get("paragraphs", []):
-        def rep(m):
-            ph = m.group(1)
-            n = order.setdefault(ph.lower(), len(order) + 1)
-            return f"<b>{escape(ph)}</b><sup>{n}</sup>"
-        html.append(Markup(re.sub(r"\[\[(.+?)\]\]", rep, str(escape(p)))))
-    e["paragraphs_html"] = html
-    words = sum(len(p.split()) for p in e.get("paragraphs", []))
+        for m in re.finditer(r"\[\[(.+?)\]\]", p):
+            order.setdefault(m.group(1).lower(), len(order) + 1)
+    words = sum(len(p.replace("[[", "").replace("]]", "").split()) for p in e.get("paragraphs", []))
     e["words"], e["minutes"] = words, max(1, round(words / 150))
     nxt = len(order) + 1
     for v in e.get("vocab", []):

@@ -1,4 +1,10 @@
 {% from "_masthead.j2" import masthead with context %}
+{% macro foot(it, force=False) -%}<div class="src">{{ it.sources | join(' · ') }}</div>{%- endmacro %}
+{% macro head(it, num='') -%}
+{% if it.qr and it.url %}<table class="shead"><tr><td>{% if it.tag %}<span class="tag">{{ it.tag }}</span>{% endif %}<h3>{{ num }}{{ it.headline }}</h3></td>
+<td class="qrs"><img src="{{ it.url | qr }}" alt=""><div>לכתבה המלאה</div></td></tr></table>
+{%- else %}{% if it.tag %}<span class="tag">{{ it.tag }}</span>{% endif %}<h3>{{ num }}{{ it.headline }}</h3>{% endif %}
+{%- endmacro %}
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
@@ -36,24 +42,23 @@
   {% if front and front.stories %}
   {% set lead = front.stories[0] %}
   <article class="front-lead">
-    <div class="kicker">{{ lead.tag or 'הסיפור של הבוקר' }}</div>
-    <h2>{{ lead.headline }}</h2>
+    <table class="shead"><tr><td><div class="kicker">{{ lead.tag or 'הסיפור של הבוקר' }}</div>
+    <h2>{{ lead.headline }}</h2></td>{% if lead.url %}<td class="qrs"><img src="{{ lead.url | qr }}" alt=""><div>לכתבה המלאה</div></td>{% endif %}</tr></table>
     {% if lead.image_data %}
     <figure class="photo"><img src="{{ lead.image_data }}" alt="">
       <figcaption>צילום: {{ lead.sources[0] if lead.sources else '' }}</figcaption></figure>
     {% endif %}
     <div class="cols">{% for p in lead.body | paras %}<p>{{ p }}</p>{% endfor %}
-      <div class="src">{{ lead.sources | join(' · ') }}</div></div>
+      {{ foot(lead, True) }}</div>
   </article>
   {% if front.stories|length > 1 %}
   <div class="more-head">עוד בשער</div>
   <div class="cols">
     {% for it in front.stories[1:] %}
     <article class="story">
-      {% if it.tag %}<span class="tag">{{ it.tag }}</span>{% endif %}
-      <h3>{{ it.headline }}</h3>
+      {{ head(it) }}
       {% for p in it.body | paras %}<p>{{ p }}</p>{% endfor %}
-      <div class="src">{{ it.sources | join(' · ') }}</div>
+      {{ foot(it) }}
     </article>
     {% endfor %}
   </div>
@@ -99,10 +104,9 @@
   <div class="cols">
     {% for it in s.stories %}
     <article class="story">
-      {% if it.tag %}<span class="tag">{{ it.tag }}</span>{% endif %}
-      <h3>{% if s.numbered %}<span class="num">{{ loop.index }}.</span> {% endif %}{{ it.headline }}</h3>
+      {{ head(it, (loop.index ~ '. ') if s.numbered else '') }}
       {% for p in it.body | paras %}<p>{{ p }}</p>{% endfor %}
-      <div class="src">{{ it.sources | join(' · ') }}</div>
+      {{ foot(it) }}
     </article>
     {% endfor %}
   </div>
@@ -131,7 +135,7 @@
     </td>
     <td class="qrcell"><img class="qr" src="{{ e.url | qr }}" alt=""><div class="qr-cap">THE FULL STORY</div></td>
   </tr></table>
-  <div class="cols en-body">{% for p in e.paragraphs_html %}<p>{{ p }}</p>{% endfor %}</div>
+  <div class="cols en-body">{% for p in e.paragraphs | marks %}<p>{{ p }}</p>{% endfor %}</div>
 
   <div class="toolkit">
     <div class="sec-head"><h2 class="sec-title small">Business English Toolkit</h2></div>

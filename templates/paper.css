@@ -252,3 +252,12 @@ blockquote { margin:0; font-family:"FRL"; font-weight:900; font-size:17pt; line-
 .story .tag { display:table; break-after:avoid; }
 .updates.cols { columns:auto; column-rule:none; }
 .vocab td { padding:.7mm 1mm; }
+.sfoot { width:100%; border-collapse:collapse; margin-top:1mm; break-inside:avoid; }
+.sfoot td { vertical-align:bottom; }
+.sfoot td.qrs { width:16mm; text-align:center; font-family:var(--label); font-weight:800; font-size:5pt; }
+.sfoot td.qrs img { width:13mm; height:13mm; display:block; margin:0 auto .5mm; }
+.toolkit { break-before:auto; margin-top:5mm; border-top:3pt double var(--ink); padding-top:2mm; }
+.shead { width:100%; border-collapse:collapse; }
+.shead td { vertical-align:top; }
+.shead td.qrs { width:17mm; padding-inline-start:3mm; text-align:center; font-family:var(--label); font-weight:800; font-size:5pt; }
+.shead td.qrs img { width:14mm; height:14mm; display:block; margin:0 auto .5mm; }

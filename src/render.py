@@ -27,9 +27,22 @@ def inline_fonts(css: str) -> str:
     return re.sub(r"url\((fonts/[^)]+)\)", repl, css)
 
 
+def _marks(paragraphs: list[str]) -> list:
+    from markupsafe import Markup, escape
+    order: dict[str, int] = {}
+    out = []
+    for p in paragraphs or []:
+        def rep(m):
+            n = order.setdefault(m.group(1).lower(), len(order) + 1)
+            return f"<b>{escape(m.group(1))}</b><sup>{n}</sup>"
+        out.append(Markup(re.sub(r"\[\[(.+?)\]\]", rep, str(escape(p)))))
+    return out
+
+
 def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
     env.filters["qr"] = qr_data_uri
+    env.filters["marks"] = _marks
     env.filters["paras"] = lambda t: [x.strip() for x in re.split(r"\n\s*\n|\n", t or "") if x.strip()]
     return env
 
