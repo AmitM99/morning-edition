@@ -90,6 +90,27 @@ def robots_ok(url: str) -> bool:
     return True if rp is None else rp.can_fetch(UA, url)
 
 
+def _ld_body(html: str) -> str:
+    """articleBody from JSON-LD (NewsArticle), which some sites (e.g. Maariv) fill with the whole article."""
+    best = ""
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html, re.S | re.I):
+        try:
+            data = json.loads(m.group(1).strip())
+        except ValueError:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            x = stack.pop()
+            if isinstance(x, dict):
+                body = x.get("articleBody")
+                if isinstance(body, str) and len(body) > len(best):
+                    best = body
+                stack.extend(v for v in x.values() if isinstance(v, (dict, list)))
+            elif isinstance(x, list):
+                stack.extend(x)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", best)).strip()
+
+
 def full_text(url: str, max_words: int = 1400) -> str:
     """Main text of an article page, or '' if blocked / not extractable."""
     if not url or not robots_ok(url):
@@ -98,6 +119,9 @@ def full_text(url: str, max_words: int = 1400) -> str:
         import trafilatura
         html = http_get(url).decode("utf-8", "ignore")
         text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
+        ld = _ld_body(html)
+        if len(ld.split()) > len(text.split()) * 1.2:  # JSON-LD holds the fuller article
+            text = ld
     except Exception as exc:
         print(f"[fetch] text failed {url[:70]}: {exc.__class__.__name__}")
         return ""
