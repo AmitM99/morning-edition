@@ -4,3 +4,8 @@ __pycache__/
 _site/
 .venv/
 .DS_Store
+
+# full source texts: local audit only, never published (copyright)
+editions/*/material.json
+# layout previews
+editions/*/pages/
