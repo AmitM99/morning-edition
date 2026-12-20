@@ -5,14 +5,8 @@ _site/
 .venv/
 .DS_Store
 
-# full source texts: local audit only, never published (copyright)
+# Full source texts are for local checks only and are never published (copyright)
 editions/*/material.json
-# layout previews
+# Layout previews
 editions/*/pages/
 editions/_mock/
-
-# Personal working notes, Claude config and device scripts: local only, never published
-CLAUDE.md
-docs/
-.claude/
-scripts/kindle/

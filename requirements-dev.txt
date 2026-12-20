@@ -1,0 +1,1 @@
+pymupdf>=1.24   # scripts/preview_pages.py
