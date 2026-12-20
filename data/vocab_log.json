@@ -46,5 +46,53 @@
   "phrase": "valuation",
   "meaning_he": "שווי (של חברה)",
   "example": "The startup's valuation doubled after the latest funding round."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "side hustle",
+  "meaning_he": "עבודה צדדית להכנסה נוספת לצד העבודה הרגילה",
+  "example": "She runs a small analytics side hustle in the evenings, so please avoid scheduling late calls."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "curb costs",
+  "meaning_he": "לרסן / לצמצם הוצאות",
+  "example": "We need to curb costs in the cloud budget before the end of the quarter."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "safeguards",
+  "meaning_he": "אמצעי הגנה ובקרה",
+  "example": "Before we launch the model, let's agree on safeguards for data privacy."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "annualized revenue",
+  "meaning_he": "הכנסות מוערכות בחישוב שנתי (על בסיס קצב נוכחי)",
+  "example": "Our annualized revenue is on track to double if the current growth rate holds."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "fundraise",
+  "meaning_he": "גיוס הון",
+  "example": "The fundraise closed last week, so we can start hiring two more data engineers."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "rote work",
+  "meaning_he": "עבודה שגרתית וחוזרת על עצמה, ללא חשיבה יצירתית",
+  "example": "Automating the rote work will free the team to focus on analysis."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "bargaining table",
+  "meaning_he": "שולחן המשא ומתן (בין עובדים להנהלה)",
+  "example": "Remote work policy will almost certainly come up at the bargaining table this year."
+ },
+ {
+  "date": "2026-12-20",
+  "phrase": "human oversight",
+  "meaning_he": "פיקוח אנושי",
+  "example": "The report is generated automatically, but it still requires human oversight before it goes to clients."
  }
 ]
