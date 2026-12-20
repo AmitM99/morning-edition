@@ -10,3 +10,9 @@ editions/*/material.json
 # layout previews
 editions/*/pages/
 editions/_mock/
+
+# Personal working notes, Claude config and device scripts: local only, never published
+CLAUDE.md
+docs/
+.claude/
+scripts/kindle/
