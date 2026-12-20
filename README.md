@@ -9,8 +9,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?logo=github&logoColor=white)
 
-> 🇮🇱 עיתון בוקר אישי בעברית שנבנה אוטומטית כל בוקר כ-PDF לקינדל, עם עמוד תרגול באנגלית עסקית.
-
 ![Pages from an edition: front page, sports board, English Practice, vocabulary](assets/pages.png)
 
 <sub>Front page shown from the layout sample, with a placeholder photo.</sub>
