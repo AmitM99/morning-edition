@@ -1,4 +1,4 @@
-"""Get the edition onto the morning screen. Pick ONE method tomorrow (docs/PLAN.md)."""
+"""Get the edition onto the morning screen. Set DELIVERY to choose the method."""
 import os
 import shutil
 from pathlib import Path
@@ -32,7 +32,7 @@ def to_kindle_email(files: dict) -> None:
     msg["To"] = os.environ["KINDLE_EMAIL"]
     msg["Subject"] = ""                      # empty: keep PDF layout (no "convert")
     msg.set_content("Morning edition")
-    title = os.getenv("KINDLE_TITLE", "Mered Tribune")
+    title = os.getenv("KINDLE_TITLE", "Mered Times")
     msg.add_attachment(pdf.read_bytes(), maintype="application", subtype="pdf",
                        filename=f"{title} {pdf.parent.name}.pdf")
     with smtplib.SMTP(os.getenv("SMTP_HOST", "smtp.gmail.com"), int(os.getenv("SMTP_PORT", "587"))) as s:

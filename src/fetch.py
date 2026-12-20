@@ -20,7 +20,7 @@ try:  # python.org builds on macOS ship without CA certs
 except ImportError:  # pragma: no cover
     _CTX = ssl.create_default_context()
 
-UA = "MeredTribune/0.2 (personal morning newspaper; one reader)"
+UA = "MeredTimes/0.2 (personal morning newspaper; one reader)"
 IMG_RE = re.compile(r'<img[^>]+src="([^"]+)"', re.I)
 
 

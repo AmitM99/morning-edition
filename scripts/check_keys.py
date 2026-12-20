@@ -24,7 +24,7 @@ except ImportError:
             k, v = line.split("=", 1)
             os.environ.setdefault(k.strip(), v.strip())
 
-UA = "MeredTribune/0.1 (personal morning newspaper)"
+UA = "MeredTimes/0.1 (personal morning newspaper)"
 
 
 def get(url: str, headers: dict | None = None) -> dict:
