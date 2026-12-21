@@ -83,14 +83,17 @@ def _list(items: list[dict], with_summary: bool = True) -> str:
 
 # ---------- step 1: choose stories ----------
 
-def select(cfg: dict, raw: list[dict], signal: list[dict], n: int, model: str) -> list[list[int]]:
+def select(cfg: dict, raw: list[dict], signal: list[dict], n: int, model: str,
+           covered: list[str] | None = None) -> list[list[int]]:
     sig = "\n".join(f"- ({s['source']}) {s['title']}" for s in signal[:25])
+    seen = "\n".join(f"- {h}" for h in (covered or [])[:60])
     extra = ""
     if cfg.get("teams") or cfg.get("competitions"):
         extra = f"\nעדיפות: {', '.join(cfg.get('teams', []) + cfg.get('competitions', []))}."
     prompt = f"""מדור: {cfg['title']} — {cfg['subtitle']}.{extra}
 בחר {n} סיפורים שונים, החשובים או המעניינים ביותר הבוקר לקורא הזה. בלי כפילויות ובלי סיפורים כמעט זהים.
 לכל סיפור, תן את המספרים של כל הפריטים ברשימה שמכסים את אותו אירוע (1 עד 3, עדיף ממקורות שונים).
+{"כבר פורסם בעיתון ביומיים האחרונים. לא לבחור שוב את אותו סיפור, אלא אם יש בו התפתחות חדשה ומשמעותית:" + chr(10) + seen if seen else ""}
 {"כותרות ממקורות נעולים (רק כדי לדעת מה גדול היום; אי אפשר לבחור אותן):" + chr(10) + sig if sig else ""}
 פריטים:
 {_list(raw)}

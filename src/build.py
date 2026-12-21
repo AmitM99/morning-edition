@@ -59,6 +59,27 @@ def _weekly_review(today: dt.date, n: int = 5) -> list[dict]:
     return picked
 
 
+def _recent(today: dt.date, url_days: int = 14, headline_days: int = 2) -> dict:
+    """What earlier editions already ran (from editions/*/edition.json, which the workflow commits),
+    so a story or the English article is not picked again on the next days."""
+    urls, headlines = set(), []
+    for back in range(1, url_days + 1):
+        day = today - dt.timedelta(days=back)
+        try:
+            ed = json.loads((ROOT / "editions" / day.isoformat() / "edition.json").read_text(encoding="utf-8"))
+        except (FileNotFoundError, json.JSONDecodeError):
+            continue
+        if (ed.get("english") or {}).get("url"):
+            urls.add(ed["english"]["url"])
+        for sec in ed.get("sections", []):
+            for st in sec.get("stories", []):
+                if st.get("url"):
+                    urls.add(st["url"])
+                if back <= headline_days and st.get("headline"):
+                    headlines.append(st["headline"])
+    return {"urls": urls, "headlines": headlines}
+
+
 def _tables(s: dict) -> list[dict]:
     """League tables from ONE, trimmed: top rows + the team we follow."""
     spec = [("ליגת העל", s.get("one_leagues", {}).get("ligat_haal"), 'בית"ר ירושלים', 6),
@@ -85,8 +106,12 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
     if not raw:
         print(f"[build] {key}: no items")
         return None
+    recent = cfg.get("_recent", {"urls": set(), "headlines": []})
+    fresh = [it for it in raw if it.get("url") not in recent["urls"]]
+    if len(fresh) >= COUNTS.get(key, 3):  # never drop below what the section needs
+        raw = fresh
     signal = fetch.fetch_section(s, feeds, key="signal_feeds") if s.get("signal_feeds") else []
-    picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"])
+    picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"], covered=recent["headlines"])
     mat = compose.material(raw, picks, fetch.full_text)
     base = {"key": key, "title": s["title"], "title_en": s.get("title_en", ""), "subtitle": s["subtitle"],
             "numbered": s.get("numbered", False)}
@@ -144,6 +169,8 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
 def _english(s: dict, cfg: dict) -> dict | None:
     from . import compose
     pieces = fetch.fetch_guardian()
+    used = cfg.get("_recent", {}).get("urls", set())
+    pieces = [p for p in pieces if p["url"] not in used] or pieces  # a new article every day
     if not pieces:
         return None
     log = _vocab_log()
@@ -172,6 +199,7 @@ def build_live(cfg: dict, today: dt.date) -> dict:
     secs, paper = cfg["sections"], cfg["paper"]
     ed = {"sections": [], "english": None, "almanac": None, "weather": None}
     keys = [k for k, s in secs.items() if s.get("enabled") and k not in ("english", "almanac", "weather")]
+    cfg = {**cfg, "_recent": _recent(today)}
 
     def safe(fn, *a):
         try:
