@@ -94,5 +94,53 @@
   "phrase": "human oversight",
   "meaning_he": "פיקוח אנושי",
   "example": "The report is generated automatically, but it still requires human oversight before it goes to clients."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[crop up]]",
+  "meaning_he": "צץ, הופיע לפתע (בדרך כלל דבר חדש)",
+  "example": "New compliance issues keep cropping up as we expand into Europe."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[thriving]]",
+  "meaning_he": "משגשג, פורח",
+  "example": "Our analytics team is thriving since we moved to the new tooling."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[spiralling costs]]",
+  "meaning_he": "עלויות שמזנקות ללא שליטה",
+  "example": "We need to address the spiralling costs of cloud storage before Q3."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[gross annualized revenue]]",
+  "meaning_he": "הכנסות ברוטו מנורמלות לשנה",
+  "example": "The startup reported a gross annualized revenue of $5m after only eight months."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[sign up]]",
+  "meaning_he": "לגייס, לרשום, להצטרף",
+  "example": "We signed up three new enterprise clients last week."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[in the background]]",
+  "meaning_he": "ברקע, ללא נראות לציבור",
+  "example": "The automation runs in the background, so users rarely notice it."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[pilot]]",
+  "meaning_he": "להריץ ניסוי פיילוט",
+  "example": "We plan to pilot the new reporting tool with one team first."
+ },
+ {
+  "date": "2026-12-21",
+  "phrase": "[[blindly]]",
+  "meaning_he": "בעיניים עצומות, ללא בדיקה",
+  "example": "We shouldn't blindly follow the model's forecast without validating the data."
  }
 ]
