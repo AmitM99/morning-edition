@@ -87,8 +87,8 @@ sections:
     enabled: true
     title: "English Practice"
     feeds: [bbc_tech, bbc_business]   # לא בשימוש כרגע
-    # 21.12: חדשנות ב-AI עם ערך מוסף: הסברים איך דברים עובדים (Skills, סוכנים, כלים), פוסטים ומאמרים
-    # של אנשי מקצוע, מחקרים והשקות חדשות, הרבה ציטוטים. Guardian API רק כגיבוי, אם אין כלום מכאן.
+    # 21.12: מאגר אחד: המקורות האלה + כתבות ארוכות מ-Guardian API. בלי עדיפות למקור: הבוחר מחליט מה הכי
+    # מעניין ומועיל (חדשנות ב-AI, הסברים איך דברים עובדים, פוסטים של אנשי מקצוע, ציטוטים).
     ai_feeds: [anthropic, latentspace, interconnects, oneusefulthing, simonwillison, importai,
                openai_news, deepmind, huggingface, mittr_ai]
     ai_days: 4                         # רק מה שפורסם ב-4 הימים האחרונים

@@ -26,7 +26,7 @@ Each edition has:
 
 - **Sections:** front page, tech, economy, sports and "odds & ends". Each opens with one lead story (~230 words, with a QR code to the full article) followed by short items.
 - **Sports board:** last and next match plus league tables, taken from structured data rather than written by the model.
-- **English Practice:** a 650 to 850 word C1-level article, rewritten from a recent AI post (research blogs, practitioners' essays, explainers), with a Business English toolkit, comprehension questions and an answer key at the back.
+- **English Practice:** a 650 to 850 word C1-level article, rewritten from the most useful recent read on AI and technology (research blogs, practitioners' essays, explainers, newspapers), with a Business English toolkit, comprehension questions and an answer key at the back.
 - **Before You Go:** an almanac with weather, a word of the day and a closing quote.
 
 Every item names its source, and nothing is invented: when the material is thin, the story is short.

@@ -177,14 +177,13 @@ def write_english(cfg: dict, pieces: list[dict], model_pick: str, model_write: s
     avoid = ", ".join((known or [])[-120:])
     listing = "\n".join(f"[{i}] ({p['source']}, {p['published']}) {p['title']} — {p['trail'][:200]}"
                         for i, p in enumerate(pieces))
-    pick = ask(f"""Rank the 3 pieces that make the best daily English read for {READER_NAME}.
-What he wants: new and innovative things in AI that give him real added value, while practising English:
-- explainers of how things actually work (e.g. how agent Skills / a project's folder structure work, agents vs workflows,
-  how a new tool or model is used in practice),
-- essays and posts by practitioners and researchers with a clear point of view, many quotes and opinions,
-- new research or launches, when the piece explains why they matter.
-Avoid: link roundups and newsletters that cover many unrelated items, pure marketing, benchmark tables,
-lawsuits and crime, anything that is mostly code.
+    pick = ask(f"""Rank the 3 pieces that make the best daily English read for {READER_NAME}, from any source below.
+Use your own judgment: the most interesting piece, the one he will learn the most from, while practising his English.
+What he finds valuable: new and innovative things in AI and technology; explainers of how things actually work
+(e.g. how agent Skills or a project's folder structure work, agents vs workflows, how a new tool is used in practice);
+essays and posts by practitioners and researchers with a point of view and good quotes; research or launches when the
+piece explains why they matter. A strong article from a newspaper is as welcome as a blog post.
+Usually weaker: roundups of many unrelated items, marketing, benchmark tables, pieces that are mostly code.
 {listing}
 Return: {{"ranked": [n, n, n]}}""", model_pick, SYSTEM_EN)
     order = [int(i) for i in pick.get("ranked", []) if str(i).isdigit() and int(i) < len(pieces)]
