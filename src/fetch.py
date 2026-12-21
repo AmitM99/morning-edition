@@ -2,6 +2,7 @@
 
 Every request identifies itself honestly (UA below) and respects robots.txt for article pages.
 """
+import datetime as dt
 import json
 import os
 import re
@@ -162,6 +163,46 @@ def fetch_guardian(days: int = 3, min_words: int = 1100) -> list[dict]:
                     "section": r.get("sectionName"), "published": r.get("webPublicationDate", "")[:10],
                     "words": wc, "trail": re.sub(r"<[^>]+>", "", f.get("trailText", "")),
                     "text": " ".join(f.get("bodyText", "").split()[:2600])})
+    return out
+
+
+# ---------- AI reads for English Practice (RSS + sitemaps) ----------
+
+def _plain(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+
+
+def fetch_ai_reads(sources: list[dict], days: int = 4, per_feed: int = 25) -> list[dict]:
+    """Recent AI posts. A source is {url, name} (RSS/Atom) or {sitemap, match, name} for sites
+    without a feed. Body text comes from the feed when it carries the whole post; otherwise
+    it is left empty and fetched (robots-checked) only for the piece that gets picked."""
+    import calendar
+    import time
+    now, out = time.time(), []
+    for src in sources:
+        try:
+            if src.get("sitemap"):
+                xml = http_get(src["sitemap"]).decode("utf-8", "ignore")
+                for loc, mod in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml):
+                    if not re.search(src.get("match", "."), loc):
+                        continue
+                    when = dt.datetime.fromisoformat(mod.replace("Z", "+00:00"))
+                    if (dt.datetime.now(dt.timezone.utc) - when).days >= days:
+                        continue
+                    slug = loc.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+                    out.append({"title": slug[:1].upper() + slug[1:], "url": loc, "source": src["name"],
+                                "published": mod[:10], "trail": f"({loc.split('/')[-2]})", "text": ""})
+                continue
+            for e in feedparser.parse(src["url"], agent=UA).entries[:per_feed]:
+                t = e.get("published_parsed") or e.get("updated_parsed")
+                if not t or (now - calendar.timegm(t)) / 86400 >= days:
+                    continue
+                body = _plain((e.get("content") or [{}])[0].get("value", ""))
+                out.append({"title": e.get("title", "").strip(), "url": e.get("link", ""), "source": src["name"],
+                            "published": time.strftime("%Y-%m-%d", t), "trail": _plain(e.get("summary", ""))[:200],
+                            "text": " ".join(body.split()[:2600]) if len(body.split()) >= 500 else ""})
+        except Exception as exc:  # one dead source must not stop the page
+            print(f"[fetch] ai source {src.get('name')}: {exc.__class__.__name__}")
     return out
 
 

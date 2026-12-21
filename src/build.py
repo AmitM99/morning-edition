@@ -168,14 +168,28 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
 
 def _english(s: dict, cfg: dict) -> dict | None:
     from . import compose
-    pieces = fetch.fetch_guardian()
     used = cfg.get("_recent", {}).get("urls", set())
-    pieces = [p for p in pieces if p["url"] not in used] or pieces  # a new article every day
-    if not pieces:
-        return None
-    log = _vocab_log()
-    e = compose.write_english(s, pieces[:12], cfg["models"]["items"], cfg["models"]["lead"],
-                              known=[x["phrase"] for x in log])
+    # AI reads first (what the reader asked for); the Guardian only if none are left.
+    sources = [cfg["feeds"][k] for k in s.get("ai_feeds", []) if k in cfg["feeds"]]
+    known = [x["phrase"] for x in _vocab_log()]
+
+    def write(pieces: list[dict]) -> dict:
+        return compose.write_english(s, pieces[:30], cfg["models"]["items"], cfg["models"]["lead"],
+                                     known=known, text_of=lambda u: fetch.full_text(u, 2600))
+
+    e = None
+    ai = [p for p in fetch.fetch_ai_reads(sources, s.get("ai_days", 4)) if p["url"] not in used]
+    if ai:
+        try:
+            e = write(ai)
+        except RuntimeError as exc:  # nothing readable among the top picks
+            print(f"[build] english: {exc}")
+    if e is None:
+        print("[build] english: falling back to the Guardian")
+        guardian = [p for p in fetch.fetch_guardian() if p["url"] not in used]
+        if not guardian:
+            return None
+        e = write(guardian)
     import re
     order: dict[str, int] = {}
     for p in e.get("paragraphs", []):

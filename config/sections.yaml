@@ -86,7 +86,12 @@ sections:
   english:
     enabled: true
     title: "English Practice"
-    feeds: [bbc_tech, bbc_business]   # גיבוי; המקור הראשי: Guardian API (טקסט מלא)
+    feeds: [bbc_tech, bbc_business]   # לא בשימוש כרגע
+    # 21.12: חדשנות ב-AI עם ערך מוסף: הסברים איך דברים עובדים (Skills, סוכנים, כלים), פוסטים ומאמרים
+    # של אנשי מקצוע, מחקרים והשקות חדשות, הרבה ציטוטים. Guardian API רק כגיבוי, אם אין כלום מכאן.
+    ai_feeds: [anthropic, latentspace, interconnects, oneusefulthing, simonwillison, importai,
+               openai_news, deepmind, huggingface, mittr_ai]
+    ai_days: 4                         # רק מה שפורסם ב-4 הימים האחרונים
     level: "C1"
     words: [650, 850]
     vocab_count: 8
@@ -140,3 +145,14 @@ feeds:
   epoch_science:     {url: "https://epoch.org.il/category/science-and-technology/feed/", name: "אפוק"}
   epoch_psychology:  {url: "https://epoch.org.il/category/psychology/feed/", name: "אפוק"}
   epoch_history:     {url: "https://epoch.org.il/category/history/feed/", name: "אפוק"}
+  # English Practice: AI reads (21.12). Anthropic has no RSS: its sitemap (with dates) is read instead.
+  anthropic:         {sitemap: "https://www.anthropic.com/sitemap.xml", match: "/(engineering|research|news)/[a-z0-9-]+$", name: "Anthropic"}
+  latentspace:       {url: "https://www.latent.space/feed", name: "Latent Space"}
+  interconnects:     {url: "https://www.interconnects.ai/feed", name: "Interconnects (Nathan Lambert)"}
+  oneusefulthing:    {url: "https://www.oneusefulthing.org/feed", name: "One Useful Thing (Ethan Mollick)"}
+  simonwillison:     {url: "https://simonwillison.net/atom/entries/", name: "Simon Willison"}
+  importai:          {url: "https://importai.substack.com/feed", name: "Import AI (Jack Clark)"}
+  openai_news:       {url: "https://openai.com/news/rss.xml", name: "OpenAI"}
+  deepmind:          {url: "https://deepmind.google/blog/rss.xml", name: "Google DeepMind"}
+  huggingface:       {url: "https://huggingface.co/blog/feed.xml", name: "Hugging Face"}
+  mittr_ai:          {url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", name: "MIT Technology Review"}

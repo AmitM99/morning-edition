@@ -26,7 +26,7 @@ Each edition has:
 
 - **Sections:** front page, tech, economy, sports and "odds & ends". Each opens with one lead story (~230 words, with a QR code to the full article) followed by short items.
 - **Sports board:** last and next match plus league tables, taken from structured data rather than written by the model.
-- **English Practice:** a 650 to 850 word C1-level article with a Business English toolkit, comprehension questions and an answer key at the back.
+- **English Practice:** a 650 to 850 word C1-level article, rewritten from a recent AI post (research blogs, practitioners' essays, explainers), with a Business English toolkit, comprehension questions and an answer key at the back.
 - **Before You Go:** an almanac with weather, a word of the day and a closing quote.
 
 Every item names its source, and nothing is invented: when the material is thin, the story is short.
@@ -37,7 +37,7 @@ Every item names its source, and nothing is invented: when the material is thin,
 config/sections.yaml ─▶ fetch.py ─▶ compose.py ─▶ build.py ─▶ render.py ─▶ editions/YYYY-MM-DD/
   sources, lengths,      RSS, full     Claude:        parallel     Jinja2 +       edition.pdf
   models                 text,         selection      sections,    WeasyPrint     edition.html
-                         Guardian API, (Haiku),       vocab log                   edition.json
+                         AI blogs,     (Haiku),       vocab log                   edition.json
                          sports JSON   writing (Sonnet)
 ```
 
@@ -48,11 +48,12 @@ config/sections.yaml ─▶ fetch.py ─▶ compose.py ─▶ build.py ─▶ re
 | Typed JSON contract | `src/schema.py` defines what compose must return and what render accepts, so the writer and the layout can change independently. |
 | Fail soft | A dead source or a failed section never stops the edition. It is skipped and the paper still ships. |
 | Single-column flowing layout | CSS columns break unpredictably across pages in WeasyPrint. One 11pt column with `@page` running headers prints reliably in Hebrew RTL. |
+| No repeats | Each build reads the editions already in the repo: links used in the last 14 days are dropped before selection, and recent headlines are passed to the picker. No extra state file. |
 | Respectful fetching | Identified User-Agent and robots.txt respected. Full source texts stay local and are never committed. |
 
 ## Daily automation
 
-A GitHub Actions workflow (`.github/workflows/daily-edition.yml`) runs every morning:
+A GitHub Actions workflow (`.github/workflows/daily-edition.yml`) runs every morning. GitHub's scheduler often starts jobs late, so several runs are scheduled off the hour; the first one builds and the rest stop at once:
 
 1. Installs Python, the Hebrew fonts and the Claude Code CLI.
 2. Builds the edition (about 2.5 minutes), unless today's already exists.

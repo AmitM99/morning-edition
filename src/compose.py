@@ -171,19 +171,39 @@ def write_sports(cfg: dict, mat: list[dict], posts: list[dict], tables: dict, mo
     return ask(prompt, model)
 
 
-def write_english(cfg: dict, pieces: list[dict], model_pick: str, model_write: str, known: list[str] | None = None) -> dict:
+def write_english(cfg: dict, pieces: list[dict], model_pick: str, model_write: str, known: list[str] | None = None,
+                  text_of=None) -> dict:
     lo, hi = cfg.get("words", [650, 850])
     avoid = ", ".join((known or [])[-120:])
-    listing = "\n".join(f"[{i}] ({p['section']}, {p['words']} words) {p['title']} — {p['trail'][:200]}"
+    listing = "\n".join(f"[{i}] ({p['source']}, {p['published']}) {p['title']} — {p['trail'][:200]}"
                         for i, p in enumerate(pieces))
-    pick = ask(f"""Pick the ONE piece that is the best daily read for {READER_NAME}: priority AI, technology, science,
-business and innovation; something genuinely interesting, not a live blog or a dry markets wrap.
+    pick = ask(f"""Rank the 3 pieces that make the best daily English read for {READER_NAME}.
+What he wants: new and innovative things in AI that give him real added value, while practising English:
+- explainers of how things actually work (e.g. how agent Skills / a project's folder structure work, agents vs workflows,
+  how a new tool or model is used in practice),
+- essays and posts by practitioners and researchers with a clear point of view, many quotes and opinions,
+- new research or launches, when the piece explains why they matter.
+Avoid: link roundups and newsletters that cover many unrelated items, pure marketing, benchmark tables,
+lawsuits and crime, anything that is mostly code.
 {listing}
-Return: {{"index": n}}""", model_pick, SYSTEM_EN)
-    p = pieces[int(pick.get("index", 0))]
+Return: {{"ranked": [n, n, n]}}""", model_pick, SYSTEM_EN)
+    order = [int(i) for i in pick.get("ranked", []) if str(i).isdigit() and int(i) < len(pieces)]
+    order += [i for i in range(len(pieces)) if i not in order]
+    p = None
+    for i in order[:5]:  # first ranked piece whose full text can be read
+        cand = pieces[i]
+        if not cand.get("text") and text_of:
+            cand["text"] = text_of(cand["url"])
+        if len(cand.get("text", "").split()) >= 500:
+            p = cand
+            break
+    if p is None:
+        raise RuntimeError("no English piece with readable full text")
     prompt = f"""Write today's English Practice article, level {cfg.get('level', 'C1')}, from the source below.
 - {lo}–{hi} words, 6–9 paragraphs, in your own words, natural journalistic English. Not a summary list.
-- Use the source's facts only. Attribute where natural ("according to the Guardian").
+- Use the source's facts only. Attribute where natural ("according to {p['source']}", "writes ...").
+- Keep 2–4 short direct quotes from the source where they carry the argument, attributed to whoever said them.
+- If the piece explains how something works, keep that explanation clear and concrete: it is the value of the read.
 - Mark 8 useful business/workplace words or phrases in the text as [[phrase]] (exact text that appears in your paragraph).
 - {READER_NAME} already learned these; do NOT pick them as new vocabulary: {avoid or "(none yet)"}
 Then a Business English toolkit.
