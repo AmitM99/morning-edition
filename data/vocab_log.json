@@ -97,50 +97,50 @@
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[crop up]]",
-  "meaning_he": "צץ, הופיע לפתע (בדרך כלל דבר חדש)",
-  "example": "New compliance issues keep cropping up as we expand into Europe."
+  "phrase": "loss-making",
+  "meaning_he": "שמפסיד כסף, לא רווחי עדיין",
+  "example": "The product line is still loss-making, but we expect it to break even by Q3."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[thriving]]",
-  "meaning_he": "משגשג, פורח",
-  "example": "Our analytics team is thriving since we moved to the new tooling."
+  "phrase": "scale up",
+  "meaning_he": "להגדיל היקף פעילות או ייצור",
+  "example": "We need extra budget to scale up the pilot once the client approves it."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[spiralling costs]]",
-  "meaning_he": "עלויות שמזנקות ללא שליטה",
-  "example": "We need to address the spiralling costs of cloud storage before Q3."
+  "phrase": "pivoted",
+  "meaning_he": "שינה כיוון עסקי או אסטרטגי",
+  "example": "After the first user tests, the team pivoted to a subscription model."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[gross annualized revenue]]",
-  "meaning_he": "הכנסות ברוטו מנורמלות לשנה",
-  "example": "The startup reported a gross annualized revenue of $5m after only eight months."
+  "phrase": "at scale",
+  "meaning_he": "בהיקף גדול, בקנה מידה נרחב",
+  "example": "The model works well in testing, but we haven't yet run it at scale."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[sign up]]",
-  "meaning_he": "לגייס, לרשום, להצטרף",
-  "example": "We signed up three new enterprise clients last week."
+  "phrase": "stock market float",
+  "meaning_he": "הנפקה בבורסה",
+  "example": "The founders are considering a stock market float within the next three years."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[in the background]]",
-  "meaning_he": "ברקע, ללא נראות לציבור",
-  "example": "The automation runs in the background, so users rarely notice it."
+  "phrase": "north star",
+  "meaning_he": "כוכב צפון, מטרה מנחה ארוכת טווח",
+  "example": "Customer retention is our north star for next year's planning."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[pilot]]",
-  "meaning_he": "להריץ ניסוי פיילוט",
-  "example": "We plan to pilot the new reporting tool with one team first."
+  "phrase": "niche",
+  "meaning_he": "נישה, פלח שוק מתמחה וצר",
+  "example": "We can't beat the big players on price, so we'll focus on a niche."
  },
  {
   "date": "2026-12-21",
-  "phrase": "[[blindly]]",
-  "meaning_he": "בעיניים עצומות, ללא בדיקה",
-  "example": "We shouldn't blindly follow the model's forecast without validating the data."
+  "phrase": "take off",
+  "meaning_he": "להצליח ולצמוח במהירות",
+  "example": "If the new feature takes off, we'll need to expand the support team."
  }
 ]
