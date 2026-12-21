@@ -1,11 +1,17 @@
 # Builds the paper every morning and publishes it to GitHub Pages.
-# Times are UTC. 04:00 UTC = 06:00 Israel (winter) / 07:00 (summer).
-# GitHub cron can run late, so it also accepts a manual or API trigger (workflow_dispatch).
+# Times are UTC. 02:17 UTC = 04:17 Israel (winter) / 05:17 (summer).
+# GitHub cron often runs hours late or not at all, worst on the hour (:00). So there are
+# several runs, off the hour; the first one that fires builds, the rest stop at the skip step.
+# It also accepts a manual or API trigger (workflow_dispatch).
 name: Daily edition
 
 on:
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "17 2 * * *"
+    - cron: "47 2 * * *"
+    - cron: "23 3 * * *"
+    - cron: "53 3 * * *"
+    - cron: "37 4 * * *"
   workflow_dispatch:             # manual button + external scheduler
     inputs:
       force:
@@ -43,27 +49,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip if today's edition already exists
+        id: check
+        run: |
+          if [ "${{ inputs.force }}" != "true" ] && [ -f "editions/$(date +%F)/edition.html" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.done != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: System libs for PDF + Hebrew fonts
+        if: steps.check.outputs.done != 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu culmus
 
       - run: pip install -r requirements.txt
+        if: steps.check.outputs.done != 'true'
 
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.done != 'true'
         with:
           node-version: "22"
 
       - name: Claude Code CLI (headless writer)
+        if: steps.check.outputs.done != 'true'
         run: npm install -g @anthropic-ai/claude-code
-
-      - name: Skip if today's edition already exists
-        id: check
-        run: |
-          if [ "${{ inputs.force }}" != "true" ] && [ -f "editions/$(date +%F)/edition.html" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Build edition
         if: steps.check.outputs.done != 'true'
@@ -79,7 +90,7 @@ jobs:
           git push
 
       - name: Prepare site
-        run: python scripts/make_site.py
+        run: python3 scripts/make_site.py   # stdlib only, so it also runs on the skip path
 
       - uses: actions/upload-pages-artifact@v3
         with:
