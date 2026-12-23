@@ -178,5 +178,53 @@
   "phrase": "accountable",
   "meaning_he": "אחראי, כזה שנדרש לתת דין וחשבון",
   "example": "Who is accountable for the final numbers in this report?"
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "economic viability",
+  "meaning_he": "כדאיות כלכלית; היכולת של מוצר או פרויקט להצדיק את עלותו",
+  "example": "Before we approve the pilot, we need to check its economic viability at current cloud prices."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "delegate",
+  "meaning_he": "להאציל, להעביר משימה או סמכות למישהו אחר",
+  "example": "I'd like to delegate the data cleaning to Dana so I can focus on the model."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "division of labor",
+  "meaning_he": "חלוקת עבודה",
+  "example": "We need a clearer division of labor, so two people don't build the same dashboard."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "heuristics",
+  "meaning_he": "כללי אצבע; שיטות פרקטיות לקבלת החלטות",
+  "example": "We use a few simple heuristics to prioritize incoming support tickets."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "low-hanging fruit",
+  "meaning_he": "הישגים קלים שאפשר להשיג במהירות ובמאמץ קטן",
+  "example": "Let's start with the low-hanging fruit and fix the slowest queries first."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "edge cases",
+  "meaning_he": "מקרי קצה; מצבים חריגים שהמערכת לא תוכננה אליהם",
+  "example": "The tests pass, but we haven't covered the edge cases for international customers."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "guardrails",
+  "meaning_he": "מעקות בטיחות; הגבלות שמונעות מערכת או צוות לחרוג",
+  "example": "We set spending guardrails so the automated campaign can't exceed its budget."
+ },
+ {
+  "date": "2026-12-23",
+  "phrase": "observability",
+  "meaning_he": "יכולת תצפית; היכולת לראות ולהבין מה קורה בתוך מערכת",
+  "example": "Better observability would have helped us find the failure in minutes, not hours."
  }
 ]
