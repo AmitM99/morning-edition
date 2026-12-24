@@ -226,5 +226,53 @@
   "phrase": "observability",
   "meaning_he": "יכולת תצפית; היכולת לראות ולהבין מה קורה בתוך מערכת",
   "example": "Better observability would have helped us find the failure in minutes, not hours."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "stopgap",
+  "meaning_he": "פתרון זמני שנועד לסתום חור עד שיימצא פתרון אמיתי",
+  "example": "The manual export is just a stopgap until the integration goes live next quarter."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "upfront effort",
+  "meaning_he": "מאמץ או השקעה בתחילת התהליך, לפני שרואים תוצאות",
+  "example": "Defining the KPIs requires upfront effort, but it will save us weeks of rework."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "orchestrate",
+  "meaning_he": "לתאם ולנהל כמה רכיבים או משימות כך שיעבדו יחד",
+  "example": "Her role is to orchestrate the rollout across the data, product and sales teams."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "block off",
+  "meaning_he": "לשריין זמן ביומן לפעילות מסוימת",
+  "example": "I've blocked off Thursday morning to go through the quarterly figures."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "hand off",
+  "meaning_he": "להעביר משימה או אחריות למישהו אחר",
+  "example": "I'll hand off the client reporting to Dana when I go on leave."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "drudgery",
+  "meaning_he": "עבודה משעממת, שגרתית ומייגעת",
+  "example": "Automating the monthly reconciliation would remove a lot of drudgery from the team's week."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "standing instruction",
+  "meaning_he": "הנחיה קבועה שחלה כל פעם עד שתבוטל",
+  "example": "We have a standing instruction to flag any invoice above 10,000 shekels for approval."
+ },
+ {
+  "date": "2026-12-24",
+  "phrase": "alleviated",
+  "meaning_he": "הוקל או הופחת (חשש, בעיה, לחץ)",
+  "example": "The client's concerns about data security were alleviated after the audit report."
  }
 ]
