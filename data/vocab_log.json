@@ -322,5 +322,53 @@
   "phrase": "soft skills",
   "meaning_he": "כישורים רכים (תקשורת, אמפתיה, עבודת צוות)",
   "example": "Technical ability got him the interview, but his soft skills won him the job."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "safety case",
+  "meaning_he": "מסמך מובנה שמנמק למה מערכת בטוחה לפעולה ואילו מגבלות ובקרות חלות עליה",
+  "example": "Please attach a safety case to the proposal before the launch review on Thursday."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "audit",
+  "meaning_he": "ביקורת מסודרת (חיצונית או פנימית) שבודקת אם תהליכים ובקרות באמת עובדים",
+  "example": "An external team will audit our data-access process next quarter."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "skimmed",
+  "meaning_he": "עבר על משהו במהירות, בלי לקרוא לעומק",
+  "example": "I think the legal team only skimmed the contract, so let's ask for a proper review."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "bottleneck",
+  "meaning_he": "צוואר בקבוק; שלב שמגביל את קצב כל התהליך",
+  "example": "Manual approval is the bottleneck in our release process."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "signed off",
+  "meaning_he": "אישר רשמית",
+  "example": "Finance has signed off on the budget, so we can start hiring."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "escalations",
+  "meaning_he": "העלאת בעיות לגורם בכיר או לטיפול מוגבר",
+  "example": "We had fewer escalations to management after we clarified the process."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "trade-off",
+  "meaning_he": "פשרה; ויתור על דבר אחד כדי לקבל אחר",
+  "example": "There's a trade-off between shipping fast and testing thoroughly."
+ },
+ {
+  "date": "2026-12-26",
+  "phrase": "compliance costs",
+  "meaning_he": "עלויות עמידה בחוק וברגולציה",
+  "example": "For a small startup, compliance costs can take up a large share of the budget."
  }
 ]
