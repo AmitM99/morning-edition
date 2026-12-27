@@ -370,5 +370,35 @@
   "phrase": "compliance costs",
   "meaning_he": "עלויות עמידה בחוק וברגולציה",
   "example": "For a small startup, compliance costs can take up a large share of the budget."
+ },
+ {
+  "date": "2026-12-27",
+  "phrase": "valuation",
+  "meaning_he": "הערכת שווי של חברה",
+  "example": "The startup's valuation doubled after the new funding round."
+ },
+ {
+  "date": "2026-12-27",
+  "phrase": "escalate",
+  "meaning_he": "להעלות בעיה לרמה בכירה יותר בארגון",
+  "example": "If the client doesn't reply by Friday, I'll escalate the issue to my manager."
+ },
+ {
+  "date": "2026-12-27",
+  "phrase": "game",
+  "meaning_he": "לנצל מערכת או מדד כדי לקבל תוצאה טובה בלי לעמוד בכוונה האמיתית",
+  "example": "We need a metric that the team can't easily game."
+ },
+ {
+  "date": "2026-12-27",
+  "phrase": "robust",
+  "meaning_he": "חזק ועמיד, פועל היטב גם בתנאים קשים",
+  "example": "We need a more robust process for approving vendor invoices."
+ },
+ {
+  "date": "2026-12-27",
+  "phrase": "dig into",
+  "meaning_he": "לחקור לעומק",
+  "example": "Let's dig into the numbers before we present to the board."
  }
 ]
