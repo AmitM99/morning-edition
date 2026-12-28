@@ -400,5 +400,53 @@
   "phrase": "dig into",
   "meaning_he": "לחקור לעומק",
   "example": "Let's dig into the numbers before we present to the board."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "barriers to entry",
+  "meaning_he": "חסמי כניסה לשוק שמקשים על מתחרים חדשים",
+  "example": "High compliance requirements create barriers to entry for early-stage competitors."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "experimenting on all fronts",
+  "meaning_he": "מנסים דברים בכל כיוון אפשרי במקביל",
+  "example": "We are experimenting on all fronts, so please expect the pricing model to change."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "top-down",
+  "meaning_he": "מונחת מלמעלה, ביוזמת ההנהלה",
+  "example": "The rollout was top-down, so the team had little say in choosing the tool."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "volume of work",
+  "meaning_he": "כמות העבודה",
+  "example": "Given the volume of work, we should hire a second analyst."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "output expectations",
+  "meaning_he": "ציפיות לתפוקה",
+  "example": "If output expectations rise with the new tool, we need to agree on realistic targets."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "level the playing field",
+  "meaning_he": "ליצור תנאים הוגנים ושווים יותר",
+  "example": "Open-source models could level the playing field for smaller vendors."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "just over the horizon",
+  "meaning_he": "קרוב מאוד, עומד לקרות בקרוב",
+  "example": "A new round of budget cuts may be just over the horizon."
+ },
+ {
+  "date": "2026-12-28",
+  "phrase": "use case",
+  "meaning_he": "מקרה שימוש, תרחיש יישום מעשי",
+  "example": "Before we buy the licence, can we define a clear use case for the finance team?"
  }
 ]
