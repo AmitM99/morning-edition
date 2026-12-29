@@ -448,5 +448,53 @@
   "phrase": "use case",
   "meaning_he": "מקרה שימוש, תרחיש יישום מעשי",
   "example": "Before we buy the licence, can we define a clear use case for the finance team?"
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "tipping point",
+  "meaning_he": "נקודת מפנה; הרגע שבו שינוי הופך לבלתי הפיך או למהיר",
+  "example": "We may be reaching a tipping point where most of our customers expect self-service support."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "rollout",
+  "meaning_he": "הפעלה או פריסה הדרגתית של מוצר או מערכת בארגון",
+  "example": "The rollout of the new CRM will start with the sales team in January."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "complementary",
+  "meaning_he": "משלים; דבר שמשתלב עם דבר אחר ומשפר את התוצאה",
+  "example": "We need complementary changes in the approval process, otherwise the new tool won't save any time."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "off the shelf",
+  "meaning_he": "מוכן, מוצר מדף שנקנה כמו שהוא ללא התאמה אישית",
+  "example": "Let's start with an off the shelf solution before we commit to building our own."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "market share",
+  "meaning_he": "נתח שוק",
+  "example": "The discounts helped us win market share, but they hurt our margins."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "hand over fist",
+  "meaning_he": "בקצב מהיר ובכמויות גדולות (בעיקר כסף)",
+  "example": "The startup is spending hand over fist on cloud computing."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "under the radar",
+  "meaning_he": "מתחת לרדאר; לא מורגש או לא זוכה לתשומת לב",
+  "example": "This risk has stayed under the radar, so let's add it to the agenda."
+ },
+ {
+  "date": "2026-12-29",
+  "phrase": "mitigate",
+  "meaning_he": "להקטין או לרכך סיכון או נזק",
+  "example": "We can mitigate the risk by running a small pilot first."
  }
 ]
