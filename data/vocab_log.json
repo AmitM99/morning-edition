@@ -496,5 +496,53 @@
   "phrase": "mitigate",
   "meaning_he": "להקטין או לרכך סיכון או נזק",
   "example": "We can mitigate the risk by running a small pilot first."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "proactive",
+  "meaning_he": "יוזם, פועל מראש במקום להגיב אחרי שהבעיה מופיעה",
+  "example": "We need to be more proactive about flagging risks before the weekly review."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "get the reps in",
+  "meaning_he": "לצבור תרגול חוזר כדי להשתפר במיומנות (מלשון חזרות באימון כושר)",
+  "example": "Presenting to the team every Friday helped me get the reps in before the client pitch."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "reduce friction",
+  "meaning_he": "להפחית חיכוך ומכשולים בתהליך כדי שיהיה קל יותר לבצע אותו",
+  "example": "A shared template should reduce friction when we write up new project proposals."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "drowned out",
+  "meaning_he": "הוסתר או הוצפע על ידי משהו רועש או גדול יותר",
+  "example": "Our key request was drowned out by the other items on the agenda."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "artificial deadlines",
+  "meaning_he": "דדליינים שנקבעים לעצמנו, לא כפויים מבחוץ, כדי ליצור לחץ מועיל",
+  "example": "I set artificial deadlines for each draft so the report wouldn't slip to the last week."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "over the hump",
+  "meaning_he": "מעבר לשלב הקשה ביותר בתהליך או בפרויקט",
+  "example": "Once we get the data migration over the hump, the rest of the rollout should be straightforward."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "with hindsight",
+  "meaning_he": "במבט לאחור, כשיודעים את התוצאה",
+  "example": "With hindsight, we should have tested the pricing page with a few customers first."
+ },
+ {
+  "date": "2026-12-30",
+  "phrase": "documentation footprint",
+  "meaning_he": "היקף ונוכחות החומרים המתעדים מוצר או פרויקט",
+  "example": "We want to expand our documentation footprint so new hires can find answers on their own."
  }
 ]

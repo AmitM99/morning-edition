@@ -1,0 +1,560 @@
+{
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "הסיפורים החשובים של הבוקר",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "שרת האוצר: המע\"מ לא יעלה, אך הבור התקציבי נשאר",
+          "body": "שרת האוצר לירן אבישר בן חורין הודיעה היום (שלישי) כי אין בכוונתה להעלות את המע\"מ. יממה קודם פורסם כי במסגרת התקציב הקרוב הוא צפוי לעלות באחוז, ל-19%. ההחלטה התקבלה במרתון דיוני התקציב באוצר. לפי הנתונים בחומר, העלאה כזו הייתה מכניסה כ-8.5 מיליארד שקל בשנה, אך פוגעת בעיקר בשכבות החלשות, שמוציאות חלק גדול יותר מהכנסתן על צריכה שוטפת.\n\nהוויתור אינו מובן מאליו. על פי הערכות ראשוניות באוצר, הממשלה החדשה מתמודדת עם בור תקציבי שמחייב התאמות של כ-30 מיליארד שקל. תקציב הביטחון שהובטח לאביגדור ליברמן עומד על לפחות 185 מיליארד שקל, כ-35 מיליארד יותר ממה שתוכנן באוצר. נוספות התחייבויות של כ-20 מיליארד מעבר לתקציב הביטחון של 2026, והצורך להיערך להפסקת הסיוע הביטחוני האמריקאי. ההבטחות ליהדות התורה בהסכם הקואליציוני מוערכות בכ-3.5 מיליארד שקל, ובהן 1.4 מיליארד בשנה לתקציב הישיבות ולפחות 440 מיליון שקל לרפורמת \"אופק חדש\" בגנים החרדיים. במקביל מתכוונת בן חורין להפחית את נטל מס ההכנסה על הציבור העובד.\n\nבהודעתה היום סימנה השרה את עמודי התווך של התוכנית הכלכלית וחוק ההסדרים: השקעה בתשתיות, שינויים במערכת החינוך, השקעות בבינה מלאכותית, צמצום בירוקרטיה ורגולציה והתייעלות במגזר הציבורי. היא הבהירה שלא תאפשר פריצה של מסגרת התקציב.\n\nמהמסר עולה אזהרה לשרים: ירידת המע\"מ מהפרק אינה פוטרת מצעדי מיסוי אחרים, וככל שיתעקשו על יותר כסף, יגדל הסיכוי שהציבור ייאלץ לשלם יותר מסים. זאת, לצד גל התייקרויות במים, בחשמל ובארנונה שייכנס לתוקף ביום שישי.",
+          "tag": "כלכלה",
+          "sources": [
+            "וואלה"
+          ],
+          "url": "https://www.walla.co.il/news/israel/383968478",
+          "qr": true,
+          "flag": true,
+          "image": ""
+        },
+        {
+          "headline": "פיצוצים בדאחייה: צבא לבנון מדבר על שריפה, צה\"ל מכחיש תקיפה",
+          "body": "בלילה שבין ראשון לשני, סמוך ל-01:21, אירעו שלושה פיצוצים רצופים בשכונת חי מאדי בדאחייה שבביירות. צבא לבנון מסר כי לפי נתונים ראשוניים פרצה שריפה באחד המבנים והובילה לפיצוצים, ונמנע מלציין את ייעוד המבנה. צה\"ל הכחיש כל תקיפה באזור, אחרי ששני מקורות ביטחוניים לבנוניים טענו תחילה בפני רויטרס כי מדובר בתקיפות ישראליות.\n\nהיום דיווחה רשת MTV הלבנונית כי במקום פעל מתקן לייצור רחפנים של חיזבאללה, עם סוללות ליתיום וחומרי נפץ, וכי אנשי הארגון סתמו בורות באתר. פוקס ניוז דיווחה על תקלה באמצעי לחימה. מקור ביטחוני לבנוני אמר כי יחידת ההנדסה של צבא לבנון טרם נכנסה לזירה, וכי ישראל לא הכחישה אירוע ביטחוני פנימי שאולי בוצע בידי המוסד.",
+          "tag": "לבנון",
+          "sources": [
+            "מעריב"
+          ],
+          "url": "https://www.maariv.co.il/news/world/article-1403713",
+          "qr": false,
+          "flag": false,
+          "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1182981"
+        },
+        {
+          "headline": "ארגוני זכויות: רופאים חותמים על רישיונות נשק בלי לפגוש את המבקשים",
+          "body": "ארגון רופאים לזכויות אדם וקואליציית \"האקדח על שולחן המטבח\" פנו לשר לביטחון הפנים יאיר גולן ולשר הבריאות איתן גינזבורג בדרישה לבטל את ההקלות ברישוי נשק שהנהיג איתמר בן גביר. לפי בדיקת הארגון, חלק מהרופאים חותמים על הצהרות בריאות של מבקשי רישיון מבלי שפגשו אותם, ויש שהם חשים כ\"חותמת גומי\". הצוות הרפואי הוא הגורם המקצועי היחיד שפוגש את המבקש, והצהרת הבריאות מבוססת על דיווח עצמי.\n\nבאוגוסט האחרון הגיע מספר בעלי הרישיון לכ-351 אלף. הארגונים דורשים צוות בין-משרדי לצמצום תפוצת הנשק, ועדות רב-מקצועיות להכרעה בבקשות וביטול מיקור החוץ של הבדיקה הרפואית, וכן חוזר מנכ\"ל שיסדיר את תפקיד הרופאים.",
+          "tag": "נשק",
+          "sources": [
+            "וואלה"
+          ],
+          "url": "https://www.walla.co.il/news/israel/383968442",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "227 נרצחים בחברה הערבית השנה; הממשלה מקדמת חבילת חוקים",
+          "body": "לפי ynet, 227 בני אדם נרצחו בחברה הערבית בשנה החולפת, בהם גם אנשים שלא היו מעורבים בסכסוכים. עד 2021 לא חצה המספר את רף ה-100, ואז עמד על 126. משפחות הנרצחים מספרות על אובדן ועל ציפייה לשינוי מהממשלה החדשה.\n\nהממשלה הצהירה על חבילת חוקים: החמרת הענישה על החזקת נשק, הסדרת ענף השמירה למניעת דמי חסות, הרחבת חילוט רכוש וקביעת חברות בארגון פשיעה כעבירה. השר גולן אמר כי החבילה תעניק למשטרה ולמערכת המשפט כלים להחזרת המשילות. יו\"ר רע\"ם מנסור עבאס האשים את הממשלה הקודמת בהפקרת האזרחים הערבים וקרא לפעול במהירות.",
+          "tag": "פשיעה",
+          "sources": [
+            "ynet"
+          ],
+          "url": "https://www.ynet.co.il/news/article/yokra15006094",
+          "qr": false,
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/29/yk15006000/yk15006000_0_0_607_896_0_medium.jpg"
+        }
+      ],
+      "box": null,
+      "channels": [
+        {
+          "text": "גורמים בישראל מאשרים כי טראמפ שוקל לחדש את המלחמה באיראן; הוא טרם החליט, ובישראל נשמרת דריכות.",
+          "channel": "News_cabinet_news"
+        },
+        {
+          "text": "צה\"ל מקצץ את מענק המלחמה ללוחמי הקבע ל-1,000 ש\"ח בחודש במקום 3,000, בנימוק שהמציאות כבר אינה מצב מלחמה.",
+          "channel": "amitsegal"
+        },
+        {
+          "text": "לפי דיווח בעיתון הסעודי \"א-שרק אל-אווסט\", חמאס הארכה בשנתיים את כהונת ח'ליל אל-חיה כראש הלשכה המדינית.",
+          "channel": "arabworld301news"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "אנתרופיק השביתה ניסוי איסוף מידע באפליקציית קלוד",
+          "body": "אנתרופיק השביתה ניסוי למניעת הונאות באפליקציית קלוד למחשב, לאחר שמפתחים עצמאיים חשפו כי הוא אסף מידע ממחשבי משתמשים. הרכיב, Umber Finch, פעל בין ה-15 ל-27 בדצמבר, ולדברי החברה כלל פחות מ-10% מהחשבונות הפרטיים, בתוכניות חינמיות ובתשלום. בחשבונות עסקיים מסוג Team ו-Enterprise הוא לא הופעל. אנתרופיק מוחקת את המידע שנאסף ומסירה את הקוד.\n\nהניסוי נועד לאתר הפרות של תנאי השימוש, ובהן פתיחה המונית של חשבונות מזויפים ומכירה לא מורשית של גישה לשירות. מפתחי פרויקט LiteLoaderCC פענחו את אפליקציית Windows ופרסמו את ממצאיהם ב-GitHub: בבדיקה ללא חיבור לאינטרנט ביצע הרכיב 153 שאילתות מול מערכת ההפעלה והפיק דוח של 136 שדות, ובהם מפרט חומרה, מזהים ייחודיים, שמות משתמשים, הגדרות אבטחה וכתובות IP מקומיות. הרכיב נשמר מוצפן, ומפתח הפענוח הגיע משרתי החברה, שיכלו לקבוע מרחוק אילו בדיקות יופעלו. באחד המקרים שתועדו התבקשו 26 בדיקות, ולא נמצאה אפשרות לסרב להן.\n\nאנתרופיק מסרה כי לא קראה שיחות, לא ניגשה למסמכים ולא תיעדה הקלדות, וכי מזהי המכשירים עברו גיבוב לפני השליחה. עם זאת הודתה כי הקוד רחב מכפי שנדרש ויכול היה לאפשר גישה למידע נוסף שלא נאסף. אדי אוסמני מצוות Claude Code כתב ב-X שלא היה מעורב בהשקה ופעל להפסקתה. גרגלי אורוש, מחבר הניוזלטר The Pragmatic Engineer, השווה את הרכיב לתוכנת ריגול והסיר את האפליקציה ממחשבו.\n\nקוד דומה הוטמע גם באפליקציות לאייפון ולאנדרואיד; גם שם האיסוף הופסק, והקוד יוסר בעדכונים הקרובים. משתמשי המחשב יכולים להסיר אותו בעדכון לגרסה האחרונה. החברה הבטיחה לפעול ליותר שקיפות בניסויים עתידיים.",
+          "tag": "פרטיות",
+          "sources": [
+            "ynet דיגיטל",
+            "The Guardian"
+          ],
+          "url": "https://www.ynet.co.il/digital/technews/article/ryw6og11mxx",
+          "qr": true,
+          "flag": true,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/23/HktQDzKhMx/HktQDzKhMx_0_53_1000_563_0_medium.jpg"
+        },
+        {
+          "headline": "גוגל: קוד של שני מודלי Gemini 4 נגנב בחג המולד",
+          "body": "גוגל הודיעה ביום שלישי כי תוקפים גנבו עותקים של הקוד שמאחורי שני מודלי בינה מלאכותית שלה, Gemini 4 Hydrogen ו-Gemini 4 Carbon. לפי פוסט של בכירי האבטחה בחברה, האירוע התרחש ב-24 וב-25 בדצמבר: התוקף חדר לסביבת בדיקות בענן תוך ניצול פרצה הקשורה לאישורי גישה של עובד. גוגל מסרה כי חסמה את הגישה, וכי אין סימנים לשינוי במודלים או לגישה לא מורשית לנתוני לקוחות. החברה פועלת עם ה-FBI לאיתור התוקף, ולא פירטה את היקף הגניבה.\n\nלדברי חוקרת ממכון AI Now, המונח עותקי קוד עשוי להתייחס למשקולות המודל או לקוד האימון, ולכל אפשרות סיכון שונה. לפי מומחה אבטחה שדיבר עם ה-BBC, זהו ככל הנראה האירוע הגלוי הראשון של גניבת קוד מחברת בינה מלאכותית גדולה.",
+          "tag": "סייבר",
+          "sources": [
+            "BBC",
+            "The Guardian"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+        },
+        {
+          "headline": "סינגפור האשימה את Megaspeed בפרשת שבבי Nvidia",
+          "body": "סינגפור הגישה כתבי אישום נגד חברת Megaspeed, והפכה למדינה הראשונה שמאשימה אותה. האישומים, שהוגשו ביום שני, נוגעים להעברת רכוש שהושג בעבירה: לפי הנטען, ב-2024 העבירה החברה בשיתוף Aperia International כ-576 שרתים עם שבבי Nvidia בשווי כ-162 מיליון דולר לחברה סינגפורית נוספת, Superphi. גם ארה\"ב חוקרת את Megaspeed, בחשד שסייעה להעברת שבבים לסין בניגוד לבקרות היצוא.\n\nהחברה נקשרה לפרשה כשנחשף כי מנכ\"לית לשעבר שלה, אליס הואנג, שבארה\"ב חושדים בה כמרגלת סינית, ניהלה רומן עם מנכ\"ל Nvidia ג'נסן הואנג, שאינו קרוב משפחתה. הדיון בבית המשפט נדחה בשמונה שבועות לבקשת החברה.",
+          "tag": "שבבים",
+          "sources": [
+            "BBC",
+            "The Guardian"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+        }
+      ],
+      "box": {
+        "title": "קריירה",
+        "text": "במשרה ראשונה, פרויקט אחד מקצה לקצה שווה יותר מעשרה קורסים ברשימה: קחו שאלה אמיתית, אספו נתונים, נקו אותם, בנו מודל או ניתוח, והסבירו בכמה משפטים מה ההחלטה שהתוצאה משרתת. בראיונות לדאטה, מוצר ודיפנס-טק מחפשים בעיקר אנשים שמבינים את הבעיה העסקית ויודעים לתקשר ממצאים, ולא רק כאלה שמריצים קוד. הכינו מראש סיפור קצר על פרויקט שלכם, כולל מה השתבש ומה למדתם."
+      },
+      "channels": null
+    },
+    {
+      "key": "economy",
+      "title": "הכלכלן",
+      "title_en": "The Ledger",
+      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "ישראכרט תרכוש את וואן זירו ב-750 מיליון שקל",
+          "body": "ישראכרט, שבשליטת קבוצת דלק של יצחק תשובה, חתמה על מזכר הבנות בלתי מחייב לרכישת הבנק הדיגיטלי וואן זירו תמורת כ-750 מיליון שקל. לפי גלובס, התמורה כוללת 300 מיליון שקל במזומן והקצאת מניות של ישראכרט, ועוד עד 125 מיליון שקל אם הבנק יעמוד ביעדים בתוך ארבע שנים. ישראכרט גם משקיעה בבנק כבר עכשיו 10 מיליון דולר, שלא יוחזרו אם העסקה לא תצא לפועל.\n\nהמחיר נמוך ממיליארד השקלים שהמוכר, פרופ' אמנון שעשוע, ביקש, וגם מ-1.3 מיליארד השקלים שהזרימו בעלי הבנק מאז הקמתו. במחצית הראשונה של 2026 הפסיד הבנק כ-84 מיליון שקל. לישראכרט זה ניסיון שני: המזכר לרכישת בנק אש פג ביולי. תיק האשראי שלה, כ-13.5 מיליארד שקל, ממומן בעיקר בהלוואות ובאג\"ח, ורישיון בנקאי יאפשר לה לגייס פיקדונות מהציבור.\n\nעבור שעשוע העסקה היא מנגנון יציאה: לפי גלובס, הוא הזרים לבנק יותר מ-700 מיליון שקל ויישאר עם הפסד על הנייר, אך יקבל מניות ישראכרט בשיעור של 7%-8% מההון. בבנק טוענים שההפסדים מצטמצמים והרווחיות אפשרית כבר בשנה הקרובה. בישראכרט רואים סינרגיה: וואן זירו מביא תשתית בנקאית ומסחר בשוק ההון, וישראכרט מביאה בסיס לקוחות רחב עם 5.1 מיליון כרטיסים פעילים. המשקיעים פחות נלהבים: מניית ישראכרט ירדה יותר מ-20% מאז השלמת עסקת השליטה.\n\nבחודשיים הקרובים ייערכו בדיקות נאותות, ולאחריהן יידרשו היתר שליטה מבנק ישראל ואישור רשות התחרות. גורמים המכירים את הפרטים אינם צופים קשיים בבנק ישראל, והנגיד אמיר ירון אמר באילת שחיבור כזה עשוי לשפר את התחרות. ההערכות ללוח הזמנים נעות בין כחצי שנה לשמונה חודשים ויותר, וטרם הוכרע אם המותג וואן זירו יישאר.",
+          "tag": "בנקאות",
+          "sources": [
+            "גלובס"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569484#utm_source=RSS",
+          "qr": true,
+          "flag": true,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798554945/8000_ndw7xz_jjbc99.jpg"
+        },
+        {
+          "headline": "קבלנים מוכרים דירות בהנחות של עד 20% דרך מועדונים",
+          "body": "לפי ynet, קבלנים מציעים הנחות ישירות של 10% עד 20% דרך מועדוני צרכנות, על רקע מלאי של 84,580 דירות חדשות שלא נמכרו, לפי נתוני הלמ\"ס לסוף אוקטובר. בין השותפים למבצעים: מועדוני חבר, הוט, סיבוס ומאמי. במבצע של אאורה עם חבר, בהנחה של 10%-12%, רשמה החברה את העלייה הרבעונית החדה ביותר במכירות ברבעון השלישי, לפי אנליסט IBI.\n\nבאוקטובר דווח על הטבות מימון ב-41% ממכירות הקבלנים בשוק החופשי, לפי אגף הכלכלן הראשי באוצר. המעבר מהטבות מימון להנחות במחיר, כך מעריך עו\"ד אוראל בר דיין, חושף ירידת מחירים שלא מופיעה במחירי העסקאות המדווחים. ב-IBI מעריכים שהביקוש יישאר נמוך, שהמחירים ימשיכו לרדת ושהחברות ימשיכו למכור דרך המועדונים גם ב-2027.",
+          "tag": "נדל\"ן",
+          "sources": [
+            "ynet כלכלה"
+          ],
+          "url": "https://www.ynet.co.il/economy/article/yokra15004582",
+          "qr": false,
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/29/B1SKx00WG7x/B1SKx00WG7x_0_0_3000_1686_0_medium.jpg"
+        },
+        {
+          "headline": "מחירי שבבי NAND צפויים לרדת ברבעון הראשון",
+          "body": "חברת המחקר TrendForce צופה כי מחירי החוזים של שבבי זיכרון מסוג NAND יירדו ב-3%-8% ברבעון הראשון של 2027, לאחר תקופה של מחסור והתייקרויות. בנובמבר העריכה החברה ירידה של עד 5%. לפי גלובס, ספקיות ענן סיניות מצמצמות רכש בגלל המגבלות האמריקאיות, יצרניות מחשבים וסמארטפונים מתמודדות עם ביקוש חלש, והיצרניות מגדילות את ההשקעות, שצפויות לגדול ב-27% ב-2027 לכ-30 מיליארד דולר.\n\nסנדיסק, שמניתה זינקה בכ-196% מתחילת השנה אך נסחרת כ-70% מתחת לשיאה, חשופה במיוחד, אם כי הסכמי אספקה ארוכי טווח מכסים כמחצית מתפוקתה. מיקרון רואה שוק הדוק גם ב-2027. התחזית מתייחסת למחירי חוזים בין היצרניות ללקוחותיהן ולא למחירים בחנויות. יצרניות המחשבים והסמארטפונים, שספגו התייקרויות, הן המרוויחות הפוטנציאליות.",
+          "tag": "שבבים",
+          "sources": [
+            "גלובס"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569413#utm_source=RSS",
+          "qr": false,
+          "flag": false,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1784457918/800_omq6ka.jpg"
+        }
+      ],
+      "box": {
+        "title": "מושג היום",
+        "term": "מינוף תפעולי",
+        "text": "מינוף תפעולי הוא מצב שבו חלק גדול מעלויות החברה קבוע, ולכן שינוי קטן במחירים משנה את הרווח בשיעור גדול בהרבה. בסנדיסק, לפי גלובס, שיעור הרווח הגולמי קפץ ל-85% מכ-30% שנה קודם, כשמחירי השבבים עלו. אותו מנגנון עובד גם בכיוון ההפוך: ירידת מחירים עלולה לגרור ירידה חדה יותר ברווחים."
+      },
+      "channels": null
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+      "numbered": false,
+      "tables": [
+        {
+          "title": "ליגת העל",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "מכבי ת\"א",
+              "played": 15,
+              "pts": 37,
+              "gd": 28,
+              "mine": false
+            },
+            {
+              "pos": 2,
+              "team": "הפועל ת\"א",
+              "played": 15,
+              "pts": 30,
+              "gd": 16,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "הפועל ב\"ש",
+              "played": 15,
+              "pts": 29,
+              "gd": 7,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "מכבי חיפה",
+              "played": 16,
+              "pts": 28,
+              "gd": 6,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "בית\"ר ירושלים",
+              "played": 16,
+              "pts": 28,
+              "gd": 4,
+              "mine": true
+            },
+            {
+              "pos": 6,
+              "team": "מכבי נתניה",
+              "played": 15,
+              "pts": 26,
+              "gd": 12,
+              "mine": false
+            }
+          ]
+        },
+        {
+          "title": "לה ליגה",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "ברצלונה",
+              "played": 18,
+              "pts": 51,
+              "gd": 53,
+              "mine": true
+            },
+            {
+              "pos": 2,
+              "team": "ריאל מדריד",
+              "played": 18,
+              "pts": 43,
+              "gd": 33,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "אתלטיקו מדריד",
+              "played": 18,
+              "pts": 38,
+              "gd": 17,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "בטיס",
+              "played": 17,
+              "pts": 31,
+              "gd": 4,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "סביליה",
+              "played": 17,
+              "pts": 29,
+              "gd": 9,
+              "mine": false
+            }
+          ]
+        }
+      ],
+      "board": [
+        {
+          "team": "ברצלונה",
+          "last": {
+            "comp": "ליגה ספרדית",
+            "home": "ברצלונה",
+            "away": "ריאל סוסיאדד",
+            "date": "19.12",
+            "time": "22:00",
+            "hs": 3,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגה ספרדית",
+            "home": "אספניול",
+            "away": "ברצלונה",
+            "date": "02.01",
+            "time": "22:00",
+            "tv": "ערוץ ONE"
+          }
+        },
+        {
+          "team": "בית\"ר ירושלים",
+          "last": {
+            "comp": "ליגת העל Winner",
+            "home": "בית\"ר ירושלים",
+            "away": "בני סכנין",
+            "date": "29.12",
+            "time": "20:00",
+            "hs": 2,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגת העל Winner",
+            "home": "מכבי פ\"ת",
+            "away": "בית\"ר ירושלים",
+            "date": "02.01",
+            "time": "19:30",
+            "tv": "ספורט 3"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "title": "ברצלונה",
+          "updates": [
+            {
+              "text": "בטקס הגלוב סוקר נבחר לאמין ימאל לשחקן המצטיין של לה ליגה לעונת 2025/26, והאנזי פליק למאמן המצטיין. ההצלה של ז'ואן גארסיה מול אספניול זכתה בפרס ההצלה הטובה ביותר.",
+              "source": "tfdchannel"
+            },
+            {
+              "text": "נשיא המועדון ז'ואן לאפורטה אמר על ימאל שיזכה בכדור הזהב ושזה לא ייקח הרבה זמן. לדבריו, ימאל זוכה בכל תואר ופרס אפשרי כבר בגיל 19.",
+              "source": "BarcaManiaIL"
+            },
+            {
+              "text": "סוכן העל ז'ורז'ה מנדש הצהיר כי ימאל יישאר בברצלונה עד סוף הקריירה, וכי המועדון לעולם לא ימכור אותו.",
+              "source": "tfdchannel"
+            },
+            {
+              "text": "בטקס ההתאחדות הקטלאנית קיבל פאו קובארסי את פרס השחקן הקטלאני הטוב של השנה, ומרק ברנאל זכה בפרס השחקן הצעיר המצטיין.",
+              "source": "BarcaManiaIL"
+            },
+            {
+              "text": "לקראת הדרבי מול אספניול אמר סגן הנשיא רפא יוסטה שהמועדון מכבד את היריבה, שמשחקת טוב לאחרונה, אך מודע לכך שחובה לקחת את שלוש הנקודות.",
+              "source": "BarcaManiaIL"
+            }
+          ]
+        },
+        {
+          "title": "בית\"ר ירושלים",
+          "updates": [
+            {
+              "text": "בית\"ר ניצחה 0:2 את סכנין בטדי, הניצחון השישי ברציפות על היריבה בכל המסגרות. בדקה ה-50 נפסל שער של קאלו בגלל עבירה קודם לכן. בדקה ה-61 פתח נאנא אנטווי את התוצאה בבעיטה מחוץ לרחבה שהסתיימה בסטייה בשחקן סכנין, ובדקה ה-95 הוסיף יהב גורפינקל שער בכורה. בית\"ר שיחקה בלי ירדן שועה ובריאן קרבאלי.",
+              "source": "ynet ספורט"
+            },
+            {
+              "text": "יוג'ין אנסה נפצע במחצית השנייה. הוא נכנס בדקה ה-58, חטף מרפק באזור העיניים, סבל מסחרורות והוחלף על ידי זיו בן שימול. בסיום המשחק נלקח לבית החולים לבדיקה.",
+              "source": "BeitarNews"
+            },
+            {
+              "text": "המאמן אלמוג כהן אמר שבית\"ר תרצה לחזק את הסגל בשחקן או שניים בינואר. על ההחלפה של אורי אצילי הסביר שזו החלטה מקצועית ושהרגיש שהוא קצת עייף.",
+              "source": "ONE"
+            },
+            {
+              "text": "בית\"ר פרסמה הודעת גינוי על שלט נגד השר גולן ועל בובת חזיר עם כאפייה שהונפו ביציע. במועדון הגדירו את המעורבים \"אוהדים בודדים\", התנצלו והודיעו שיפעלו לאתר את האחראים. לפי ynet, נשמעו ביציע גם קריאות גזעניות והונף דגל תנועת \"כך\".",
+              "source": "ONE"
+            },
+            {
+              "text": "מכבי פתח תקווה, היריבה הבאה של בית\"ר, הפסידה 1:2 לריאל טבריה.",
+              "source": "beitarfans"
+            }
+          ]
+        },
+        {
+          "title": "ליגת העל",
+          "updates": [
+            {
+              "text": "הפועל ירושלים ניצחה 0:1 את עירוני קריית שמונה בנתניה, לאחר עשרה משחקי ליגה בלי ניצחון. אבוהב נגח את שער הניצחון בדקה ה-90+1, אחרי שנמניה ליוביסבלייביץ' הורחק בקריית שמונה. הפועל ירושלים עלתה ל-14 נקודות וקריית שמונה נותרה עם 12.",
+              "source": "ynet ספורט"
+            },
+            {
+              "text": "מכבי חיפה ניצחה 2:5 את הפועל פתח תקווה אחרי שפיגרה 0:1. ליאם לוסקי, יליד 2009, כבש שער בוגרים ראשון בהופעה ראשונה בהרכב, ואיתן אזולאי, נובאקוביץ' וירין לוי (מפנדל) הוסיפו שערים. שער נוסף נרשם לזכות חיפה אחרי שמוסונדה הכניס כדור לשער שלו, כך לפי ynet.",
+              "source": "ynet ספורט"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "curious",
+      "title": "עוד משהו",
+      "title_en": "Odds & Ends",
+      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+      "numbered": true,
+      "stories": [
+        {
+          "headline": "איך הנאצים הגיעו לכל ויכוח ברשת",
+          "body": "ב-1990, בראשית ימי האינטרנט, הבחין עורך הדין האמריקני מייק גודווין בתופעה שחזרה בפורומים: ויכוח מתארך, הטונים עולים, ובסוף מישהו מזכיר את הנאצים.\n\nלפי אפוק, ההסבר פשוט. בתודעה המערבית הפכו היטלר והנאציזם לסמל כמעט אוניברסלי לרוע מוחלט, ולכן ההשוואה אליהם דוחקת את היריב אל מחוץ לגבולות הוויכוח הלגיטימי.\n\nגודווין סבר שהשימוש האוטומטי לא רק מקהה את הדיון, אלא גם מוזיל את משמעות השואה והנאציזם.\n\nאם כל מי שאיננו אוהבים הוא \"נאצי\", כך לשיטתו, המילה מאבדת את משמעותה.",
+          "tag": "רשת",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/632029/",
+          "qr": true,
+          "flag": true,
+          "image": ""
+        },
+        {
+          "headline": "מאה שנה למותו של הודיני",
+          "body": "ב-31 באוקטובר מלאו מאה שנים למותו של הארי הודיני. הוא נולד ב-1874 בבודפשט בשם אריק וייס, בנו של הרב מאיר שמואל וייס, ובגיל ארבע עבר עם משפחתו לארה\"ב, לאפלטון שבוויסקונסין, שם שימש אביו רב הקהילה.\n\nהודיני התפרסם בהיחלצות מאזיקים, מתאי כלא וממכלי מים. לפי אפוק, הוא היה הסמל הבולט של מסורת ארוכה של קוסמים יהודים, והיסטוריונים ואמנים מציעים הסברים לנוכחות היהודית הבולטת בתחום.",
+          "tag": "היסטוריה",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/636283/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "חוק ליביג: המשאב החסר קובע את הגבול",
+          "body": "חוק המינימום של ליביג קובע שתוצאת מערכת אינה נקבעת לפי סך המשאבים שיש לה, אלא לפי המשאב החיוני שחסר לה ביותר ביחס לצרכיה. אפוק מדגים זאת בחממה: הצמחים כמעט לא גדלים אף שיש מים, אור, זרחן ואשלגן, כי חסר חנקן זמין. הוספת עוד מים ועוד חומרים אחרים לא עוזרת, אך כשמוסיפים את החנקן, הצמיחה מתחדשת.\n\nלפי כותרת המאמר, הכותב מיישם את הרעיון על איראן.",
+          "tag": "מדע",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/632031/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        }
+      ],
+      "box": null,
+      "channels": null
+    }
+  ],
+  "english": {
+    "title": "25 Videos in 25 Days: What a Developer Learned from His Own Advent Calendar",
+    "standfirst": "Simon Willison's retrospective on a month of daily Datasette demos shows how a self-imposed deadline, a single-take recording habit and AI video editing worked together, and where the plan fell short.",
+    "why_read_he": "מקרה אמיתי של פרויקט עם דדליין מלאכותי, תהליך עבודה מפורט עם כלי AI, ומסקנות כנות על מה לא עבד - וכל זה באנגלית עסקית טבעית.",
+    "topic": "AI",
+    "paragraphs": [
+      "In December 2026, Simon Willison, who works on the Datasette family of data tools, turned his product updates into an advent calendar: one short demo video every day from the 1st to the 25th. He recorded 22 of them himself, and his colleague Alex Garcia made the remaining three. In a retrospective published on 29 December, Willison looks back at what the experiment achieved, what he got wrong and what he plans to keep.",
+      "He had two reasons for starting. The first was practical. Over the year the team had shipped a great deal, yet most of it was explained only in README changes, release notes and the odd blog post, so the documentation had a visible hole. The second was personal. \"I still drag my heels at the thought of releasing a video,\" he admits, and he wanted to become more [[proactive]] about publishing this kind of material. Making one a day was a way to [[get the reps in]] and to [[reduce friction]] for future videos. By his own account it worked: he can now produce a usable edited video in as little as half an hour for five minutes of content.",
+      "The calendar also taught him a lesson he had already seen elsewhere. He compares it to OpenAI's \"12 days\" promotion in December 2024, which mixed big launches such as o1 and Sora with minor updates, so that the important announcements were [[drowned out]]. \"I made the exact same mistake with my 2026 advent calendar!\" he writes. Ten major features, including a plugin for running a local language-model server, sign-in through Bluesky accounts and a browser-based data-cleaning tool, were all finished during December. The videos acted as [[artificial deadlines]] that pushed those projects [[over the hump]]. [[With hindsight]], though, scattering so many platform features across 25 short videos was not the best way to introduce them.",
+      "The recording method is the most reusable part of the story. Willison used Descript, which captures the screen and webcam together and lets you edit by deleting words from a transcript. His key discovery was to press record and work through a rough plan of the demo in order, in one continuous take. If he mispronounced something or found a better way to phrase it, he paused briefly in silence and repeated the action. If he had to look something up in another window, he did so quietly. The result was often 15 to 20 minutes of footage, but cutting out the repeats proved much quicker than assembling separate clips. A noise-reduction filter then removed background hiss and keyboard clicks.",
+      "The editing itself changed halfway through the month. At first Willison cut the videos by hand, occasionally testing Descript's own AI tools. Then two new models, GPT-6.3 Astra and Claude Opus 5.6, arrived with claims of better video-editing skills, and his last few videos were edited entirely by them. Astra can take in audio and understands video by looking at sampled frames. Opus cannot accept audio, but it generates waveform images to look at and writes code to analyze the sound. Both rely on ffmpeg and use contact sheets, a grid of frames combined into one picture, to grasp a video's structure quickly. Because Willison is not an experienced editor, he judges their work comparable to his own, perhaps slightly better.",
+      "What made this practical was the way he kept one long conversation going across the month. He gave feedback on early edits, so later he could simply type \"edit day 23\" and the assistant knew where the files were and what he liked. Around that sat a simple pipeline: export the video, generate subtitles with MacWhisper, have a coding agent correct them (the spelling of Datasette needed fixing, for example), and check everything in a private YouTube preview before publishing.",
+      "The same approach produced a second asset. For each video, Claude built a web page combining a lightly edited transcript with screenshots of the key moments. Willison likes that this avoids sloppy machine-written prose, because the text is essentially what he said aloud. There was one near-disaster: after Descript slowed down and was restarted, his final screen recording had turned into a black rectangle. He showed Claude Code a screenshot and asked it to search the app's cache, and it recovered the original files, from which the final edit was rebuilt.",
+      "The audience numbers are modest but, to him, acceptable. The 25 videos have collected 20,164 views in total, an average of 807 and a median of 647, and seven of them passed 1,000. Given his goals, he is not disappointed, and he hopes the videos will keep earning views as part of Datasette's wider [[documentation footprint]]. His main conclusion is that the format was too heavy: the series adds up to 2 hours and 16 minutes, and he doubts many people will watch that much in a month. He will not repeat the calendar as such, but he plans to make videos of similar length throughout the year, and he would happily use a daily challenge again to build a new skill."
+    ],
+    "vocab": [
+      {
+        "phrase": "proactive",
+        "pos": "adjective",
+        "meaning_he": "יוזם, פועל מראש במקום להגיב אחרי שהבעיה מופיעה",
+        "example": "We need to be more proactive about flagging risks before the weekly review.",
+        "n": 1
+      },
+      {
+        "phrase": "get the reps in",
+        "pos": "idiom (verb phrase)",
+        "meaning_he": "לצבור תרגול חוזר כדי להשתפר במיומנות (מלשון חזרות באימון כושר)",
+        "example": "Presenting to the team every Friday helped me get the reps in before the client pitch.",
+        "n": 2
+      },
+      {
+        "phrase": "reduce friction",
+        "pos": "verb phrase",
+        "meaning_he": "להפחית חיכוך ומכשולים בתהליך כדי שיהיה קל יותר לבצע אותו",
+        "example": "A shared template should reduce friction when we write up new project proposals.",
+        "n": 3
+      },
+      {
+        "phrase": "drowned out",
+        "pos": "phrasal verb (passive)",
+        "meaning_he": "הוסתר או הוצפע על ידי משהו רועש או גדול יותר",
+        "example": "Our key request was drowned out by the other items on the agenda.",
+        "n": 4
+      },
+      {
+        "phrase": "artificial deadlines",
+        "pos": "noun phrase",
+        "meaning_he": "דדליינים שנקבעים לעצמנו, לא כפויים מבחוץ, כדי ליצור לחץ מועיל",
+        "example": "I set artificial deadlines for each draft so the report wouldn't slip to the last week.",
+        "n": 5
+      },
+      {
+        "phrase": "over the hump",
+        "pos": "idiom",
+        "meaning_he": "מעבר לשלב הקשה ביותר בתהליך או בפרויקט",
+        "example": "Once we get the data migration over the hump, the rest of the rollout should be straightforward.",
+        "n": 6
+      },
+      {
+        "phrase": "with hindsight",
+        "pos": "adverbial phrase",
+        "meaning_he": "במבט לאחור, כשיודעים את התוצאה",
+        "example": "With hindsight, we should have tested the pricing page with a few customers first.",
+        "n": 7
+      },
+      {
+        "phrase": "documentation footprint",
+        "pos": "noun phrase",
+        "meaning_he": "היקף ונוכחות החומרים המתעדים מוצר או פרויקט",
+        "example": "We want to expand our documentation footprint so new hires can find answers on their own.",
+        "n": 8
+      }
+    ],
+    "phrase_of_day": {
+      "phrase": "a mixed bag",
+      "meaning_he": "תערובת של דברים טובים ופחות טובים; תוצאה לא אחידה",
+      "example": "The feedback from the pilot was a mixed bag: users loved the dashboard but found the export tool confusing.",
+      "note_he": "מתאים לסיכומים ולדוחות סטטוס כשהתמונה לא חד-משמעית. לא מתאים כשצריך לתת הערכה מדויקת עם נתונים, ואז עדיף לפרט מה טוב ומה לא."
+    },
+    "say_it_better": {
+      "plain": "We announced too many things at once, so people missed the important ones.",
+      "better": "By bundling so many announcements together, we let our headline features get lost in the noise."
+    },
+    "questions": [
+      "What two goals did Willison have when he started the advent calendar?",
+      "Why does he say he made the same mistake as OpenAI's 12 days promotion?",
+      "Describe how Willison recorded a demo and why this made editing faster."
+    ],
+    "answers": [
+      "He wanted to fill a gap in Datasette's documentation, which relied on README updates, release notes and occasional blog posts, and he wanted to get more comfortable and faster at producing videos.",
+      "Like OpenAI, he mixed major launches with minor updates, so the ten big features he released in the calendar were drowned out and were not the most effective way to introduce them.",
+      "He pressed record and followed a rough plan in order as one take, leaving a short silent gap and repeating any part he wanted to fix. Deleting the repeated sections from the 15-20 minutes of footage was quicker than assembling separate clips."
+    ],
+    "your_turn": "Think of a project you worked on recently. In two sentences, explain to a manager what one thing you would do differently with hindsight, using at least one phrase from today's vocabulary.",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "level": "C1",
+    "words": 843,
+    "minutes": 6,
+    "review": []
+  },
+  "almanac": {
+    "word": "leverage",
+    "word_ipa": "/ˈlɛvərɪdʒ/",
+    "word_meaning": "מינוף; ניצול יתרון או משאב כדי להשיג תוצאה טובה יותר",
+    "word_example": "The team leveraged its existing data pipeline to launch the new analytics dashboard in half the usual time.",
+    "quote": "היה זה אחד היתרונות של הדבר ההוא, שאני תמיד רוצה לחשוב שהוא היה קשה ותובעני בעיקר בשביל היותו מהיר ומעולה...",
+    "quote_author": "",
+    "prompt": "איזו הרגל קטן שלך כבר עשה יותר עבורך השנה מכל החלטה גדולה שקיבלת?"
+  },
+  "weather": {
+    "max": 19,
+    "min": 13,
+    "rain": 93,
+    "code": 80
+  },
+  "date": "2026-12-30",
+  "date_he": "יום רביעי, 30 בדצמבר 2026",
+  "number": 12
+}
