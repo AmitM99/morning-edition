@@ -544,5 +544,53 @@
   "phrase": "documentation footprint",
   "meaning_he": "היקף ונוכחות החומרים המתעדים מוצר או פרויקט",
   "example": "We want to expand our documentation footprint so new hires can find answers on their own."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "shortfall",
+  "meaning_he": "חסר; פער בין הסכום הצפוי לסכום שהתקבל בפועל",
+  "example": "We noticed a $5,000 shortfall in this quarter's collections and need to find the cause."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "overhead",
+  "meaning_he": "הוצאות תקורה; עלויות שוטפות שאינן קשורות ישירות למוצר",
+  "example": "If we move to a smaller office, we can cut our overhead by almost a fifth."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "back office",
+  "meaning_he": "משרד אחורי; פעילויות תמיכה כמו חשבונות, גבייה ומשאבי אנוש",
+  "example": "We want to automate more of the back office so the team can focus on clients."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "evenly matched",
+  "meaning_he": "שווי כוחות; בעלי יכולות דומות",
+  "example": "Both vendors are evenly matched on price, so the decision will come down to support."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "headcount",
+  "meaning_he": "מצבת כוח אדם; מספר העובדים",
+  "example": "We can take on the new project without increasing headcount."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "write off",
+  "meaning_he": "למחוק חוב או הפסד כבלתי ניתנים לגבייה",
+  "example": "Finance decided to write off the invoice after six months without a reply."
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "vendors",
+  "meaning_he": "ספקים; חברות שמוכרות מוצרים או שירותים",
+  "example": "Could you send me a list of the vendors we currently use for analytics?"
+ },
+ {
+  "date": "2026-12-31",
+  "phrase": "claims",
+  "meaning_he": "תביעות או דרישות תשלום (בביטוח)",
+  "example": "The number of rejected claims dropped after we improved the intake form."
  }
 ]
