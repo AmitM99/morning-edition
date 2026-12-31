@@ -6,12 +6,12 @@ import json
 
 from . import compose, telegram
 
-MATERIAL_WORDS = 600  # per story, what the editor sees to check the facts
+SOURCE_WORDS = 1400  # per source: the editor sees what the writer saw, or it cuts facts it cannot find
 
 
 def channel_signal(s: dict, per_channel: int = 8) -> list[dict]:
     """Most-viewed Telegram posts of the day, as a hint of what is big. Signal only, never a source."""
-    out = []
+    out = []  # goes ahead of the feed headlines in the prompt, so it is never cut off
     for h in s.get("telegram", []):
         try:
             posts = telegram.fetch_channel(h, min_chars=80)
@@ -27,7 +27,7 @@ def report(s: dict, raw: list[dict], signal: list[dict], n: int, model: str,
            covered: list[str] | None = None) -> tuple[list[list[int]], list[dict]]:
     """The reporter: from a full day of items, the n stories to write and the other big headlines."""
     seen = "\n".join(f"- {h}" for h in (covered or [])[:60])
-    hints = "\n".join(f"- ({x['source']}) {x['title']}" for x in signal[:70])
+    hints = "\n".join(f"- ({x['source']}) {x['title']}" for x in signal[:100])
     items = "\n".join(f"[{it['id']}] ({it['source']}) {it['title']} — {it.get('summary', '')[:160]}" for it in raw)
     prompt = f"""אתה הכתב של העיתון: אוסף את הידיעות וקובע את סדר היום של עמוד השער.
 העיתון מחליף לקורא את הטלגרם ואת מהדורת החדשות, ולכן אסור לפספס את הכותרות הגדולות של היממה האחרונה, בארץ ובעולם.
@@ -63,8 +63,7 @@ def _draft(ed: dict) -> list[dict]:
         for k, st in enumerate(s.get("stories") or []):
             row = {"id": f"{s['key']}.{k}", "headline": st.get("headline", ""), "body": st.get("body", "")}
             if isinstance(mat, list) and k < len(mat):
-                words = " ".join(src["text"] for src in mat[k]["sources"]).split()
-                row["material"] = " ".join(words[:MATERIAL_WORDS])
+                row["material"] = [" ".join(src["text"].split()[:SOURCE_WORDS]) for src in mat[k]["sources"]]
             rows.append(row)
         for g, group in enumerate(s.get("groups") or []):
             for u, upd in enumerate(group.get("updates", [])):
@@ -80,7 +79,7 @@ def apply_edits(ed: dict, out: dict) -> int:
     drop = set(out.get("drop", []))
     changed = 0
 
-    def better(old: str, new, low: float = 0.6, high: float = 1.3) -> str:
+    def better(old: str, new, low: float = 0.85, high: float = 1.3) -> str:
         nonlocal changed
         if not isinstance(new, str) or not new.strip() or new == old:
             return old
@@ -97,7 +96,7 @@ def apply_edits(ed: dict, out: dict) -> int:
             if sid in fixes:
                 st["headline"] = better(st.get("headline", ""), fixes[sid].get("headline"), 0.4, 1.8)
                 st["body"] = better(st.get("body", ""), fixes[sid].get("body"))
-            if k and sid in drop:
+            if k and sid in drop and len(stories) == k:  # at most one repeat per section
                 changed += 1
                 continue
             stories.append(st)
@@ -140,13 +139,17 @@ def edit(ed: dict, model: str) -> None:
 1. ניסוח: עברית ברורה וטבעית, בלי שגיאות, בלי תרגומית ובלי חזרות בתוך ידיעה. כותרת עד 9 מילים, עניינית.
 2. עובדות: מספר, שם, תאריך או ציטוט שלא מופיעים ב-material, להסיר או לתקן לפי ה-material. לא להוסיף עובדות חדשות.
 3. כפילויות: אותו סיפור פעמיים בגיליון, למחוק את המופע החלש.
-לשנות רק מה שבאמת צריך. אורך הידיעה נשאר בערך אותו אורך, ופסקאות מופרדות ב-\\n\\n.
+לשנות רק מה שבאמת צריך. לא לקצר ולא לתמצת: ידיעה מתוקנת נשארת באותו אורך, ופסקאות מופרדות ב-\\n\\n.
 החזר: {{"fixes": [{{"id": "", "headline": "", "body": "", "text": ""}}], "drop": ["id"]}}
 ב-fixes רק פריטים ששינית, ורק השדות שיש בפריט.
 
 {json.dumps(rows, ensure_ascii=False)}"""
     try:
-        n = apply_edits(ed, compose.ask(prompt, model))
-        print(f"[agents] editor: {n} changes")
+        ed["draft"] = rows and [{k: v for k, v in r.items() if k != "material"} for r in rows]  # kept for auditing
+        n = apply_edits(ed, compose.ask(prompt, model, timeout=420, retries=0))
+        before = {r["id"]: len(r["body"].split()) for r in rows if "body" in r}
+        after = {r["id"]: len(r["body"].split()) for r in _draft(ed) if "body" in r}
+        print(f"[agents] editor: {n} changes; words before/after:",
+              {i: (w, after.get(i)) for i, w in before.items() if after.get(i) != w})
     except Exception as exc:  # the paper goes out unedited rather than not at all
         print(f"::warning::editor failed, edition goes out unedited: {exc}")

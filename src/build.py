@@ -113,7 +113,7 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
     signal = fetch.fetch_section(s, feeds, key="signal_feeds") if s.get("signal_feeds") else []
     also = []
     if key == "front":  # the reporter reads the whole day (feeds, world, Telegram) and sets the agenda
-        picks, also = agents.report(s, raw, signal + agents.channel_signal(s), COUNTS["front"],
+        picks, also = agents.report(s, raw, agents.channel_signal(s) + signal, COUNTS["front"],
                                     models["lead"], covered=recent["headlines"])
     else:
         picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"], covered=recent["headlines"])
@@ -292,6 +292,8 @@ def main() -> None:
     if not (args.mock or args.src):
         _remember_vocab(ed)
     material = {s["key"]: s.pop("material", None) for s in ed.get("sections", [])}
+    if "draft" in ed:  # the text before the editor, local only
+        material["_draft"] = ed.pop("draft")
     if any(material.values()):  # keep the raw material so any story can be audited later
         (out_dir / "material.json").write_text(json.dumps(material, ensure_ascii=False, indent=1), encoding="utf-8")
     (out_dir / "edition.json").write_text(json.dumps(ed, ensure_ascii=False, indent=2), encoding="utf-8")

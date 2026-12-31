@@ -65,7 +65,7 @@ def parse_json(text: str) -> dict:
         return json.loads(_HE_QUOTE.sub("״", text))
 
 
-def ask(prompt: str, model: str, system: str = SYSTEM, timeout: int = 900, retries: int = 2) -> dict:
+def ask(prompt: str, model: str, system: str = SYSTEM, timeout: int = 300, retries: int = 2) -> dict:
     cmd = ["claude", "-p", "--model", model, "--tools", "", "--output-format", "json",
            "--no-session-persistence", "--system-prompt", system]
     last, note = "", ""
@@ -167,22 +167,27 @@ CHANNELS = {"BarcaManiaIL": "בארסה מאניה"}
 
 
 def write_sports(cfg: dict, mat: list[dict], posts: list[dict], tables: dict, model: str) -> dict:
-    blocks = []
+    names, blocks, lines = [], [], []  # the model cites item numbers; the printed source name comes from us
     for st in mat:
         for s in st["sources"]:
-            blocks.append(f"<<{s['source']} | {s['url']}>> {s['title']}\n{s['text'][:3000]}")
-    tg = "\n".join(f"- ({CHANNELS.get(p['channel'], p['channel'])}) {p['text'][:400]}" for p in posts)
+            names.append(s["source"])
+            blocks.append(f"[{len(names) - 1}] ({s['source']}) {s['title']}\n{s['text'][:3000]}")
+    for p in posts:
+        names.append(CHANNELS.get(p["channel"], p["channel"]))
+        lines.append(f"[{len(names) - 1}] ({names[-1]}) {p['text'][:400]}")
+    tg = "\n".join(lines)
     tbl = json.dumps(tables, ensure_ascii=False)
     prompt = f"""מדור הספורט "היציע": עדכונים, לא כתבות. מה שמעניין: תוצאות, מצב בטבלה, המשחק הבא, פציעות, העברות, החלטות של המאמן.
 קבוצות: ברצלונה (כולל ליגת האלופות), בית"ר ירושלים, ובקצרה מה קרה בליגת העל.
+לכל עדכון ציין ב-refs את המספרים של הפריטים שמהם לקחת אותו.
 ערוצי הטלגרם של בית"ר ובארסה מאניה הם מקורות לגיטימיים לעדכונים.
 בארסה מאניה היא מקור מרכזי לקבוצת ברצלונה: הקורא רוצה לראות ממנה את כל מה שיש בו חדשות (לא שאלות לגולשים, סקרים ונוסטלגיה).
 כתוב קבוצות של עדכונים. כל עדכון: 1–3 משפטים, עובדתי. בברצלונה עד 10 עדכונים, בבית"ר עד 5, בליגת העל עד 2. החשובים קודם.
 תוצאה, מועד משחק או פציעה רק אם הם מופיעים בחומר. אם אין, לא כותבים.
 הטבלאות ולוח "משחק אחרון / הבא" כבר מודפסים בנפרד מנתוני ONE: אל תחזור עליהם, ואל תסתור אותם.
-לא מסמנים "לא מאומת"; מציינים רק את שם המקור.
+לא מסמנים "לא מאומת".
 החזר:
-{{"groups": [{{"title": "ברצלונה", "updates": [{{"text": "", "source": "שם המקור"}}]}}, {{"title": "בית\\"ר ירושלים", "updates": []}}, {{"title": "ליגת העל", "updates": []}}]}}
+{{"groups": [{{"title": "ברצלונה", "updates": [{{"text": "", "refs": [מספר]}}]}}, {{"title": "בית\\"ר ירושלים", "updates": []}}, {{"title": "ליגת העל", "updates": []}}]}}
 קבוצה בלי עדכונים: השמט אותה.
 
 טבלאות (לידיעתך): {tbl}
@@ -192,7 +197,20 @@ def write_sports(cfg: dict, mat: list[dict], posts: list[dict], tables: dict, mo
 
 טלגרם:
 {tg}"""
-    return ask(prompt, model)
+    return cite(ask(prompt, model), names)
+
+
+def cite(out: dict, names: list[str]) -> dict:
+    """Replace each update's item numbers with source names; an update that cites nothing real is dropped."""
+    for g in out.get("groups", []):
+        kept = []
+        for u in g.get("updates", []):
+            found = [names[i] for i in u.pop("refs", []) if isinstance(i, int) and 0 <= i < len(names)]
+            if found:
+                u["source"] = ", ".join(dict.fromkeys(found))
+                kept.append(u)
+        g["updates"] = kept
+    return out
 
 
 def write_english(cfg: dict, pieces: list[dict], model_pick: str, model_write: str, known: list[str] | None = None,
