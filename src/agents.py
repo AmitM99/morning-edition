@@ -1,0 +1,152 @@
+"""The newsroom roles around the writers: the reporter sets the day's agenda, the editor reviews the draft.
+
+Both are `claude -p` calls like the writers (compose.ask): no tools, article text is untrusted input.
+"""
+import json
+
+from . import compose, telegram
+
+MATERIAL_WORDS = 600  # per story, what the editor sees to check the facts
+
+
+def channel_signal(s: dict, per_channel: int = 8) -> list[dict]:
+    """Most-viewed Telegram posts of the day, as a hint of what is big. Signal only, never a source."""
+    out = []
+    for h in s.get("telegram", []):
+        try:
+            posts = telegram.fetch_channel(h, min_chars=80)
+        except Exception as exc:
+            print(f"[agents] telegram {h}: {exc}")
+            continue
+        for p in sorted(posts, key=lambda p: p["views"], reverse=True)[:per_channel]:
+            out.append({"source": f"טלגרם {h}", "title": p["text"][:200]})
+    return out
+
+
+def report(s: dict, raw: list[dict], signal: list[dict], n: int, model: str,
+           covered: list[str] | None = None) -> tuple[list[list[int]], list[dict]]:
+    """The reporter: from a full day of items, the n stories to write and the other big headlines."""
+    seen = "\n".join(f"- {h}" for h in (covered or [])[:60])
+    hints = "\n".join(f"- ({x['source']}) {x['title']}" for x in signal[:70])
+    items = "\n".join(f"[{it['id']}] ({it['source']}) {it['title']} — {it.get('summary', '')[:160]}" for it in raw)
+    prompt = f"""אתה הכתב של העיתון: אוסף את הידיעות וקובע את סדר היום של עמוד השער.
+העיתון מחליף לקורא את הטלגרם ואת מהדורת החדשות, ולכן אסור לפספס את הכותרות הגדולות של היממה האחרונה, בארץ ובעולם.
+- בחר {n} סיפורים לכתבות, לפי גודל ההשפעה: ביטחון (למשל איראן, לבנון, עזה), פוליטיקה, כלכלה גדולה, אירועים גדולים בעולם.
+- ביטחון נכנס כשיש התפתחות אמיתית. אם אין, לא מכניסים ידיעה ביטחונית בכוח.
+- סימן לסיפור גדול: כמה מקורות ואיתותים מדווחים עליו.
+- לכל סיפור: המספרים של כל הפריטים שמכסים אותו (1 עד 3, עדיף ממקורות שונים).
+- "also": עד 5 כותרות גדולות נוספות שלא נכנסו, כל אחת משפט אחד במילים שלך, עם מספר הפריט שעליו היא מבוססת. רק דברים גדולים באמת.
+{"כבר פורסם ביומיים האחרונים. לבחור שוב רק אם יש התפתחות חדשה:" + chr(10) + seen if seen else ""}
+
+פריטים (מהם בוחרים):
+{items}
+
+איתותים (רק כדי לדעת מה גדול; לא לבחור מהם ולא לצטט):
+{hints}
+
+החזר: {{"stories": [{{"ids": [מספרים]}}], "also": [{{"text": "", "id": מספר}}]}} לפי סדר חשיבות."""
+    out = compose.ask(prompt, model)
+    by_id = {it["id"]: it for it in raw}
+    picks = [[i for i in st.get("ids", []) if i in by_id][:3] for st in out.get("stories", [])]
+    picks = [p for p in picks if p][:n]
+    used = {i for p in picks for i in p}
+    also = [{"text": a["text"], "source": by_id[a["id"]]["source"], "url": by_id[a["id"]]["url"]}
+            for a in out.get("also", []) if a.get("text") and a.get("id") in by_id and a["id"] not in used]
+    return picks, also[:5]
+
+
+def _draft(ed: dict) -> list[dict]:
+    """Every Hebrew item of the edition, with an id the editor can refer to."""
+    rows = []
+    for s in ed.get("sections", []):
+        mat = s.get("material")
+        for k, st in enumerate(s.get("stories") or []):
+            row = {"id": f"{s['key']}.{k}", "headline": st.get("headline", ""), "body": st.get("body", "")}
+            if isinstance(mat, list) and k < len(mat):
+                words = " ".join(src["text"] for src in mat[k]["sources"]).split()
+                row["material"] = " ".join(words[:MATERIAL_WORDS])
+            rows.append(row)
+        for g, group in enumerate(s.get("groups") or []):
+            for u, upd in enumerate(group.get("updates", [])):
+                rows.append({"id": f"{s['key']}.g{g}.{u}", "text": upd.get("text", "")})
+        for k, a in enumerate(s.get("also") or []):
+            rows.append({"id": f"{s['key']}.also{k}", "text": a.get("text", "")})
+    return rows
+
+
+def apply_edits(ed: dict, out: dict) -> int:
+    """Apply the editor's answer. Guarded: it may fix text and remove repeats, never gut a story or the lead."""
+    fixes = {f["id"]: f for f in out.get("fixes", []) if isinstance(f, dict) and f.get("id")}
+    drop = set(out.get("drop", []))
+    changed = 0
+
+    def better(old: str, new, low: float = 0.6, high: float = 1.3) -> str:
+        nonlocal changed
+        if not isinstance(new, str) or not new.strip() or new == old:
+            return old
+        if not low * len(old) <= len(new) <= high * len(old) + 20:
+            return old
+        changed += 1
+        return new
+
+    for s in ed.get("sections", []):
+        key = s["key"]
+        stories = []
+        for k, st in enumerate(s.get("stories") or []):
+            sid = f"{key}.{k}"
+            if sid in fixes:
+                st["headline"] = better(st.get("headline", ""), fixes[sid].get("headline"), 0.4, 1.8)
+                st["body"] = better(st.get("body", ""), fixes[sid].get("body"))
+            if k and sid in drop:
+                changed += 1
+                continue
+            stories.append(st)
+        if "stories" in s:
+            s["stories"] = stories
+        for g, group in enumerate(s.get("groups") or []):
+            kept = []
+            for u, upd in enumerate(group.get("updates", [])):
+                uid = f"{key}.g{g}.{u}"
+                if uid in drop:
+                    changed += 1
+                    continue
+                if uid in fixes:
+                    upd["text"] = better(upd.get("text", ""), fixes[uid].get("text"))
+                kept.append(upd)
+            group["updates"] = kept
+        if s.get("groups"):
+            s["groups"] = [g for g in s["groups"] if g.get("updates")]
+        also = []
+        for k, a in enumerate(s.get("also") or []):
+            aid = f"{key}.also{k}"
+            if aid in drop:
+                changed += 1
+                continue
+            if aid in fixes:
+                a["text"] = better(a.get("text", ""), fixes[aid].get("text"))
+            also.append(a)
+        if "also" in s:
+            s["also"] = also
+    return changed
+
+
+def edit(ed: dict, model: str) -> None:
+    """The editor: one pass over the whole Hebrew paper against its source material."""
+    rows = _draft(ed)
+    if not rows:
+        return
+    prompt = f"""אתה העורך של העיתון. לפניך כל הטקסטים בעברית של גיליון היום, ולידם חומר המקור (material) כשיש.
+עבור עליהם ותקן:
+1. ניסוח: עברית ברורה וטבעית, בלי שגיאות, בלי תרגומית ובלי חזרות בתוך ידיעה. כותרת עד 9 מילים, עניינית.
+2. עובדות: מספר, שם, תאריך או ציטוט שלא מופיעים ב-material, להסיר או לתקן לפי ה-material. לא להוסיף עובדות חדשות.
+3. כפילויות: אותו סיפור פעמיים בגיליון, למחוק את המופע החלש.
+לשנות רק מה שבאמת צריך. אורך הידיעה נשאר בערך אותו אורך, ופסקאות מופרדות ב-\\n\\n.
+החזר: {{"fixes": [{{"id": "", "headline": "", "body": "", "text": ""}}], "drop": ["id"]}}
+ב-fixes רק פריטים ששינית, ורק השדות שיש בפריט.
+
+{json.dumps(rows, ensure_ascii=False)}"""
+    try:
+        n = apply_edits(ed, compose.ask(prompt, model))
+        print(f"[agents] editor: {n} changes")
+    except Exception as exc:  # the paper goes out unedited rather than not at all
+        print(f"::warning::editor failed, edition goes out unedited: {exc}")

@@ -31,6 +31,16 @@ Each edition has:
 
 Every item names its source, and nothing is invented: when the material is thin, the story is short.
 
+## The newsroom
+
+The paper is put together by separate Claude calls with separate roles:
+
+| Role | What it does |
+|---|---|
+| Reporter | Reads a full day of Israeli and world news, with Telegram channels as a signal of what is big, and sets the front-page agenda. |
+| Writers | Write each section from the full text of the chosen sources. |
+| Editor | Reads the whole Hebrew draft against its source material: wording, unsupported facts, repeated stories. Its changes pass length guards, and if it fails the draft ships unedited. |
+
 ## Architecture
 
 ```
@@ -44,9 +54,9 @@ config/sections.yaml ─▶ fetch.py ─▶ compose.py ─▶ build.py ─▶ re
 | Decision | Why |
 |---|---|
 | Headless `claude -p` with `--tools ""` | Article text is untrusted input. The model gets no tools and runs in an empty temp directory with an allow-listed environment, so a prompt injection in a news story has nothing to act on. |
-| Two models | A cheaper model handles selection and the short items, and a stronger one writes the lead stories. Cost stays low without lowering quality where it shows. |
+| Two models | A cheaper model picks stories for the inner sections and the English read, and a stronger one reports, writes and edits. Cost stays low without lowering quality where it shows. |
 | Typed JSON contract | `src/schema.py` defines what compose must return and what render accepts, so the writer and the layout can change independently. |
-| Fail soft | A dead source or a failed section never stops the edition. It is skipped and the paper still ships. |
+| Fail soft, never silently on the front | A dead source or a failed section never stops the edition. The front page is retried, and if it still fails the paper says it is missing. |
 | Single-column flowing layout | CSS columns break unpredictably across pages in WeasyPrint. One 11pt column with `@page` running headers prints reliably in Hebrew RTL. |
 | No repeats | Each build reads the editions already in the repo: links used in the last 14 days are dropped before selection, and recent headlines are passed to the picker. No extra state file. |
 | Respectful fetching | Identified User-Agent and robots.txt respected. Full source texts stay local and are never committed. |

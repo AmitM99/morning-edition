@@ -6,6 +6,7 @@ switch billing to API credits. Tools are disabled: article text is untrusted inp
 """
 import json
 import os
+import re
 import subprocess
 import tempfile
 from pathlib import Path
@@ -49,28 +50,47 @@ def _env() -> dict:
     return env
 
 
-def ask(prompt: str, model: str, system: str = SYSTEM, timeout: int = 900, retries: int = 1) -> dict:
+# A quote between two Hebrew letters (ארה"ב, צה"ל, מע"מ) is an acronym, never a JSON delimiter.
+_HE_QUOTE = re.compile(r'(?<=[א-ת])"(?=[א-ת])')
+
+
+def parse_json(text: str) -> dict:
+    """Parse the model's reply, repairing unescaped Hebrew acronym quotes."""
+    text = (text or "").strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(_HE_QUOTE.sub("״", text))
+
+
+def ask(prompt: str, model: str, system: str = SYSTEM, timeout: int = 900, retries: int = 2) -> dict:
     cmd = ["claude", "-p", "--model", model, "--tools", "", "--output-format", "json",
            "--no-session-persistence", "--system-prompt", system]
-    last = ""
+    last, note = "", ""
     for _ in range(retries + 1):
-        with tempfile.TemporaryDirectory() as cwd:  # no project CLAUDE.md in context
-            p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout,
-                               cwd=cwd, env=_env())
         try:
+            with tempfile.TemporaryDirectory() as cwd:  # no project CLAUDE.md in context
+                p = subprocess.run(cmd, input=prompt + note, capture_output=True, text=True, timeout=timeout,
+                                   cwd=cwd, env=_env())
             out = json.loads(p.stdout)
+        except subprocess.TimeoutExpired:
+            last = f"claude -p timed out after {timeout}s"
+            continue
         except json.JSONDecodeError:
-            raise ComposeError(f"claude -p gave no JSON (exit {p.returncode}): {p.stderr[:300] or p.stdout[:300]}")
+            last = f"claude -p gave no JSON (exit {p.returncode}): {p.stderr[:300] or p.stdout[:300]}"
+            continue
         if out.get("is_error"):
-            raise ComposeError(f"claude -p error: {out.get('result')}")
-        text = (out.get("result") or "").strip()
-        if text.startswith("```"):
-            text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+            last = f"claude -p error: {out.get('result')}"
+            continue
         try:
-            return json.loads(text)
+            return parse_json(out.get("result"))
         except json.JSONDecodeError as exc:
-            last = f"{exc}: {text[:200]}"
-    raise ComposeError(f"model did not return valid JSON: {last}")
+            last = f"model did not return valid JSON: {exc}: {(out.get('result') or '')[:200]}"
+            note = ('\n\nהתשובה הקודמת לא הייתה JSON תקין (' + str(exc) + '). '
+                    'בתוך מחרוזות אסור להשתמש בתו " : כתוב גרשיים (״) או גרש.')
+    raise ComposeError(last)
 
 
 def _list(items: list[dict], with_summary: bool = True) -> str:
@@ -97,7 +117,7 @@ def select(cfg: dict, raw: list[dict], signal: list[dict], n: int, model: str,
 {"כותרות ממקורות נעולים (רק כדי לדעת מה גדול היום; אי אפשר לבחור אותן):" + chr(10) + sig if sig else ""}
 פריטים:
 {_list(raw)}
-החזר: {{"stories": [{{"ids": [מספרים], "why": "חצי משפט"}}]}} לפי סדר חשיבות."""
+החזר: {{"stories": [{{"ids": [מספרים]}}]}} לפי סדר חשיבות."""
     out = ask(prompt, model)
     valid = {it["id"] for it in raw}
     picks = [[i for i in s.get("ids", []) if i in valid][:3] for s in out.get("stories", [])]
@@ -143,17 +163,21 @@ def write_section(cfg: dict, mat: list[dict], depth: dict, model: str, extra: st
     return ask(prompt, model)
 
 
+CHANNELS = {"BarcaManiaIL": "בארסה מאניה"}
+
+
 def write_sports(cfg: dict, mat: list[dict], posts: list[dict], tables: dict, model: str) -> dict:
     blocks = []
     for st in mat:
         for s in st["sources"]:
             blocks.append(f"<<{s['source']} | {s['url']}>> {s['title']}\n{s['text'][:3000]}")
-    tg = "\n".join(f"- ({p['channel']}) {p['text'][:400]}" for p in posts[:60])
+    tg = "\n".join(f"- ({CHANNELS.get(p['channel'], p['channel'])}) {p['text'][:400]}" for p in posts)
     tbl = json.dumps(tables, ensure_ascii=False)
     prompt = f"""מדור הספורט "היציע": עדכונים, לא כתבות. מה שמעניין: תוצאות, מצב בטבלה, המשחק הבא, פציעות, העברות, החלטות של המאמן.
 קבוצות: ברצלונה (כולל ליגת האלופות), בית"ר ירושלים, ובקצרה מה קרה בליגת העל.
-ערוצי הטלגרם של בית"ר (beitarfans, BeitarNews, tfdchannel, HaMenorahBeitar) ובארסה מאניה הם מקורות לגיטימיים לעדכונים.
-כתוב קבוצות של עדכונים. כל עדכון: 1–3 משפטים, עובדתי. לכל היותר 5 עדכונים לקבוצה (ובליגת העל עד 2), החשובים קודם.
+ערוצי הטלגרם של בית"ר ובארסה מאניה הם מקורות לגיטימיים לעדכונים.
+בארסה מאניה היא מקור מרכזי לקבוצת ברצלונה: הקורא רוצה לראות ממנה את כל מה שיש בו חדשות (לא שאלות לגולשים, סקרים ונוסטלגיה).
+כתוב קבוצות של עדכונים. כל עדכון: 1–3 משפטים, עובדתי. בברצלונה עד 10 עדכונים, בבית"ר עד 5, בליגת העל עד 2. החשובים קודם.
 תוצאה, מועד משחק או פציעה רק אם הם מופיעים בחומר. אם אין, לא כותבים.
 הטבלאות ולוח "משחק אחרון / הבא" כבר מודפסים בנפרד מנתוני ONE: אל תחזור עליהם, ואל תסתור אותם.
 לא מסמנים "לא מאומת"; מציינים רק את שם המקור.

@@ -2,11 +2,13 @@
 
 Every request identifies itself honestly (UA below) and respects robots.txt for article pages.
 """
+import calendar
 import datetime as dt
 import json
 import os
 import re
 import ssl
+import time
 import urllib.parse
 import urllib.request
 import urllib.robotparser
@@ -44,10 +46,16 @@ def _image_of(e) -> str:
     return m.group(1) if m else ""
 
 
-def fetch_feed(url: str, limit: int = 12) -> list[dict]:
+def fetch_feed(url: str, limit: int = 12, hours: int | None = None) -> list[dict]:
+    """Latest `limit` entries; with `hours`, only entries published within that window (undated ones stay)."""
     parsed = feedparser.parse(url, agent=UA)
     out = []
-    for e in parsed.entries[:limit]:
+    for e in parsed.entries:
+        if len(out) >= limit:
+            break
+        t = e.get("published_parsed") or e.get("updated_parsed")
+        if hours and t and time.time() - calendar.timegm(t) > hours * 3600:
+            continue
         out.append({
             "title": e.get("title", "").strip(),
             "summary": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e.get("summary") or "")).strip()[:500],
@@ -60,10 +68,12 @@ def fetch_feed(url: str, limit: int = 12) -> list[dict]:
 
 def fetch_section(section_cfg: dict, feeds_cfg: dict, key: str = "feeds", limit: int = 12) -> list[dict]:
     items = []
+    hours = section_cfg.get("window_hours")
+    limit = section_cfg.get("per_feed", limit)
     for fk in section_cfg.get(key, []):
         feed = feeds_cfg[fk]
         try:
-            for it in fetch_feed(feed["url"], limit):
+            for it in fetch_feed(feed["url"], limit, hours):
                 it["source"] = feed["name"]
                 items.append(it)
         except Exception as exc:  # one broken feed must not kill the edition
@@ -176,8 +186,6 @@ def fetch_ai_reads(sources: list[dict], days: int = 4, per_feed: int = 25) -> li
     """Recent AI posts. A source is {url, name} (RSS/Atom) or {sitemap, match, name} for sites
     without a feed. Body text comes from the feed when it carries the whole post; otherwise
     it is left empty and fetched (robots-checked) only for the piece that gets picked."""
-    import calendar
-    import time
     now, out = time.time(), []
     for src in sources:
         try:

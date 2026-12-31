@@ -13,7 +13,7 @@ paper:
   device: kindle               # Kindle Paperwhite 12th gen: 7", 1264x1680, 300ppi, 16 גווני אפור
 
 models:
-  lead: claude-sonnet-5-5      # שער + ראשי מדורים
+  lead: claude-sonnet-5-5      # שער + ראשי מדורים, וגם "הכתב" ו"העורך"
   items: claude-haiku-5-5      # הרחבת ידיעות רגילות (זול)
 
 depth:
@@ -34,8 +34,10 @@ sections:
     title: "השער"
     title_en: "The Front Page"
     subtitle: "הסיפורים החשובים של הבוקר"
-    feeds: [ynet, walla, maariv]
-    signal_feeds: [haaretz]      # כותרות בלבד, לדירוג
+    feeds: [ynet, walla, maariv, walla_world]
+    signal_feeds: [haaretz, bbc_world]   # כותרות בלבד, לדירוג
+    window_hours: 24             # "הכתב" רואה יממה שלמה, לא רק את 12 הידיעות האחרונות
+    per_feed: 40
     telegram: [abualiexpress, arabworld301news, amitsegal, News_cabinet_news]    # תיבת "מהערוצים"
     max_items: 4                # 3-4 הסיפורים הגדולים בישראל
 
@@ -124,6 +126,8 @@ feeds:
   bbc_future:        {url: "https://feeds.bbci.co.uk/future/rss.xml", name: "BBC Future"}
   aeon:              {url: "https://aeon.co/feed.rss", name: "Aeon"}
   # מועמדים (19.12, מתוך danielrosehill/Israel-News-RSS-Feeds). עוד לא משויכים למדור; נבחרים אחרי audit_sources.py
+  walla_world:       {url: "https://rss.walla.co.il/feed/2", name: "וואלה עולם"}
+  bbc_world:         {url: "https://feeds.bbci.co.uk/news/world/rss.xml", name: "BBC World"}
   maariv:            {url: "https://www.maariv.co.il/Rss/RssChadashot", name: "מעריב"}
   israelhayom:       {url: "https://www.israelhayom.co.il/rss.xml", name: "ישראל היום"}
   themarker_all:     {url: "https://www.themarker.com/srv/tm-all-articles", name: "TheMarker (כל הכתבות)"}

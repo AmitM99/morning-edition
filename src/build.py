@@ -100,7 +100,7 @@ def _tables(s: dict) -> list[dict]:
 
 
 def _section(key: str, s: dict, cfg: dict) -> dict | None:
-    from . import compose, telegram
+    from . import agents, compose, telegram
     feeds, depth, models = cfg["feeds"], cfg["depth"], cfg["models"]
     raw = fetch.fetch_section(s, feeds)
     if not raw:
@@ -111,7 +111,15 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
     if len(fresh) >= COUNTS.get(key, 3):  # never drop below what the section needs
         raw = fresh
     signal = fetch.fetch_section(s, feeds, key="signal_feeds") if s.get("signal_feeds") else []
-    picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"], covered=recent["headlines"])
+    also = []
+    if key == "front":  # the reporter reads the whole day (feeds, world, Telegram) and sets the agenda
+        picks, also = agents.report(s, raw, signal + agents.channel_signal(s), COUNTS["front"],
+                                    models["lead"], covered=recent["headlines"])
+    else:
+        picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"], covered=recent["headlines"])
+    if not picks:
+        print(f"[build] {key}: nothing picked")
+        return None
     mat = compose.material(raw, picks, fetch.full_text)
     base = {"key": key, "title": s["title"], "title_en": s.get("title_en", ""), "subtitle": s["subtitle"],
             "numbered": s.get("numbered", False)}
@@ -119,7 +127,7 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
         posts = []
         for h in s.get("telegram", []):
             try:
-                posts += telegram.fetch_channel(h, min_chars=40)
+                posts += telegram.fetch_channel(h, min_chars=40)[-40:]
             except Exception as exc:
                 print(f"[build] telegram {h}: {exc}")
         tables = _tables(s)
@@ -163,7 +171,8 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
         st["image"] = images.get(st.get("url"), "")
     if stories and not stories[0]["image"]:  # front photo: any picked source with an image
         stories[0]["image"] = next((src["image"] for src in mat[0]["sources"] if src.get("image")), "") if mat else ""
-    return {**base, "stories": stories, "box": out.get("box"), "channels": out.get("channels"), "material": mat}
+    return {**base, "stories": stories, "box": out.get("box"), "channels": out.get("channels"),
+            "also": also, "material": mat}
 
 
 def _english(s: dict, cfg: dict) -> dict | None:
@@ -196,9 +205,21 @@ def _english(s: dict, cfg: dict) -> dict | None:
     return e
 
 
+def _front_or_notice(front: dict | None, retry, s: dict) -> dict:
+    """The front is never dropped silently: one more try, then a section that says it is missing."""
+    if not (front and front.get("stories")):
+        print("[build] front failed, trying again")
+        front = retry()
+    if front and front.get("stories"):
+        return front
+    print("::warning::front page is missing from today's edition")
+    return {"key": "front", "title": s["title"], "title_en": s.get("title_en", ""), "subtitle": s["subtitle"],
+            "stories": [], "missing": True}
+
+
 def build_live(cfg: dict, today: dt.date) -> dict:
     from concurrent.futures import ThreadPoolExecutor
-    from . import compose
+    from . import agents, compose
     secs, paper = cfg["sections"], cfg["paper"]
     ed = {"sections": [], "english": None, "almanac": None, "weather": None}
     keys = [k for k, s in secs.items() if s.get("enabled") and k not in ("english", "almanac", "weather")]
@@ -216,11 +237,16 @@ def build_live(cfg: dict, today: dt.date) -> dict:
         f_en = ex.submit(safe, _english, secs["english"], cfg) if secs.get("english", {}).get("enabled") else None
         f_alm = (ex.submit(safe, compose.compose_almanac, today.isoformat(), cfg["models"]["items"])
                  if secs.get("almanac", {}).get("enabled") else None)
-        ed["sections"] = [f.result() for f in futs.values() if f.result()]
+        done = {k: f.result() for k, f in futs.items()}
+        if "front" in done:
+            done["front"] = _front_or_notice(done["front"], lambda: safe(_section, "front", secs["front"], cfg),
+                                             secs["front"])
+        ed["sections"] = [s for s in done.values() if s]
         ed["english"] = f_en.result() if f_en else None
         if ed["english"]:
             ed["english"]["review"] = _weekly_review(today)
         ed["almanac"] = f_alm.result() if f_alm else None
+    agents.edit(ed, cfg["models"]["lead"])  # the editor; on failure the draft goes out as is
     if secs.get("weather", {}).get("enabled"):
         ed["weather"] = fetch.fetch_weather(paper["lat"], paper["lon"], paper["timezone"])
     return ed
@@ -252,7 +278,7 @@ def main() -> None:
     ed["number"] = max(1, (today - FIRST_EDITION).days + 1)
 
     # front-page photo, processed for E Ink
-    front = (ed["sections"][0].get("stories") or [None])[0] if ed.get("sections") else None
+    front = next((s["stories"][0] for s in ed.get("sections", []) if s["key"] == "front" and s.get("stories")), None)
     if front and front.get("image"):
         src = front["image"] if front["image"].startswith("http") else str(ROOT / front["image"])
         front["image_data"] = images.to_data_uri(src, ratio=0.4)

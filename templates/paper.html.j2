@@ -31,14 +31,19 @@
 {% set secs = ed.sections %}
 
 {# ================= FRONT PAGE ================= #}
-{% set front = secs[0] if secs else None %}
+{% set front = secs | selectattr('key', 'equalto', 'front') | first %}
+{% set rest = secs | rejectattr('key', 'equalto', 'front') | list %}
 <section class="front" id="sec-front">
   {{ masthead(paper, ed, paper.masthead) }}
   <nav class="inside-strip"><b>בגיליון:</b>
-    {% for s in secs[1:] %}<a class="toc" href="#sec-{{ s.key }}">{{ s.title }}</a> · {% endfor %}
+    {% for s in rest %}<a class="toc" href="#sec-{{ s.key }}">{{ s.title }}</a> · {% endfor %}
     {% if ed.english %}<a class="toc" href="#sec-english">English</a> · {% endif %}
     {% if ed.almanac %}<a class="toc" href="#sec-almanac">לפני שיוצאים</a>{% endif %}
   </nav>
+  {% if front and front.missing %}
+  <div class="box shade"><h4>השער חסר היום</h4>
+    <p>לא הצלחנו להרכיב את עמוד השער, גם בניסיון שני. כדאי להתעדכן בכותרות ממקור אחר.</p></div>
+  {% endif %}
   {% if front and front.stories %}
   {% set lead = front.stories[0] %}
   <article class="front-lead">
@@ -63,6 +68,11 @@
     {% endfor %}
   </div>
   {% endif %}
+  {% if front.also %}
+  <div class="box"><h4>עוד היום</h4>
+    <ul>{% for a in front.also %}<li>{{ a.text }} <span class="src">{{ a.source }}</span></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
   {% if front.channels %}
   <div class="box shade channels"><h4>מהערוצים</h4>
     <ul>{% for c in front.channels %}<li>{{ c.text }} <span class="src">{{ c.channel }}</span></li>{% endfor %}</ul>
@@ -72,7 +82,7 @@
 </section>
 
 {# ================= SECTIONS ================= #}
-{% for s in secs[1:] %}
+{% for s in rest %}
 <section class="sec sec-{{ s.key }}" id="sec-{{ s.key }}">
   <div class="sec-head"><h2 class="sec-title">{{ s.title }}</h2><div class="sec-en" dir="ltr">{{ s.title_en }}</div></div>
   <p class="sec-dek">{{ s.subtitle }}</p>
@@ -102,7 +112,7 @@
   <div class="cols updates">
     {% for g in s.groups %}
     <div class="upd-group"><h3>{{ g.title }}</h3>
-      <ul>{% for u in g.updates[:5] %}<li>{{ u.text }} <span class="src">{{ u.source }}</span></li>{% endfor %}</ul>
+      <ul>{% for u in g.updates[:10] %}<li>{{ u.text }} <span class="src">{{ u.source }}</span></li>{% endfor %}</ul>
     </div>
     {% endfor %}
   </div>
