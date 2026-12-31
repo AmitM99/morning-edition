@@ -547,50 +547,50 @@
  },
  {
   "date": "2026-12-31",
-  "phrase": "shortfall",
-  "meaning_he": "חסר; פער בין הסכום הצפוי לסכום שהתקבל בפועל",
-  "example": "We noticed a $5,000 shortfall in this quarter's collections and need to find the cause."
+  "phrase": "chase down",
+  "meaning_he": "לרדוף אחרי משהו עד שמקבלים אותו (תשלום, מידע)",
+  "example": "I'll chase down the missing invoice with finance before the end of the week."
  },
  {
   "date": "2026-12-31",
-  "phrase": "overhead",
-  "meaning_he": "הוצאות תקורה; עלויות שוטפות שאינן קשורות ישירות למוצר",
-  "example": "If we move to a smaller office, we can cut our overhead by almost a fifth."
+  "phrase": "in-house",
+  "meaning_he": "פנימי; בתוך הארגון",
+  "example": "We decided to keep the data analysis in-house instead of hiring an agency."
  },
  {
   "date": "2026-12-31",
-  "phrase": "back office",
-  "meaning_he": "משרד אחורי; פעילויות תמיכה כמו חשבונות, גבייה ומשאבי אנוש",
-  "example": "We want to automate more of the back office so the team can focus on clients."
+  "phrase": "burn out",
+  "meaning_he": "להישחק, לסבול משחיקה",
+  "example": "If the team keeps working weekends, people will burn out before the launch."
  },
  {
   "date": "2026-12-31",
-  "phrase": "evenly matched",
-  "meaning_he": "שווי כוחות; בעלי יכולות דומות",
-  "example": "Both vendors are evenly matched on price, so the decision will come down to support."
+  "phrase": "weed out",
+  "meaning_he": "לסנן ולהוציא את מה שלא מתאים",
+  "example": "The first interview is meant to weed out candidates who lack the basic skills."
  },
  {
   "date": "2026-12-31",
-  "phrase": "headcount",
-  "meaning_he": "מצבת כוח אדם; מספר העובדים",
-  "example": "We can take on the new project without increasing headcount."
+  "phrase": "make the big calls",
+  "meaning_he": "לקבל את ההחלטות הגדולות והחשובות",
+  "example": "After the merger, leadership needs to make the big calls on product priorities quickly."
  },
  {
   "date": "2026-12-31",
-  "phrase": "write off",
-  "meaning_he": "למחוק חוב או הפסד כבלתי ניתנים לגבייה",
-  "example": "Finance decided to write off the invoice after six months without a reply."
+  "phrase": "keep score",
+  "meaning_he": "לנהל חשבון של מי הרוויח ומי הפסיד (בין צוותים)",
+  "example": "Let's share the credit so nobody feels they have to keep score."
  },
  {
   "date": "2026-12-31",
-  "phrase": "vendors",
-  "meaning_he": "ספקים; חברות שמוכרות מוצרים או שירותים",
-  "example": "Could you send me a list of the vendors we currently use for analytics?"
+  "phrase": "pick up the tab",
+  "meaning_he": "לשלם את החשבון; לשאת בעלות",
+  "example": "The client agreed to pick up the tab for the workshop, so we can keep our budget unchanged."
  },
  {
   "date": "2026-12-31",
-  "phrase": "claims",
-  "meaning_he": "תביעות או דרישות תשלום (בביטוח)",
-  "example": "The number of rejected claims dropped after we improved the intake form."
+  "phrase": "leakage",
+  "meaning_he": "דליפה; אובדן הכנסות או לקוחות החוצה מהמערכת",
+  "example": "Our customer leakage to competitors increased last quarter, so we need to understand why."
  }
 ]
