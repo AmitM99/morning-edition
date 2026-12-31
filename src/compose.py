@@ -160,7 +160,7 @@ def write_section(cfg: dict, mat: list[dict], depth: dict, model: str, extra: st
 {{"stories": [{{"headline": "", "body": "פסקה\\n\\nפסקה", "tag": "", "sources": ["שמות המקורות שבהם השתמשת"], "url": "הלינק של המקור העיקרי", "qr": false}}]}}
 
 {chr(10).join(blocks)}"""
-    return ask(prompt, model)
+    return ask(prompt, model, timeout=450)
 
 
 CHANNELS = {"BarcaManiaIL": "בארסה מאניה"}

@@ -18,7 +18,7 @@ HE_DAYS = ["שני", "שלישי", "רביעי", "חמישי", "שישי", "שב
 FIRST_EDITION = dt.date(2026, 12, 19)
 
 
-COUNTS = {"front": 4, "tech": 3, "economy": 3, "curious": 3, "sports": 6}
+COUNTS = {"front": 7, "tech": 3, "economy": 3, "curious": 3, "sports": 6}
 VOCAB_LOG = ROOT / "data" / "vocab_log.json"
 REVIEW_WEEKDAY = 4  # Friday
 
@@ -111,9 +111,9 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
     if len(fresh) >= COUNTS.get(key, 3):  # never drop below what the section needs
         raw = fresh
     signal = fetch.fetch_section(s, feeds, key="signal_feeds") if s.get("signal_feeds") else []
-    also = []
+    also, topics = [], []
     if key == "front":  # the reporter reads the whole day (feeds, world, Telegram) and sets the agenda
-        picks, also = agents.report(s, raw, agents.channel_signal(s) + signal, COUNTS["front"],
+        picks, topics, also = agents.report(s, raw, agents.channel_signal(s) + signal, COUNTS["front"],
                                     models["lead"], covered=recent["headlines"])
     else:
         picks = compose.select(s, raw, signal, COUNTS.get(key, 3), models["items"], covered=recent["headlines"])
@@ -164,6 +164,8 @@ def _section(key: str, s: dict, cfg: dict) -> dict | None:
         if allowed and st.get("url") not in allowed:
             st["url"] = allowed[0]
     for k, st in enumerate(stories):  # QR only on the flagship (story 1)
+        if k < len(topics):
+            st["topic"] = topics[k]
         st["qr"] = k == 0
         st["flag"] = k == 0
     images = {src["url"]: src.get("image", "") for st in mat for src in st["sources"]}

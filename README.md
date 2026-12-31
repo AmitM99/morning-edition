@@ -37,7 +37,7 @@ The paper is put together by separate Claude calls with separate roles:
 
 | Role | What it does |
 |---|---|
-| Reporter | Reads a full day of Israeli and world news, with Telegram channels as a signal of what is big, and sets the front-page agenda. |
+| Reporter | Reads a full day of Israeli and world news, with Telegram channels as a signal of what is big, and sets the front-page agenda, grouped by topic. |
 | Writers | Write each section from the full text of the chosen sources. |
 | Editor | Reads the whole Hebrew draft against its source material: wording, unsupported facts, repeated stories. Its changes pass length guards, and if it fails the draft ships unedited. |
 

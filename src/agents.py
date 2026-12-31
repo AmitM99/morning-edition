@@ -6,6 +6,7 @@ import json
 
 from . import compose, telegram
 
+TOPICS = ["ביטחון ומדיניות", "פנים", "בעולם"]  # the front's sub-headings, in print order
 SOURCE_WORDS = 1400  # per source: the editor sees what the writer saw, or it cuts facts it cannot find
 
 
@@ -24,14 +25,17 @@ def channel_signal(s: dict, per_channel: int = 8) -> list[dict]:
 
 
 def report(s: dict, raw: list[dict], signal: list[dict], n: int, model: str,
-           covered: list[str] | None = None) -> tuple[list[list[int]], list[dict]]:
-    """The reporter: from a full day of items, the n stories to write and the other big headlines."""
+           covered: list[str] | None = None) -> tuple[list[list[int]], list[str], list[dict]]:
+    """The reporter: from a full day of items, up to n stories to write (with their topic, grouped
+    after the lead) and the other big headlines."""
     seen = "\n".join(f"- {h}" for h in (covered or [])[:60])
     hints = "\n".join(f"- ({x['source']}) {x['title']}" for x in signal[:100])
     items = "\n".join(f"[{it['id']}] ({it['source']}) {it['title']} — {it.get('summary', '')[:160]}" for it in raw)
     prompt = f"""אתה הכתב של העיתון: אוסף את הידיעות וקובע את סדר היום של עמוד השער.
 העיתון מחליף לקורא את הטלגרם ואת מהדורת החדשות, ולכן אסור לפספס את הכותרות הגדולות של היממה האחרונה, בארץ ובעולם.
-- בחר {n} סיפורים לכתבות, לפי גודל ההשפעה: ביטחון (למשל איראן, לבנון, עזה), פוליטיקה, כלכלה גדולה, אירועים גדולים בעולם.
+- בחר {n} סיפורים לכתבות, לפי גודל ההשפעה. הראשון הוא הסיפור הגדול של היום.
+- לכל סיפור "topic", אחד מאלה: {", ".join(TOPICS)}. ביטחון ומדיניות = איראן, לבנון, עזה, צבא, יחסי חוץ של ישראל. פנים = ממשלה, כנסת, משפט, חברה, פשיעה. בעולם = אירועים גדולים שאינם על ישראל: מלחמות, מעצמות, בחירות ומשברים, כולל המשך של סיפור גדול עם התפתחות חדשה. פשע או תאונה מקומיים בחו"ל נכנסים רק כשהם ענקיים.
+- אחרי הראשון, בדרך כלל 2 סיפורים בכל נושא. אם בנושא אין משהו גדול, לוקחים פחות ממנו ויותר מנושא אחר.
 - ביטחון נכנס כשיש התפתחות אמיתית. אם אין, לא מכניסים ידיעה ביטחונית בכוח.
 - סימן לסיפור גדול: כמה מקורות ואיתותים מדווחים עליו.
 - לכל סיפור: המספרים של כל הפריטים שמכסים אותו (1 עד 3, עדיף ממקורות שונים).
@@ -44,15 +48,17 @@ def report(s: dict, raw: list[dict], signal: list[dict], n: int, model: str,
 איתותים (רק כדי לדעת מה גדול; לא לבחור מהם ולא לצטט):
 {hints}
 
-החזר: {{"stories": [{{"ids": [מספרים]}}], "also": [{{"text": "", "id": מספר}}]}} לפי סדר חשיבות."""
+החזר: {{"stories": [{{"ids": [מספרים], "topic": ""}}], "also": [{{"text": "", "id": מספר}}]}} לפי סדר חשיבות."""
     out = compose.ask(prompt, model)
     by_id = {it["id"]: it for it in raw}
-    picks = [[i for i in st.get("ids", []) if i in by_id][:3] for st in out.get("stories", [])]
-    picks = [p for p in picks if p][:n]
+    rows = [([i for i in st.get("ids", []) if i in by_id][:3], st.get("topic")) for st in out.get("stories", [])]
+    rows = [(ids, t if t in TOPICS else TOPICS[-1]) for ids, t in rows if ids][:n]
+    rows[1:] = sorted(rows[1:], key=lambda r: TOPICS.index(r[1]))  # the lead stays first
+    picks, topics = [r[0] for r in rows], [r[1] for r in rows]
     used = {i for p in picks for i in p}
     also = [{"text": a["text"], "source": by_id[a["id"]]["source"], "url": by_id[a["id"]]["url"]}
             for a in out.get("also", []) if a.get("text") and a.get("id") in by_id and a["id"] not in used]
-    return picks, also[:5]
+    return picks, topics, also[:5]
 
 
 def _draft(ed: dict) -> list[dict]:
@@ -146,7 +152,7 @@ def edit(ed: dict, model: str) -> None:
 {json.dumps(rows, ensure_ascii=False)}"""
     try:
         ed["draft"] = rows and [{k: v for k, v in r.items() if k != "material"} for r in rows]  # kept for auditing
-        n = apply_edits(ed, compose.ask(prompt, model, timeout=420, retries=0))
+        n = apply_edits(ed, compose.ask(prompt, model, timeout=600, retries=0))
         before = {r["id"]: len(r["body"].split()) for r in rows if "body" in r}
         after = {r["id"]: len(r["body"].split()) for r in _draft(ed) if "body" in r}
         print(f"[agents] editor: {n} changes; words before/after:",

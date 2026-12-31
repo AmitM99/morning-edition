@@ -57,9 +57,9 @@
       {{ foot(lead, True) }}</div>
   </article>
   {% if front.stories|length > 1 %}
-  <div class="more-head">עוד בשער</div>
   <div class="cols">
     {% for it in front.stories[1:] %}
+    {% if loop.first or it.topic != loop.previtem.topic %}<div class="more-head">{{ it.topic or 'עוד בשער' }}</div>{% endif %}
     <article class="story">
       {{ head(it) }}
       {% for p in it.body | paras %}<p>{{ p }}</p>{% endfor %}

@@ -39,7 +39,7 @@ sections:
     window_hours: 24             # "הכתב" רואה יממה שלמה, לא רק את 12 הידיעות האחרונות
     per_feed: 40
     telegram: [abualiexpress, arabworld301news, amitsegal, News_cabinet_news]    # תיבת "מהערוצים"
-    max_items: 4                # 3-4 הסיפורים הגדולים בישראל
+    max_items: 7                # ידיעה ראשית + ביטחון ומדיניות, פנים, בעולם
 
   tech:
     enabled: true
