@@ -592,5 +592,53 @@
   "phrase": "leakage",
   "meaning_he": "דליפה; אובדן הכנסות או לקוחות החוצה מהמערכת",
   "example": "Our customer leakage to competitors increased last quarter, so we need to understand why."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "competitive edge",
+  "meaning_he": "יתרון תחרותי",
+  "example": "Our faster onboarding process gives us a competitive edge over larger vendors."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "fast-track",
+  "meaning_he": "להאיץ תהליך או פרויקט ולדלג על שלבים רגילים",
+  "example": "Can we fast-track the approval so the pilot starts before the end of the quarter?"
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "user acquisition",
+  "meaning_he": "גיוס משתמשים חדשים למוצר",
+  "example": "User acquisition costs rose 20% last month, so we need to review the campaign."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "heavy lift",
+  "meaning_he": "משימה מאומצת וקשה שדורשת הרבה מאמץ",
+  "example": "Migrating all customer data by March is a heavy lift, so we should ask for extra resources."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "opt out",
+  "meaning_he": "לבחור לא להשתתף או לצאת מהסדר",
+  "example": "Customers who opt out of tracking should still be able to use the full service."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "concession",
+  "meaning_he": "ויתור או פשרה שנעשים במשא ומתן או תחת לחץ",
+  "example": "We made one concession on the delivery date, but the price stays the same."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "market leader",
+  "meaning_he": "החברה המובילה בשוק",
+  "example": "As the market leader, we are expected to set the standard on data privacy."
+ },
+ {
+  "date": "2027-01-01",
+  "phrase": "reverse course",
+  "meaning_he": "לשנות כיוון ולחזור בו מהחלטה קודמת",
+  "example": "After the customer complaints, management decided to reverse course and restore the old pricing."
  }
 ]

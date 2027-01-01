@@ -1,0 +1,683 @@
+{
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "הסיפורים החשובים של הבוקר",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "טראמפ שוקל לחדש את המערכה באיראן, בכירי הממשל חלוקים",
+          "body": "נשיא ארה\"ב דונלד טראמפ כינס בליל חמישי במאר-א-לאגו דיון על חידוש המערכה באיראן, כך אישרו שני מקורות אמריקנים לוואלה. לפי הוול סטריט ג'ורנל, בכירי הממשל חלוקים. חלקם תומכים בהמשך המצור הימי לצד תקיפות בעלות אופי הגנתי, ואחרים סבורים שהגיעה העת לחזור ללחימה נרחבת. גורמים אמריקנים מסרו שטראמפ טרם הכריע ועשוי לשנות את דעתו עד הרגע האחרון.\n\nאחת האפשרויות על השולחן היא תקיפת אתר הגרעין החשוד בהר המכוש, שטראמפ הזכיר ביום שני ומתלבט בעניינו כבר חודשים. ברקע, איראן הרחיבה את תקיפותיה במצר הורמוז: לפי UKMTO דווח על לפחות 12 תקיפות נגד כלי שיט בשבוע האחרון, ומחיר חבית ברנט התקרב ל-89 דולר. לפי ניו יורק טיימס התהפכו היוצרות: בעוד ממשלת נתניהו דחפה בעבר לחידוש הלחימה, מאז הקמת ממשלת איזנקוט דווקא טראמפ מוביל את הדחיפה, ובצה\"ל הוגברה הכוננות.\n\nגורם ביטחוני איראני אמר ל-CNN שתקיפה תוביל למלחמה \"כואבת, כוללת וחוץ אזורית\". איזנקוט סבור ששינוי המשטר בטהראן צריך לבוא מבפנים ולא להיות יעד צבאי, וסגן הנשיא ואנס ממשיך לפעול להסכם. טראמפ אמר בלילה: \"אין משהו מיידי, אבל איראן מתנהגת לא בסדר\". כשנשאל על תקיפה ישראלית אפשרית השיב: \"אתם עוד תשמעו על זה\", אך הוסיף שלא שמע על הפיצוצים שדווחו באיראן.\n\nביום ראשון יושבע הקונגרס החדש והדמוקרטים יקבלו לידיהם את השליטה בשני בתיו. יו\"ר הבית המיועד האקים ג'פריז הציב את סיום המלחמה בין סדרי העדיפויות שלו. הדבר לא שולל את סמכויות הנשיא, אך צפוי להקשות עליו פוליטית. בישראל התכנס הקבינט המדיני-ביטחוני וקיבל סקירה מראש המל\"ל ניצן אלון.",
+          "tag": "איראן",
+          "sources": [
+            "וואלה",
+            "מעריב"
+          ],
+          "url": "https://www.walla.co.il/news/world/383968743",
+          "qr": true,
+          "topic": "ביטחון ומדיניות",
+          "flag": true,
+          "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1158983",
+          "image_data": ""
+        },
+        {
+          "headline": "לי זלדין מונה לממלא מקום שגריר ארה\"ב באו\"ם",
+          "body": "הנשיא דונלד טראמפ הודיע על מינוי לי זלדין, ראש הסוכנות להגנת הסביבה וחבר קונגרס לשעבר, לממלא מקום שגריר ארה\"ב באו\"ם, בתוקף מיידי. זלדין, רפובליקני מניו יורק שהפסיד ב-2022 בבחירות למושלות למושלת קתי הוקול, מחליף את מייק וולץ, שייכנס מחר לתפקיד דובר הבית הלבן. הוא ימשיך לכהן במקביל גם בסוכנות.\n\nלפי ynet, המינוי הזמני מאפשר לטראמפ לדחות עימות עם הדמוקרטים, שיקבלו ביום ראשון את השליטה בסנאט, הגוף שמאשר שגרירים קבועים. לפי החוק הפדרלי זלדין יוכל ככלל לכהן כממלא מקום 210 ימים, וטראמפ לא הודיע אם יגיש את מועמדותו למינוי קבוע. הסנאטור הדמוקרטי כריס קונס אמר: \"זו מבוכה. שגריר באו\"ם אינו תפקיד במשרה חלקית\".",
+          "tag": "או\"ם",
+          "sources": [
+            "וואלה",
+            "ynet"
+          ],
+          "url": "https://www.walla.co.il/news/world/383968950",
+          "qr": false,
+          "topic": "ביטחון ומדיניות",
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "פוקס: הסיכול בקטאר נכשל בגלל דלף אמריקני",
+          "body": "מזכיר הממשלה היוצא יוסי פוקס מאשים את הצד האמריקני בכישלון ניסיון החיסול של בכירי חמאס בקטאר. בריאיון ל\"מקור ראשון\", שיתפרסם השבוע, אמר כי העדכון שמסרה ישראל לאמריקנים לפני התקיפה בדוחא דלף, ובכירי חמאס יצאו מהמקום שבו היו אמורים להימצא. \"אנחנו לא יודעים מי הדליף, אבל היה דלף מהצד האמריקני\", אמר, והוסיף שהמודיעין של חיל האוויר היה מדויק.\n\nהתקיפה, במסגרת מבצע \"פסגת האש\" בספטמבר 2025, כוונה נגד הלשכה המדינית של חמאס, אך הבכירים שרדו. בעבר דווח ב-Axios כי נתניהו עדכן את טראמפ כ-50 דקות לפני ביצועה.",
+          "tag": "קטאר",
+          "sources": [
+            "וואלה"
+          ],
+          "url": "https://www.walla.co.il/news/israel/383968881",
+          "qr": false,
+          "topic": "ביטחון ומדיניות",
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "שבוע שלישי של הפגנות ימין נגד הממשלה",
+          "body": "זה השבוע השלישי ברציפות שבו יוצאים מפגיני הימין להפגנות נגד ממשלת איזנקוט, והערב הן התקיימו בעשרות צמתים וכיכרות. תנועת \"אם תרצו\" הכריזה על מחאה ב-60 צמתים, והעצרת המרכזית של \"זו ארצנו\" תוכננה בבאר שבע. לפי נתיבי ישראל נרשמו חסימות לסירוגין בכבישים 4, 40 ו-34 ובצמתים נוספים. בערד נעצר נהג שנחשד בנהיגה בשכרות; המשטרה מסרה שלא מדובר בניסיון דריסה.\n\nבמקביל הורתה שופטת בג\"ץ גילה כנפי-שטייניץ למפכ\"ל וליועצת המשפטית לממשלה להשיב עד מחר לעתירה של בן גביר ועמותה, שדורשת לאסור שימוש ברימוני הלם בהפגנות. בעתירה נטען כי בשלושה שבועות נפגעו 193 אזרחים במחאות.",
+          "tag": "מחאה",
+          "sources": [
+            "וואלה",
+            "מעריב"
+          ],
+          "url": "https://www.walla.co.il/news/israel/383968908",
+          "qr": false,
+          "topic": "פנים",
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "איזנקוט מינה ועדה לאבטחת אישים, הליכוד תוקף",
+          "body": "ראש הממשלה גדי איזנקוט סיכם את הרכב הוועדה הציבורית המייעצת לענייני אבטחת אישים, שתבחן בין היתר את אבטחת נתניהו ובני משפחתו. בראשה ניצב בדימוס זהר דביר, ולצדו איתן בן דוד, בכיר שב\"כ לשעבר, וד\"ר לימור זר-גוטמן. יו\"ר הוועדה הקודמת, רונן כהן, התפטר עם הקמת הממשלה.\n\nהליכוד טען שהמינויים פוליטיים ודרש לבטלם. דביר השיב שהטענות אינן מבוססות, ואמר: \"אנחנו נשרת את הממלכה, ולא אף אחד אחר\". בן דוד דחה את ההאשמות ומסר שנענה לבקשת לשכת ראש הממשלה לשרת בוועדה; בעבר מונה פעמיים לתפקידים בכירים בממשלות נתניהו. הוועדה רק ממליצה, וההכרעה בידי ועדת השרים לענייני שב\"כ.",
+          "tag": "אבטחה",
+          "sources": [
+            "ynet",
+            "וואלה",
+            "מעריב"
+          ],
+          "url": "https://www.ynet.co.il/news/article/skfbdzvg7g",
+          "qr": false,
+          "topic": "פנים",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/06/18/BJ00Wl7211Gfg/BJ00Wl7211Gfg_145_79_812_458_0_medium.jpg"
+        },
+        {
+          "headline": "טראמפ אישר: קיבל מודיעין ישראלי על כטב\"מים מקובה",
+          "body": "טראמפ אישר בריאיון ל-NBC כי תודרך על מודיעין ישראלי, שלפיו כטב\"מים קובניים עלולים לפגוע באחוזתו במאר-א-לאגו. לפי רויטרס, המידע הוצג לו בקיץ 2025 ונגע לכטב\"מים שאיראן סיפקה לכאורה לקובה, אך הערכות אמריקניות מאוחרות יותר לא אימתו אותו. הנשיא אמר: \"זה לא מסוכן כל עוד אנחנו יודעים על זה\".\n\nלפי ynet, הסוגיה חשובה לממשל שמנסה להצדיק את התקיפה בקובה ביום שני. נתניהו הכחיש ששוחח עם טראמפ על איום מקובה. מומחים ומחוקקים בארה\"ב הטילו ספק בסכנה, ונשיא קובה הכחיש שארצו רכשה נשק התקפי. טראמפ הוסיף שהממשל פועל להוציא מהאי אמריקנים שנתקעו בו.",
+          "tag": "קובה",
+          "sources": [
+            "וואלה",
+            "ynet",
+            "מעריב"
+          ],
+          "url": "https://www.ynet.co.il/news/article/hj4clevfqx",
+          "qr": false,
+          "topic": "בעולם",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/rJgPilgzme/rJgPilgzme_0_35_1280_721_0_medium.jpg"
+        },
+        {
+          "headline": "מפולת שלגים בקשמיר: לפחות 65 הרוגים",
+          "body": "לפחות 65 בני אדם נהרגו במפולת שלגים שקברה כפר מבודד בחלק הנשלט בידי הודו בקשמיר. האסון התרחש לפני יומיים-שלושה בכפר גונד גול שייח' בעמק גורז, אך נודע רק כשכמה תושבים יצאו וגייסו עזרה, משום שמערכות התקשורת קרסו. שר המדע ההודי ג'יטנדרה סינג אמר כי מזג האוויר מקשה על חילוץ הגופות, והרשויות נערכות לפנות את הניצולים לפני גל סערה נוסף.\n\nהאזור מתמודד עם שלגים כבדים במיוחד: עוד 25 בני אדם לפחות נהרגו בתקריות הקשורות למזג האוויר, וכ-195 פונו במסוקים. ראש הממשלה מודי הודיע על פיצוי של 200 אלף רופי למשפחות ההרוגים.",
+          "tag": "הודו",
+          "sources": [
+            "וואלה"
+          ],
+          "url": "https://www.walla.co.il/news/world/383968866",
+          "qr": false,
+          "topic": "בעולם",
+          "flag": false,
+          "image": "https://image-resizer-walla.walla.cloud/image/2026/12/5/images/1798721344670_walla-media-picture_3580x2006.webp"
+        }
+      ],
+      "box": null,
+      "channels": [
+        {
+          "text": "צה\"ל סיכם את 2026 במספרים: כ-4,000 מטרות הותקפו בזירת איראן ו-11,700 בלבנון, ובעזה לא חצו שיגורים לשטח ישראל.",
+          "channel": "abualiexpress"
+        },
+        {
+          "text": "ח\"כ איברהים אל טורי מרע\"מ אמר שהמפלגה מנהלת משא ומתן על כניסה לממשלה ופועלת מול הממשלה להקפאת ההריסות בנגב.",
+          "channel": "amitsegal"
+        },
+        {
+          "text": "גורם מדיני אמר לחדשות 12 שבישראל נערכים לאפשרות של הסלמה כבר בימים הקרובים, בעקבות חידוש התקיפות באיראן.",
+          "channel": "News_cabinet_news"
+        }
+      ],
+      "also": [
+        {
+          "text": "מספר הנרצחים בישראל ב-2026 הגיע ל-268, כלומר אדם נרצח בממוצע אחת ל-33 שעות.",
+          "source": "וואלה",
+          "url": "https://www.walla.co.il/news/israel/383968853"
+        },
+        {
+          "text": "נהג שניסה לפרוץ מחסום בנמל התעופה בן גוריון נורה ברגלו בידי מאבטחים.",
+          "source": "מעריב",
+          "url": "https://www.maariv.co.il/news/law/article-1404380"
+        },
+        {
+          "text": "תינוקת בת ארבעה חודשים מתה באיכילוב, בחשד להדבקה בחיידק המנינגוקוק.",
+          "source": "מעריב",
+          "url": "https://www.maariv.co.il/news/health/article-1404446"
+        },
+        {
+          "text": "צעקות \"אללהו אכבר\" בקתדרלת שטרסבורג גרמו לבהלה ולבריחה המונית, וחבלנים הוזעקו למקום.",
+          "source": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sjqygmemxl"
+        },
+        {
+          "text": "פיקוד המרכז האמריקני הודיע על תפיסת נכסי קריפטו הקשורים לבנק המרכזי של איראן, בשווי כ-475 מיליון דולר.",
+          "source": "וואלה עולם",
+          "url": "https://www.walla.co.il/news/world/383968904"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "ספייס X וטסלה נדרשו להפסיק להשתמש בקלוד",
+          "body": "מהנדסים בספייס X ובטסלה קיבלו הנחיה להפסיק מיידית להשתמש במודלים של אנת'רופיק, כך לפי ynet.\n\nהרקע הוא חשד לשימוש בקלוד לאימון הצ'אטבוט גרוק. לפי הדיווח, מאות עובדים השוו תשובות והזינו את תשובות קלוד למודל של מאסק. בענף קוראים לזה \"זיקוק\" (distillation), ותנאי השימוש של אנת'רופיק אוסרים עליו. כשהנהלת אנת'רופיק העלתה את הטענות, הגישה נחסמה ופרויקטי האימון הופסקו.\n\nמאסק טען ברשתות החברתיות שהמהלך נבע ממחלוקת סביב \"נתונים מזוהמים\", ושטסלה חתמה בהמשך על הסכם ארוך טווח.\n\nאחרי החסימה הוחזרה לטסלה חלק מהגישה. בספייס X נותרו עובדי אימון גרוק מחוץ לתמונה, ולאנת'רופיק הוענקו סמכויות ביקורת. במקביל, אנת'רופיק צפויה לשלם לספייס X כ-3 מיליארד דולר בחודש עבור כוח מחשוב, כך שהתלות ההדדית בין החברות נמשכת.",
+          "tag": "בינה מלאכותית",
+          "sources": [
+            "ynet דיגיטל"
+          ],
+          "url": "https://www.ynet.co.il/digital/technews/article/bygt7bem7x",
+          "qr": true,
+          "flag": true,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/13/ryYDSdmBZg/ryYDSdmBZg_0_0_1207_673_0_medium.jpg"
+        },
+        {
+          "headline": "סקר ה־OECD: ישראל בין המובילות בשימוש ב-AI בעבודה",
+          "body": "לפי בנק ישראל, על בסיס ממצאים ראשוניים של סקר ה־OECD, ישראל נמנית עם המדינות המובילות בשימוש בבינה מלאכותית בעבודה. 69% מהעובדים שנשאלו בישראל משתמשים בטכנולוגיה, ויותר ממחצית מהמשתמשים עושים זאת מדי יום. רק אחד מכל עשרה עובדים בישראל חושש מאוד לאבד את משרתו בשנה הקרובה בגללה, לעומת 16% בסקר הבינלאומי.\n\nגם בצד המעסיקים התמונה מתונה: 29% מהמעסיקים הישראלים שאימצו את הטכנולוגיה דיווחו על גידול במצבת העובדים בשנה האחרונה, לעומת 11% שדיווחו על צמצום. עם זאת, יותר ממחצית מהמעסיקים משתמשים בה רק למשימות בודדות, ורק 37% משלבים אותה בתהליכי עבודה שלמים. הסקר נערך ב־13 מדינות חברות ב־OECD, ותוצאותיו המלאות צפויות להתפרסם במהלך 2027.",
+          "tag": "AI ועבודה",
+          "sources": [
+            "גלובס טכנולוגיה"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569618#utm_source=RSS",
+          "qr": false,
+          "flag": false,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1757604535/direct/shutterstock_2550989481_x5jjrv.jpg"
+        },
+        {
+          "headline": "בהייטק הישראלי יש יותר מפוטרים ממתפטרים",
+          "body": "לפי נתוני חברת חילן Value שפורסמו בגלובס, ב־2026 עזבו 15% מעובדי ההייטק את מקום עבודתם, ורק 13% נקלטו. העזיבות דווקא ירדו לעומת 18% ב־2025. השינוי נובע בעיקר מירידה בקליטות, שעמדו בשנים קודמות על 16%–18%. כלומר, חברות נזהרות בגיוס יותר משהן ממהרות לפטר.\n\nשינוי נוסף הוא היחס בין פיטורים להתפטרות: בשנים 2025–2026 שיעור המפוטרים עלה על שיעור המתפטרים, ולפי חילן ההייטק הוא הענף היחיד שבו זה קרה ב־2026. לפי סקר של רשות החדשנות, כ־13% מהחברות שביצעו פיטורים רוחביים ציינו הטמעת בינה מלאכותית כאחת הסיבות. פרופ' אסף אברהמי, מנכ\"ל חילן Value, אומר שאין כאן בהכרח משבר תעסוקה, אלא ענף שעובר התאמה מבנית.",
+          "tag": "הייטק",
+          "sources": [
+            "גלובס טכנולוגיה"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569452#utm_source=RSS",
+          "qr": false,
+          "flag": false,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1780493829/COT_Pic/shutterstock_2766447145-_Converted_hdxvp3.jpg"
+        }
+      ],
+      "box": {
+        "title": "קריירה",
+        "text": "במקום לשלוח קורות חיים לכל משרה פתוחה, בנה שניים-שלושה פרויקטים קטנים עם בעיה אמיתית, נתונים אמיתיים ותוצאה שאפשר להסביר בשתי דקות. בראיון, מראיינים בתחילת הדרך מחפשים יכולת לתאר החלטות ופשרות, ופחות כלים מרשימים. פנה גם לאנשים שעובדים בתפקידים שמעניינים אותך ובקש שיחה קצרה על העבודה עצמה, ולא על משרה ספציפית."
+      },
+      "channels": null,
+      "also": []
+    },
+    {
+      "key": "economy",
+      "title": "הכלכלן",
+      "title_en": "The Ledger",
+      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "רשות התחרות שוקלת לשלול מאיגוד הבנקים הגנה מהסדר כובל",
+          "body": "הממונה על התחרות, עו\"ד מיכל כהן, הודיעה ביום חמישי לאיגוד הבנקים ולבנקים החברים בו כי היא שוקלת להחריג אותם מגילוי דעת 1/00. מדובר במהלך חריג. גילוי הדעת, שפורסם בשנת 2000, קובע תנאים שבהם מתחרים ואיגודים עסקיים יכולים לפעול יחד מול רשויות השלטון בלי שהדבר ייחשב להסדר כובל ובלי צורך באישור או בפטור מראש. אם הבנקים יוחרגו, כל פעילות משותפת שלהם מול הממשלה והרגולטורים, שלא קיבלה אישור או פטור פרטני, תיבחן לגופה ועלולה להיחשב להסדר כובל.\n\nההודעה נשענת על בדיקה של רשות התחרות, שממנה עלה לכאורה כי בנקים מתחרים נפגשו במסגרת האיגוד בלי להקפיד על כללי הזהירות, וכי הפעילות חרגה מהמותר לפי גילוי הדעת. הממונה הצביעה גם על מבנה ענף הבנקאות, שהוכרז קבוצת ריכוז, ועל הרכב הוועד המנהל של האיגוד. הרקע הקרוב הוא פרשת מנכ\"ל האיגוד: גלובס חשף ביולי שכמה יושבי ראש של בנקים גדולים ניסו לתאם ביניהם עמדות לקראת החלפתו של איתן מדמון. הרשות דרשה לעיין בהתכתבויות, והבנקים עצרו את המהלך. בנובמבר הודיע מדמון על פרישה אחרי כשמונה שנים בתפקיד.\n\nאיגוד הבנקים מסר בתגובה כי הופתע מאוד מהודעת הרשות, וכי הוא פועל \"בהתאם להוראות הדין וללא כל רבב\". לדברי האיגוד, הוא יציג את עמדתו בפני רשות התחרות.\n\nההחלטה של הממונה עדיין אינה סופית, ולאיגוד ולבנקים ניתנה הזדמנות להציג את עמדתם בפניה לפני שתתקבל. זו אינה החזית היחידה בין הצדדים: במאי הכריזה הממונה על חמשת הבנקים הגדולים כקבוצת ריכוז, והעררים שהגישו הבנקים על ההכרזה מתבררים בבית הדין לתחרות. כעת ייקבע אם הבנקים ימשיכו לפעול מול הרשויות בחסות גילוי הדעת או שכל מהלך משותף יצטרך לעמוד במבחן פרטני.",
+          "tag": "בנקאות",
+          "sources": [
+            "גלובס",
+            "ynet כלכלה"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569849#utm_source=RSS",
+          "qr": true,
+          "flag": true,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1663235823/G/%D7%A2%D7%A0%D7%AA%20%D7%92%D7%95%D7%90%D7%98%D7%94%2C%20%D7%9E%D7%99%D7%9B%D7%9C%20%D7%A8%D7%95%D7%96%D7%A0%D7%91%D7%95%D7%99%D7%99%D7%9D%2C%20%D7%A2%D7%99%D7%9C%D7%99%D7%AA%20%D7%9C%D7%95%D7%99%20%D7%90%D7%95%D7%A1%D7%98%D7%A8%D7%95%D7%91%D7%99%D7%A5%2C%20%D7%9E%D7%99%D7%9B%D7%9C%20%D7%9B%D7%94%D7%9F/DU1A9261-2_x3lebq.jpg"
+        },
+        {
+          "headline": "טראמפ מעלה את המכס על רכבים מקנדה ל-35%",
+          "body": "הנשיא טראמפ חתם ביום חמישי על הכרזה שמעלה את המכס האמריקאי על רכבי נוסעים מקנדה מ-25% ל-35%. המכס יחול בעוד שבוע, וגם על חלקי רכב מרכזיים מקנדה. הבית הלבן הסביר כי הצעד נועד להגן על הביטחון הלאומי ולהגיב למכסי התגמול של קנדה נגד תעשיית הרכב האמריקאית. ראש ממשלת קנדה, מארק קרני, כתב כי המכסים בלתי מוצדקים בעליל ומפרים את ההסכם בין קנדה, ארה\"ב ומקסיקו.\n\nהמהלך מגיע אחרי שהמגעים בין המדינות קרסו באוגוסט, אף ששני הצדדים אמרו שהסכם נראה קרוב. תעשיית הרכב בצפון אמריקה משולבת: רכב חוצה את הגבולות כמה פעמים עד שהוא נמכר. לפי דוח של בנק TD, הייצור הקנדי ירד ב-5.4% אחרי השנה הראשונה של המכסים, וסטלנטיס הודיעה על הפסקת ייצור במפעליה בקנדה, בארה\"ב ובמקסיקו מינואר.",
+          "tag": "סחר",
+          "sources": [
+            "BBC Business"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+        },
+        {
+          "headline": "מנכ\"ל קרינג התנצל על דברים שאמר על לקוחות גוצ'י",
+          "body": "מנכ\"ל קרינג, לוקה דה מאו, התנצל ביום רביעי אחרי שצילומים מפגישה פנימית של גוצ'י ב-4 בדצמבר הופצו ברשתות. בהם הוא כינה את הלקוחות המשלמים ביותר של המותג משוגעים ואמר שחולבים אותם כמו פרות. מניית קרינג, החברה המחזיקה בגוצ'י, ירדה ב-4%, והיא כבר נסחרה ברמה הנמוכה ביותר מזה עשור, לפי הגארדיאן. דה מאו אמר שחלק ממילותיו היו שגויות ושהתכוון לבקר את החברה.\n\nמשפחת פינו, בעלת המניות הראשית, הודיעה שהיא עדיין סומכת עליו. גוצ'י נמצאת בירידה: מכירותיה צנחו ב-22% ב-2025, ודה מאו, שהגיע מתעשיית הרכב, גויס כדי לשפר אותן. הפרשה מזכירה לרבים את ג'רלד ראטנר, שב-1991 דיבר בבוז על מוצרי חברתו, וערכה צנח.",
+          "tag": "יוקרה",
+          "sources": [
+            "BBC Business",
+            "The Guardian Business"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"
+        }
+      ],
+      "box": {
+        "title": "מושג היום",
+        "term": "הסדר כובל",
+        "text": "הסדר כובל הוא הסכם או תיאום בין מתחרים שעלול לפגוע בתחרות, למשל הסכמה על מחירים או תנאים, והוא אסור אלא אם התקבל פטור. גילוי דעת 1/00 של רשות התחרות מאפשר למתחרים לפעול יחד מול רשויות השלטון בלי שהדבר ייחשב להסדר כובל, כל עוד הם עומדים בתנאים. בידיעה על הבנקים, הממונה שוקלת להוציא אותם מההגנה הזאת, ואז כל פעילות משותפת שלהם מול הממשלה תיבחן לגופה."
+      },
+      "channels": null,
+      "also": []
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+      "numbered": false,
+      "tables": [
+        {
+          "title": "ליגת העל",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "מכבי ת\"א",
+              "played": 16,
+              "pts": 40,
+              "gd": 30,
+              "mine": false
+            },
+            {
+              "pos": 2,
+              "team": "הפועל ת\"א",
+              "played": 16,
+              "pts": 31,
+              "gd": 16,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "מכבי נתניה",
+              "played": 16,
+              "pts": 29,
+              "gd": 13,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "הפועל ב\"ש",
+              "played": 16,
+              "pts": 29,
+              "gd": 5,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "מכבי חיפה",
+              "played": 16,
+              "pts": 28,
+              "gd": 6,
+              "mine": false
+            },
+            {
+              "pos": 6,
+              "team": "בית\"ר ירושלים",
+              "played": 16,
+              "pts": 28,
+              "gd": 4,
+              "mine": true
+            }
+          ]
+        },
+        {
+          "title": "לה ליגה",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "ברצלונה",
+              "played": 18,
+              "pts": 51,
+              "gd": 53,
+              "mine": true
+            },
+            {
+              "pos": 2,
+              "team": "ריאל מדריד",
+              "played": 18,
+              "pts": 43,
+              "gd": 33,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "אתלטיקו מדריד",
+              "played": 18,
+              "pts": 38,
+              "gd": 17,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "בטיס",
+              "played": 17,
+              "pts": 31,
+              "gd": 4,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "סביליה",
+              "played": 17,
+              "pts": 29,
+              "gd": 9,
+              "mine": false
+            }
+          ]
+        }
+      ],
+      "board": [
+        {
+          "team": "ברצלונה",
+          "last": {
+            "comp": "ליגה ספרדית",
+            "home": "ברצלונה",
+            "away": "ריאל סוסיאדד",
+            "date": "19.12",
+            "time": "22:00",
+            "hs": 3,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגה ספרדית",
+            "home": "אספניול",
+            "away": "ברצלונה",
+            "date": "02.01",
+            "time": "22:00",
+            "tv": "ערוץ ONE"
+          }
+        },
+        {
+          "team": "בית\"ר ירושלים",
+          "last": {
+            "comp": "ליגת העל Winner",
+            "home": "בית\"ר ירושלים",
+            "away": "בני סכנין",
+            "date": "29.12",
+            "time": "20:00",
+            "hs": 2,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגת העל Winner",
+            "home": "מכבי פ\"ת",
+            "away": "בית\"ר ירושלים",
+            "date": "02.01",
+            "time": "19:30",
+            "tv": "ספורט 3"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "title": "ברצלונה",
+          "updates": [
+            {
+              "text": "ברצלונה מתקדמת בחידוש חוזהו של אוריין גורן. לפי הדיווחים, החתימה צפויה בתחילת 2027, ודקו ובויאן קרקיץ' מנהלים את המגעים באופן אישי. במועדון רואים בישראלי שחקן סגל בוגר כבר מהעונה הבאה.",
+              "source": "ynet ספורט, בארסה מאניה"
+            },
+            {
+              "text": "לבנדובסקי הגיע למתחם האימונים של ברצלונה כאורח. לפי קרלוס מונפור, החלוץ נמצא בעיר בפגרת ה-MLS, ביקש אישור להתאמן במתקנים היום ומחר וקיבל אור ירוק.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "דני אולמו סיים את 2026 עם 68 הופעות במדי ברצלונה ונבחרת ספרד (53 בבארסה ו-15 בנבחרת), בסך הכול 3,809 דקות. הוא מדורג חמישי במספר ההופעות ב-2026 בין שחקני חמש הליגות הבכירות.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "בספרד מדברים על הולאנד כיעד אפשרי לקיץ, אם מנצ'סטר סיטי תיענש בפרמייר ליג ותאבד כוכבים. קרקיץ' האב ניתח בספרד את המהלך וכתב שההתקפה של ברצלונה כבר מצוינת, כשהיא מסיימת את 2026 עם 71 שערים ב-18 משחקי ליגה. הוא רואה בהחתמה \"סיכון קל\", ותוהה אם עדיף להשקיע בחיזוק ההגנה.",
+              "source": "ONE"
+            },
+            {
+              "text": "אספניול ממשיכה לחמם את אווירת הדרבי בקמפיין שלטי חוצות ופרסומות טלוויזיה. המסר: \"אנחנו המועדון המקורי של ברצלונה, אנחנו המורדים האמיתיים\".",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "נשיא ברצלונה, ז'ואן לאפורטה, אמר ל\"ספורט\" בריאיון לקראת 2027 שהחלום הגדול הוא ליגת האלופות. הוא ביקש בריאות כדי להמשיך לבסס את ברצלונה כמועדון הטוב בעולם.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "ב-SofaScore מציבים את לאמין ימאל בראש סיכום השנה הקלנדרית בכדורגל המועדונים. לפי הנתונים, הוא השחקן היחיד באירופה הבכירה עם יותר מ-30 שערים, יותר מ-15 בישולים ויותר מ-90 דריבלים מוצלחים.",
+              "source": "tfdchannel"
+            },
+            {
+              "text": "איניאקי פניה, שוערה לשעבר של ברצלונה, מסיים חצי עונה מצוין בפנאתינייקוס. ב-14 משחקי ליגה שמר על רשת נקייה 8 פעמים, וספג 6 שערים בלבד.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "ג'יי ג'יי גבריאל, בן 16, סיכם במנצ'סטר יונייטד והצטרף לריאל מדריד. גם ברצלונה ופריז סן ז'רמן גילו בו עניין, אך הוא בחר בריאל.",
+              "source": "ynet ספורט, BBC Football, tfdchannel"
+            }
+          ]
+        },
+        {
+          "title": "בית\"ר ירושלים",
+          "updates": [
+            {
+              "text": "יוג'ין אנסה, שנפגע בעינו במשחק מול בני סכנין, סובל מחבלה ונצטווה לנוח עד יום ראשון. הוא יחמיץ את המשחק מול מכבי פ\"ת. המאמן אלמוג כהן אמר במסיבת העיתונאים שההמשכיות חשובה לו מהכול, ולדבריו \"המשכיות יותר חשובה מהכל\".",
+              "source": "ynet ספורט, BeitarNews, HaMenorahBeitar"
+            },
+            {
+              "text": "בעקבות האירועים ביציעים במשחק מול סכנין, הרשימה המשותפת פנתה לנשיא פיפ\"א ג'אני אינפנטינו, והפרשה זכתה לסיקור בינלאומי. בנוסף, המרכז לנפגעי גזענות פנה למשטרה, לפרקליטות ולהתאחדות בדרישה למצות את הדין עם המועדון ועם האוהדים שהניפו דגל של ארגון כ\"ך.",
+              "source": "BeitarNews, HaMenorahBeitar"
+            },
+            {
+              "text": "סוכנו של השוער מיגל סילבה, ינון בוטביה, אמר שהשוער צפוי לחזור לרוץ בסוף השבוע, ושהתקווה היא שיחזור לשחק בתוך שבועיים. בעניין הארכת החוזה אמר: \"זה לא השלב\".",
+              "source": "BeitarNews, HaMenorahBeitar"
+            },
+            {
+              "text": "אוהדי בית\"ר שילמו 115 ש\"ח לכרטיס ליציע המערבי באצטדיון שלמה ביטוח, ואילו אוהדי מכבי פ\"ת משלמים 71 ש\"ח לאותו יציע. בערוצי האוהדים טוענים שהמהלך מנוגד לתקנון ההתאחדות.",
+              "source": "beitarfans, BeitarNews, HaMenorahBeitar"
+            },
+            {
+              "text": "בערוץ beitarfans פורסמה רשימת תנועות לחלון ינואר. לפיה שדו, אברג'ל, קאלו, אנסה, בן שימול ומוצ'ה עוזבים או יושאלו, וגורפינקל וחלוץ זר מגיעים.",
+              "source": "beitarfans"
+            }
+          ]
+        },
+        {
+          "title": "ליגת העל",
+          "updates": [
+            {
+              "text": "מכבי חיפה מתכננת לפנות לעירוני טבריה בנוגע לקייס גאנם, אך טרם הועברה פנייה רשמית. המנהל המקצועי של טבריה, שמעון הדרי, אמר ל-ONE ש\"שום שחקן לא ישוחרר\", והוסיף שמיכאל אוחנה סיכם תנאים וממתין לאישור הנאמנת.",
+              "source": "ynet ספורט, ONE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "curious",
+      "title": "עוד משהו",
+      "title_en": "Odds & Ends",
+      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+      "numbered": true,
+      "stories": [
+        {
+          "headline": "מערכות AI כבר משתתפות בבניית הדור הבא שלהן",
+          "body": "חברות הבינה המלאכותית הגדולות מדווחות שמערכות AI כבר משתתפות בבניית הדור הבא של עצמן. הן מריצות ניסויים, מנתחות תוצאות ומאתרות תקלות, עבודה שבעבר דרשה מחוקר שעות או ימים.\n\nעד לאחרונה שימשה ה-AI בעיקר ככלי עזר: כתיבת קוד, סיכום מאמרים וניתוח נתונים. כעת היא נכנסת לתהליך הפיתוח עצמו.\n\nדריו אמודיי, מנכ\"ל Anthropic, כתב בספטמבר שיש להאט את קצב שיפור היכולות. לדבריו, הסיוע של ה-AI מאיץ את ההתקדמות, ובלי בקרה הוא עלול לעקוף את היכולת להבין את המערכות ולשלוט בהן.\n\nאפוק בוחן מה מהתרחיש התממש ומה עדיין רחוק, ומה יקרה כשה-AI יבחר את הצעד הבא.",
+          "tag": "בינה מלאכותית",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/634182/",
+          "qr": true,
+          "flag": true,
+          "image": ""
+        },
+        {
+          "headline": "שוד הקריפטו בביינאנס: 296 מיליון דולר בארבע דקות",
+          "body": "ב-29 באוקטובר הועברו מחמישה חשבונות בביינאנס, בורסת המטבעות הדיגיטליים הגדולה בעולם, מטבעות בשווי כ-296 מיליון דולר לכתובת חיצונית אחת, וזאת בתוך ארבע דקות. איש בבורסה לא אישר את ההעברות. זמן קצר לאחר מכן יצאו סכומים גדולים גם מחשבונות נוספים, וההיקף החריג הפעיל התרעה במערכות הבקרה. צוות האבטחה החל לבדוק, אך הסכומים המשיכו לגדול.\n\nהבלוקצ'יין פעל כמתוכנן: המחשבים אימתו חתימות דיגיטליות ואישרו את ההעברות, אך מאחורי ההוראות עמדו האקרים. אפוק מייחס את השוד לצפון קוריאה.",
+          "tag": "קריפטו",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/638199/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "מחקר חברתי על משתתפים שבנה מודל AI",
+          "body": "חוקרי מדעי החברה נדרשו עד היום לבדוק רעיונות על בני אדם אמיתיים: מציגים להם מסר, מחלקים לקבוצות ומשווים תגובות. התהליך איטי ויקר, אבל מפגיש את התיאוריה עם ההתנגדויות וההפתעות של אנשים.\n\nכעת אפשר לבנות עבור מודל בינה מלאכותית מאות פרופילים של משתתפים מדומים, מגוונים בגיל, במגדר, בעמדות פוליטיות ובהשכלה, ולהציג להם מסר, כמו קריאה להתחסן או לצאת להצביע. כך מתקבלת בתוך זמן קצר גרסה סינתטית של ניסוי שבעבר דרש שבועות של עבודה, תקציב מחקרי ומדגם אנושי. לפי אפוק התוצאות מפתיעות בדיוקן, אך נשאלת השאלה איזה אדם המודל בעצם ממציא.",
+          "tag": "מדע",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/science-and-technology/630122/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        }
+      ],
+      "box": null,
+      "channels": null,
+      "also": []
+    }
+  ],
+  "english": {
+    "title": "The Speed Bump That Cost Google $1bn",
+    "standfirst": "Internal documents suggest Google treated consent as an obstacle to Gemini's growth, and the backlash from schools and parents ended in the largest children's privacy settlement of its kind.",
+    "why_read_he": "כתבה שמסבירה איך ברירות מחדל עובדות כאסטרטגיית צמיחה, ולמה זה הפך לסיפור של מיליארד דולר, עם אוצר מילים עסקי שימושי.",
+    "topic": "AI",
+    "paragraphs": [
+      "At the close of 2024, executives at Google had a problem. Gemini, the company's AI assistant, was not growing as fast as they wanted, and its rivals lacked something Google had: a captive audience of tens of millions of children and students who already used its education apps. According to internal communications reported by The Guardian, leaders reasoned that reaching this group early could give Gemini a [[competitive edge]], since habits formed in youth shape later preferences. Executives allegedly chose to [[fast-track]] a version for under-13s, and in some cases refused staff requests to add safety features.",
+      "The strategy depended on removing friction. A Federal Trade Commission complaint, filed on 16 December alongside an agreement to settle, says Google's employees described consent as a \"speed bump\" for their [[user acquisition]] ambitions. In practice, that meant taking away the ability of parents and teachers to agree to the technology before their children used it. Google disputes this picture. A spokesperson, Jose Castaneda, said the FTC cherrypicked quotes, and the company says it is now giving schools and families more control.",
+      "The mechanics of the rollout matter. In June 2025, Google told 1 million school administrators that students could chat with Gemini by default on its education platform. The FTC alleges that only about a quarter of them read the notice, partly because many schools were empty for the summer or winding down the year. The email also promised compliance with industry rules, including the children's privacy law Coppa. According to the FTC, which enforces that law, this was not true, and Google collected children's personal data without first obtaining consent.",
+      "Why bother with defaults? Because the numbers showed that people rarely switch a new AI feature on when asked. After Google turned Gemini off by default for child-supervised accounts in October 2025, it stayed off for 99% of them by May 2026, the FTC said. The picture in schools was similar: at the end of the 2024-25 school year, only 16,000 students used Gemini through school accounts, against 170 million students and teachers on Google's education workspace. Employees reportedly called persuading schools a [[heavy lift]], so the company switched the tool on for everyone. Most users never revisit a default, so whoever sets it effectively decides for them. Tracy Pizzo, a former head of Responsible AI at Google, says this lets firms \"reach folks who theoretically have no choice in the matter\".",
+      "The conflict escalated over search. Google had built AI overviews into its search engine with no way to disable them, even for students. In November, it announced that schools that chose to [[opt out]] of its AI tools could not use Google search at all, arguing that the two were too tightly bound together. Legislators, educators and parents accused a dominant education supplier of issuing an ultimatum. New York's mayor, Zohran Mamdani, whose city had already imposed a one-year moratorium on AI in schools up to eighth grade, accused Google of trying \"to use its monopoly power to force AI into our public schools\". The largest district in the country began looking at alternatives, and Los Angeles turned to outside companies to block the overviews.",
+      "Then the technical impossibility vanished. Google agreed to pay $1bn, the largest Coppa settlement by far, and made a significant [[concession]]: schools can now use a version of search without Gemini. Kamar Samuels, chancellor of New York Public Schools, said nobody believed the earlier claim, because Google simply had not wanted to do it. Critics argue that a [[market leader]] in education technology had used its position to push a product onto customers who had little room to refuse.",
+      "Pizzo sees the case as one symptom of an industry-wide \"business model problem\". The Guardian notes that choice is shrinking elsewhere too. X once let users keep their posts out of Grok's training data but has since chosen to [[reverse course]]. Sony has told PlayStation owners their data may train its AI with no clear way to abstain, and Meta offers an objection route without guarantees while weaving AI search into Instagram and Facebook. Google's AI overviews, meanwhile, appear automatically across nearly the whole world and are hard to turn off, though that has drawn grumbling rather than regulatory action.",
+      "Advocates see the outcome as proof that pressure works. Jim Steyer, CEO of Common Sense Media, called the judgment a \"watershed moment\" and said Big Tech had underestimated the public response. \"You can just feel the momentum shift,\" he said. Anya Meskin of Schools Beyond Screens argued that the speed of Google's reversal shows what the public could achieve in other areas where companies cross the line on human autonomy. For Google, the lesson is expensive: treating consent as a cost to be minimised can turn out to be the costliest shortcut of all."
+    ],
+    "vocab": [
+      {
+        "phrase": "competitive edge",
+        "pos": "noun phrase",
+        "meaning_he": "יתרון תחרותי",
+        "example": "Our faster onboarding process gives us a competitive edge over larger vendors.",
+        "n": 1
+      },
+      {
+        "phrase": "fast-track",
+        "pos": "verb",
+        "meaning_he": "להאיץ תהליך או פרויקט ולדלג על שלבים רגילים",
+        "example": "Can we fast-track the approval so the pilot starts before the end of the quarter?",
+        "n": 2
+      },
+      {
+        "phrase": "user acquisition",
+        "pos": "noun phrase",
+        "meaning_he": "גיוס משתמשים חדשים למוצר",
+        "example": "User acquisition costs rose 20% last month, so we need to review the campaign.",
+        "n": 3
+      },
+      {
+        "phrase": "heavy lift",
+        "pos": "noun phrase",
+        "meaning_he": "משימה מאומצת וקשה שדורשת הרבה מאמץ",
+        "example": "Migrating all customer data by March is a heavy lift, so we should ask for extra resources.",
+        "n": 4
+      },
+      {
+        "phrase": "opt out",
+        "pos": "phrasal verb",
+        "meaning_he": "לבחור לא להשתתף או לצאת מהסדר",
+        "example": "Customers who opt out of tracking should still be able to use the full service.",
+        "n": 5
+      },
+      {
+        "phrase": "concession",
+        "pos": "noun",
+        "meaning_he": "ויתור או פשרה שנעשים במשא ומתן או תחת לחץ",
+        "example": "We made one concession on the delivery date, but the price stays the same.",
+        "n": 6
+      },
+      {
+        "phrase": "market leader",
+        "pos": "noun phrase",
+        "meaning_he": "החברה המובילה בשוק",
+        "example": "As the market leader, we are expected to set the standard on data privacy.",
+        "n": 7
+      },
+      {
+        "phrase": "reverse course",
+        "pos": "verb phrase",
+        "meaning_he": "לשנות כיוון ולחזור בו מהחלטה קודמת",
+        "example": "After the customer complaints, management decided to reverse course and restore the old pricing.",
+        "n": 8
+      }
+    ],
+    "phrase_of_day": {
+      "phrase": "push back (on)",
+      "meaning_he": "להתנגד או להעלות התנגדות מנומקת להצעה או להחלטה",
+      "example": "I'd like to push back on the deadline, because the testing phase needs another week.",
+      "note_he": "מתאים בישיבות ובמיילים כשרוצים להתנגד בנימוס ובאופן מקצועי, גם מול מנהל. לא מתאים כשמדובר בהוראה בטיחותית או משפטית מחייבת, ובשיחה מאוד רשמית עדיף 'I have some concerns about...'."
+    },
+    "say_it_better": {
+      "plain": "We turned the feature on for everyone so more people would use it.",
+      "better": "We enabled the feature by default to drive adoption, and we should offer a clear way to opt out."
+    },
+    "questions": [
+      "Why did Google decide to make Gemini available by default for children and schools?",
+      "What evidence does the FTC cite to show that defaults matter?",
+      "What was the concession Google made in the settlement, and why was it significant?"
+    ],
+    "answers": [
+      "Executives felt Gemini was growing too slowly and saw children and students as future users. Few parents or schools switched the tool on voluntarily, so Google turned it on for them.",
+      "When Gemini was off by default, it stayed off for 99% of child-supervised accounts, and only 16,000 students used it out of 170 million students and teachers on Google's education workspace.",
+      "Google agreed to let schools use a version of search without Gemini. This was significant because the company had claimed for months that separating AI from search was technically impossible."
+    ],
+    "your_turn": "In two sentences, explain to a manager why setting a product default is a business decision with legal and reputational risks, using the Google case as your example.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+    "level": "C1",
+    "words": 799,
+    "minutes": 5,
+    "review": [
+      {
+        "date": "2026-12-25",
+        "phrase": "higher-stakes",
+        "meaning_he": "בעל השלכות גדולות יותר; כזה שטעות בו עולה ביוקר",
+        "example": "After the training, she was assigned to higher-stakes client presentations."
+      },
+      {
+        "date": "2026-12-26",
+        "phrase": "safety case",
+        "meaning_he": "מסמך מובנה שמנמק למה מערכת בטוחה לפעולה ואילו מגבלות ובקרות חלות עליה",
+        "example": "Please attach a safety case to the proposal before the launch review on Thursday."
+      },
+      {
+        "date": "2026-12-27",
+        "phrase": "valuation",
+        "meaning_he": "הערכת שווי של חברה",
+        "example": "The startup's valuation doubled after the new funding round."
+      },
+      {
+        "date": "2026-12-28",
+        "phrase": "barriers to entry",
+        "meaning_he": "חסמי כניסה לשוק שמקשים על מתחרים חדשים",
+        "example": "High compliance requirements create barriers to entry for early-stage competitors."
+      },
+      {
+        "date": "2026-12-29",
+        "phrase": "tipping point",
+        "meaning_he": "נקודת מפנה; הרגע שבו שינוי הופך לבלתי הפיך או למהיר",
+        "example": "We may be reaching a tipping point where most of our customers expect self-service support."
+      }
+    ]
+  },
+  "almanac": {
+    "word": "unprecedented",
+    "word_ipa": "/ʌnˈpresɪdentɪd/",
+    "word_meaning": "חסר תקדים, שלא נראה קודם לכן",
+    "word_example": "The company reported unprecedented growth in its first quarter of the new year.",
+    "quote": "מה שנעשה פעם, ייעשה שוב, ואין כל חדש תחת השמש.",
+    "quote_author": "",
+    "prompt": "מה דבר אחד שתרצה שהשנה החדשה תביא איתה, ומה אתה יכול לעשות השבוע כדי שזה יקרה?"
+  },
+  "weather": {
+    "max": 18,
+    "min": 9,
+    "rain": 0,
+    "code": 2
+  },
+  "date": "2027-01-01",
+  "date_he": "יום שישי, 1 בינואר 2027",
+  "number": 14
+}
