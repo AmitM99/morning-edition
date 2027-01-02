@@ -1,0 +1,624 @@
+{
+  "sections": [
+    {
+      "key": "front",
+      "title": "השער",
+      "title_en": "The Front Page",
+      "subtitle": "הסיפורים החשובים של הבוקר",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "ישראל וארה\"ב פתחו במבצע \"ברית אמת\" נגד איראן",
+          "body": "ישראל וארצות הברית פתחו בלילה שבין שישי לשבת במבצע \"ברית אמת\", גל תקיפות נרחב נגד יעדים ברחבי איראן. לפי מעריב, במכת הפתיחה ניסה חיל האוויר לחסל את המנהיג העליון מוג'תבא חמינאי ועוד בכירים במשטר ובמשמרות המהפכה. תוצאות התקיפה טרם התבררו. לפי דיווח ב\"ניו יורק טיימס\", מפקד משמרות המהפכה, אחמד וחידי, שהה לצד חמינאי בבונקר שהותקף במשהד. זמן קצר אחרי תחילת המערכה החלה איראן לשגר טילים לעבר ישראל.\n\nגורם צבאי בכיר אמר בתדרוך לכתבים כי אחרי מבצע \"שאגת הארי\" זיהתה ישראל שאיראן פועלת לשיקום תוכנית הגרעין, ולכן מטרות המערכה הן הגרעין, הנשק הכימי והחלשת המשטר. לפי ynet, התקיפה סוכמה בפגישה בין הנשיא טראמפ לראש הממשלה גדי איזנקוט במאר-א-לאגו, ופעולות ישראל בשבועיים האחרונים, ובהן חיסול רמטכ\"ל חיזבאללה בילאל אבו עיסא, שימשו הכנה למבצע. לדברי הגורם, התנאי המרכזי שהבשיל היה נכונותה של ארצות הברית לפעול.\n\nאיזנקוט אמר בהצהרה לאומה כי אחרי חודשים של משא ומתן הגיעו האמריקאים למסקנה שהמסלול הדיפלומטי מוצה, וכי איראן האיצה בינתיים את מאמציה להשיג יכולות גרעיניות. \"בשלה העת\", אמר. דובר צה\"ל טען כי משטר הטרור האיראני לא חדל לשאוף להשמיד את ישראל. בצה\"ל ציינו כי הירי האיראני לא הפתיע אותם.\n\nהמערכה תתנהל בשלבים: לפי הגורם הצבאי, בנק המטרות יורחב והפגיעה תעמיק, כולל בתשתיות ובגורמי ממשל. לפי ynet, \"הכול על השולחן\", גם יעדים כלכליים. ישראל הזהירה את חיזבאללה מהצטרפות למערכה, וצה\"ל נערך לתרחיש רב-זירתי ולגיוס מילואים לפי הצורך. מפקד פיקוד העורף הנחה לגייס את מלוא המילואים של הפיקוד.",
+          "tag": "איראן",
+          "sources": [
+            "מעריב",
+            "ynet"
+          ],
+          "url": "https://www.maariv.co.il/news/military/article-1404747",
+          "qr": true,
+          "topic": "ביטחון ומדיניות",
+          "flag": true,
+          "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1185070",
+          "image_data": ""
+        },
+        {
+          "headline": "פיקוד העורף: המשק עובר לפעילות הכרחית בלבד",
+          "body": "בעקבות מבצע \"ברית אמת\" הודיע פיקוד העורף כי המשק בכל הארץ עבר מפעילות מלאה לפעילות הכרחית בלבד. ההגבלות בתוקף מיום שבת, 2 בינואר, בשעה 01:00 ועד יום ראשון בשעה 20:00: אין פעילות חינוכית וחברתית, אין התקהלויות, ומקומות עבודה סגורים למעט משק חיוני. נמל התעופה בן גוריון נסגר ולא יתאפשרו טיסות נוסעים.\n\nהירי מאיראן הגיע למרכז הארץ. לפי מעריב, 40 בני אדם קיבלו טיפול רפואי אחרי שנחבלו בדרך לממ\"ד, ו-17 מהם פונו לבתי חולים. משרד הבריאות העביר את בתי החולים למתכונת חירום והורה להפסיק פעילות רפואית שאינה דחופה. פיקוד העורף ביקש מהציבור לוודא מהו המרחב המוגן הקרוב ולהימנע מנסיעות שאינן הכרחיות.",
+          "tag": "עורף",
+          "sources": [
+            "ynet",
+            "מעריב"
+          ],
+          "url": "https://www.ynet.co.il/news/article/ah3t7kdna",
+          "qr": false,
+          "topic": "ביטחון ומדיניות",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2027/01/02/ByrMl3SGQe/ByrMl3SGQe_100_65_520_293_0_medium.jpg"
+        },
+        {
+          "headline": "18 הרוגים בעזה ביום אחד; גינוי מהמשותפת",
+          "body": "ביום שישי נהרגו ברצועת עזה 18 בני אדם, לפי גורמים פלסטינים, המספר הגבוה ביותר ביום אחד מאז הקמת ממשלת איזנקוט. לפי ה\"גרדיאן\", בין ההרוגים לפחות שבעה בני משפחה אחת, בתקיפות על בניין דירות בשכונת תופאח שבעיר עזה. צה\"ל מסר כי חוסלו לפחות חמישה פעילי חמאס והג'יהאד האסלאמי, ובהם צלף שהשתתף בטבח 7 באוקטובר, וטען כי פעלו לשיקום יכולות תוך הפרת הסכם הפסקת האש.\n\nהרשימה המשותפת גינתה את מה שכינתה \"הטבח שביצע הצבא בתופאח\" והטילה אחריות על הממשלה. סגן נשיא הרשות הפלסטינית, חוסיין א-שייח', קרא לישראל לכבד את ההסכם. לפי מעריב, בשלושת השבועות האחרונים חוסלו בעזה כ-70 פעילי טרור.",
+          "tag": "עזה",
+          "sources": [
+            "ynet",
+            "וואלה",
+            "מעריב"
+          ],
+          "url": "https://www.ynet.co.il/news/article/byptclbmmg",
+          "qr": false,
+          "topic": "ביטחון ומדיניות",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2027/01/01/rJJxsUBG7l/rJJxsUBG7l_0_0_1240_698_0_medium.jpg"
+        },
+        {
+          "headline": "המדינה לבג\"ץ: רימוני הלם חדשים בהפגנות מוצאי שבת",
+          "body": "המדינה הודיעה לבג\"ץ כי במוצאי שבת תעדיף המשטרה להשתמש ברימוני הלם מסוג חדש, שאינם מתפרקים לחלקים, וזאת בתגובה לעתירת ח\"כ איתמר בן גביר נגד השימוש ברימונים בהפגנות. בשל מגבלות מלאי יעמדו לרשות השוטרים גם רימונים ישנים. בפרקליטות ביקשו לדחות את הבקשה לצו ארעי וטענו שאיסור עלול להגביר את החיכוך הפיזי ולהוביל לאמצעים פוגעניים יותר.\n\nהשופטת גילה כנפי-שטייניץ לא הוציאה צו ביניים, אך הזכירה למשטרה להשתמש ברימונים רק נגד מפירי סדר אלימים ולפי הנוהל. בן גביר מסר כי אם יישפך דם, האחריות על שופטי בג\"ץ. לפי וואלה, המשטרה נערכת גם לוונדליזם בתום ההפגנה, עם בלשים סמויים שיתעדו עבירות.",
+          "tag": "הפגנות",
+          "sources": [
+            "וואלה",
+            "מעריב"
+          ],
+          "url": "https://www.walla.co.il/news/israel/383968993",
+          "qr": false,
+          "topic": "פנים",
+          "flag": false,
+          "image": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1798366098331_walla-media-picture_3975x2650.webp"
+        },
+        {
+          "headline": "חוק ההסדרים: הסתדרות המורים והחקלאים יוצאים נגד האוצר",
+          "body": "טיוטת חוק ההסדרים של שרת האוצר לירן אבישר בן חורין כוללת שינוי במערכת החינוך: לפי התוכנית, משרד החינוך יהפוך ממפעיל לרגולטור, רשויות וגופים נוספים יוכלו להפעיל מוסדות חינוך במימון מלא בתנאי שילמדו ליבה ויקלטו ללא מיון, והתקצוב ייקבע לפי תלמיד. מזכ\"לית הסתדרות המורים, יפה בן דויד, כינתה זאת \"אסון חינוכי וחברתי\" והבטיחה להיאבק. ההנהגה החקלאית תקפה אף היא את החוק, בטענה שיפגע בענפי החלב, הביצים והפירות והירקות.\n\nבמקביל סוכם בין אבישר בן חורין לשרת החינוך עדי אלטשולר על הקטנת הכיתות ל-25 תלמידים והרחבת מודל החינוך המכיל. אלטשולר מתנגדת להכללת הפרטת ההעסקה בחוק ההסדרים.",
+          "tag": "חינוך",
+          "sources": [
+            "ynet",
+            "וואלה"
+          ],
+          "url": "https://www.ynet.co.il/news/article/hj2nz8smmx",
+          "qr": false,
+          "topic": "פנים",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2027/01/01/HkPlD8SGQg/HkPlD8SGQg_0_0_850_479_0_medium.jpg"
+        },
+        {
+          "headline": "הדמוקרטים: נחוקק לסיום המלחמה באיראן כבר בשבוע הבא",
+          "body": "הנהגת הדמוקרטים בקונגרס הודיעה כי תפעל כבר בתחילת השבוע הבא לחקיקה מחייבת שתסיים את המלחמה באיראן. מנהיג הדמוקרטים בבית הנבחרים, האקים ג'פריס, אמר כי ישתמשו בכל הכלים העומדים לרשותם, ומנהיג הדמוקרטים בסנאט, צ'אק שומר, מסר כי דרש ממזכיר המדינה רוביו סיום מיידי של הלחימה. ראש סגל הבית הלבן, סטיבן מילר, השיב כי הדמוקרטים מנסים לכפות על ארה\"ב להיכנע, וטען שטראמפ הסיר סיווג ממידע על מאמץ איראני להתנקש באנשי ציבור אמריקנים.\n\nביום ראשון יושבע הקונגרס החדש, והדמוקרטים יחזיקו ברוב בשני הבתים לראשונה מאז חזרתו של טראמפ לבית הלבן. כדי להתגבר על וטו נשיאותי יידרש רוב של שני שלישים בכל בית, ולכן יזדקקו הדמוקרטים גם לקולות רפובליקנים.",
+          "tag": "ארה\"ב",
+          "sources": [
+            "ynet",
+            "וואלה עולם"
+          ],
+          "url": "https://www.ynet.co.il/news/article/hysehtrgxe",
+          "qr": false,
+          "topic": "בעולם",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/04/SJi1lauaGl/SJi1lauaGl_0_0_850_479_0_medium.jpg"
+        },
+        {
+          "headline": "מכתב המודיעין: קובה מפתחת כטב\"מים, אך אין איום מיידי",
+          "body": "סוכנויות המודיעין האמריקניות מסרו לקונגרס כי קובה מפתחת כטב\"מים לפחות מאז 2023 והאיצה את המאמץ בשנה האחרונה, כדי להגן על עצמה מפני פעולה צבאית אמריקנית. המכתב, שנשלח ארבעה ימים אחרי התקיפה האמריקנית בהוואנה, אינו מצביע על איום מיידי על ארה\"ב, ולפיו קובה תלויה בעיקר בסין וגם במדינות אחרות ברכיבים מתקדמים.\n\nטראמפ אישר כי תודרך על מודיעין ישראלי שלפיו הכטב\"מים עלולים לאיים על אחוזתו במאר-א-לאגו, ורויטרס דיווחה כי לפי המידע איראן העבירה כטב\"מים לקובה. טהרן הכחישה. קובה הכחישה שיש לה נשק התקפי, ונשיאה דיאס-קאנל כינה את התקיפה \"פשע בינלאומי\". מנהל מתחם תעשייה צבאית בקובה הודה שיוצרו בו כטב\"מים, לטענתו למטרות הגנה בלבד.",
+          "tag": "קובה",
+          "sources": [
+            "ynet",
+            "וואלה עולם"
+          ],
+          "url": "https://www.ynet.co.il/news/article/rjh5y8hg7x",
+          "qr": false,
+          "topic": "בעולם",
+          "flag": false,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/HkoH1q1z7g/HkoH1q1z7g_0_0_1203_678_0_medium.jpg"
+        }
+      ],
+      "box": null,
+      "channels": [
+        {
+          "text": "חבר הפרלמנט האיראני אברהים עזיזי הצהיר כי כל הנכסים האמריקאיים והישראליים הם מעתה מטרות, ללא מגבלה גיאוגרפית.",
+          "channel": "אבו עלי אקספרס"
+        },
+        {
+          "text": "לפי הערוץ, יותר מ-20 ערים באיראן הותקפו, ובשעה האחרונה דווח על 150 עד 200 תקיפות, בהן מתקני גרעין ואתרים הקשורים לנשק כימי.",
+          "channel": "העולם הערבי בטלגרם"
+        },
+        {
+          "text": "שרת המורשת והחוסן הלאומי שירה שפירא מסרה כי שוחחה עם השר לביטחון הפנים יאיר גולן בעקבות מעצרו של האח השכול יעקב מצלוואי בביקורה ברמלה.",
+          "channel": "עמית סגל"
+        }
+      ],
+      "also": [
+        {
+          "text": "ארה\"ב השתמשה לראשונה מול איראן בפצצה הלא-גרעינית הגדולה ביותר בארסנל שלה, שהוטלה על אי של משמרות המהפכה.",
+          "source": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hkmo2abfml"
+        },
+        {
+          "text": "טראמפ והגסת' טוענים כי איראן תכננה מתקפה כימית על אזרחים בארה\"ב, ומציגים זאת כחלק מהנימוקים לחידוש המערכה.",
+          "source": "וואלה עולם",
+          "url": "https://www.walla.co.il/news/world/383969045"
+        },
+        {
+          "text": "המל\"ל מזהיר מניסיונות של איראן וגורמי טרור נוספים לפגוע ביעדים ישראליים ויהודיים ברחבי העולם כבר בטווח המיידי.",
+          "source": "וואלה עולם",
+          "url": "https://www.walla.co.il/news/world/383969056"
+        },
+        {
+          "text": "הרב ברוך אבוחצירא, ה\"באבא ברוך\", בנו של הבאבא סאלי, הלך לעולמו בגיל 85.",
+          "source": "וואלה",
+          "url": "https://www.walla.co.il/news/israel/383969016"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "המעבדה",
+      "title_en": "The Lab",
+      "subtitle": "טכנולוגיה, AI ודאטה",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "פריצה לגוגל: קוד של שני מודלי ג'מיני נגנב",
+          "body": "גוגל חשפה ביום שלישי כי האקר, שזהותו אינה ידועה, חדר ב-24 וב-25 בדצמבר לסביבת בדיקות בענן שלה והעתיק קוד השייך לגרסאות של שני מודלי ג'מיני: Gemini 4 Hydrogen ו-Gemini 4 Carbon. לפי החברה, ההאקר ניצל חולשה הקשורה לפרטי ההזדהות של עובד, וגישתו נחסמה. לא נמצאו עדויות לשינוי במודלים, לחשיפת מידע של משתמשים או לחשיפת נתוני האימון. אלפבית, החברה האם, דיווחה על האירוע לרשות ניירות הערך האמריקנית כאירוע סייבר מהותי.\n\nהשאלה המרכזית שנותרה פתוחה היא אם נגנבו גם משקולות המודלים, הפרמטרים שמגלמים את תוצרי האימון. גוגל לא מסרה זאת. קוד מקור עלול לחשוף סודות מסחריים, אך לא בהכרח מאפשר לשחזר יכולות של מודל מאומן. משקולות, לעומת זאת, עשויות לסייע למתחרים לשחזר חלק ניכר מהן. Carbon מדאיג במיוחד בשל יכולותיו בתחום הסייבר, ולכן גוגל הגבילה בתחילה את הגישה אליו.\n\nסינתיה קייזר, בכירה לשעבר בחטיבת הסייבר של ה-FBI, אמרה ל\"פייננשל טיימס\" שסין ורוסיה הן היעדים הסבירים להגעת הקוד, אך אין ראיות שקושרות מדינה לפריצה. לפי רויטרס, גם אנתרופיק סיכלה השבוע ניסיונות חדירה דומים. מנכ\"ל החברה, דריו אמודיי, הודה שמערך האבטחה שלה זקוק לחיזוק ושההגנה תלויה לעיתים גם במזל.\n\nגוגל משתפת פעולה עם רשויות האכיפה, ולפי ה\"פייננשל טיימס\" גם ה-FBI מעורב בחקירה. מומחים ששוחחו עם רויטרס העריכו שזה רק עניין של זמן עד שייחשפו מקרים נוספים. אמודיי קרא לחברות להשקיע באבטחה גם במחיר האטת הפיתוח, ותמך עקרונית בחקיקה שתתנה הקצאת כוח מחשוב בעמידה בתקני אבטחה.",
+          "tag": "סייבר",
+          "sources": [
+            "ynet דיגיטל"
+          ],
+          "url": "https://www.ynet.co.il/digital/technews/article/byyncffg7l",
+          "qr": true,
+          "flag": true,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/05/23/r1jamGkeMg/r1jamGkeMg_0_0_1280_720_0_medium.jpg"
+        },
+        {
+          "headline": "האוצר מציע מכרזים לחיבור חוות שרתים לחשמל",
+          "body": "טיוטת חוק ההסדרים של משרד האוצר מציעה לשנות את אופן חלוקת היתרי החיבור לחשמל לחוות שרתים בישראל. במקום השיטה הנהוגה עד היום, \"כל הקודם זוכה\", המטה לבינה מלאכותית יערוך מכרזים. בין השיקולים: מחיר חשמל גבוה מהרגיל, יעילות אנרגטית, תרומה למשק המקומי ומניעת ריכוזיות. הטיוטה אינה מפרטת את משקלם של הקריטריונים. גם חוות שקיבלו אישור חיבור אך טרם קמו יידרשו לעמוד בתנאים.\n\nהרקע הוא ביקוש גדול שפוגש מגבלות של משק החשמל. רשות החשמל תקבע את הכמות הכוללת של החוות, והחלטה שפרסמה קבעה 3.3 ג'יגה עד 2035. חוות שירצו לרכוש חשמל במנותק מהרשת, או שלא ישרתו בעיקר את המשק המקומי, יידרשו להיתר יצוא גז, כך לפי גלובס.",
+          "tag": "תשתיות",
+          "sources": [
+            "גלובס טכנולוגיה"
+          ],
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569977#utm_source=RSS",
+          "qr": false,
+          "flag": false,
+          "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1783598412/one%20time%20use%20only/shutterstock_2732878875_niy5qf.jpg"
+        },
+        {
+          "headline": "אנתרופיק: שלחנו בטעות נתוני שיחות ומיקום לצד שלישי",
+          "body": "אנתרופיק הודתה כי שלחה \"שלא במתכוון\" לחברת מניעת ההונאות Sift כותרות של שיחות עם קלוד ונתוני מיקום, במשך יותר משנתיים. לפי החברה, Sift לא זקוקה לכל המידע הזה והוא לא היה צריך להישלח. ההודעה מגיעה ימים אחרי שאנתרופיק הסירה מאפליקציית שולחן העבודה מודול שאסף ברקע מידע על מכשירי משתמשים.\n\nההעברה כללה כותרות של שיחות, פרויקטים ותוצרים, וחלה על משתמשים בכל התוכניות בין יוני 2024 לדצמבר 2026. לדברי החברה, כותרות כאלה עשויות לצטט הנחיות מילה במילה. נתוני מיקום מהאפליקציה בנייד הועברו בין ספטמבר 2025 ליולי 2026 אצל מי שאישר גישה למיקום. אנתרופיק פועלת עם Sift למחיקת המידע, ולדבריה קיבלה ממנה הבטחה שאינה משתמשת בו לאימון. ה-CTO של החברה, ראהול פטיל, הודיע על פרסום עקרונות פרטיות ועל ביקורת על ספקים ועל איסוף הנתונים.",
+          "tag": "פרטיות",
+          "sources": [
+            "The Verge"
+          ],
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        }
+      ],
+      "box": {
+        "title": "קריירה",
+        "text": "בראיונות למשרה ראשונה חשוב לא פחות להראות איך חשבת מאשר מה בנית. הכן שני פרויקטים קטנים, ובכל אחד הסבר קצר על הבעיה, על הבחירות שעשית ועל מה היית משפר. בנוסף, תרגל להסביר החלטה טכנית בשפה פשוטה למי שאינו איש מקצוע, כי זו מיומנות שמעסיקים בתחומים האלה מחפשים."
+      },
+      "channels": null,
+      "also": []
+    },
+    {
+      "key": "economy",
+      "title": "הכלכלן",
+      "title_en": "The Ledger",
+      "subtitle": "מה קרה בכלכלה, ומושג אחד ללמוד",
+      "numbered": false,
+      "stories": [
+        {
+          "headline": "האוצר הגיש את טיוטת חוק ההסדרים ל-2027–2028",
+          "body": "שרת האוצר לירן אבישר בן חורין העבירה ביום שישי את טיוטת חוברת ההחלטות של חוק ההסדרים ליועצת המשפטית לממשלה. לפי ynet, המסמך משתרע על כ-670 עמודים וכולל כ-100 הצעות חקיקה. בין השאר: צמצום ימי מילואים לצד תגמול גבוה יותר למשרתים, הפחתת מכסים על יבוא פירות וירקות, העברת הפעלת הרכבות למפעילים שייבחרו במכרזים והפרשה לפנסיה כבר מיום העבודה הראשון.\n\nחוק ההסדרים מלווה את תקציב המדינה ומרכז את הרפורמות המבניות, והפעם הוא מצורף לתקציב 2027–2028. באוצר מציגים את הטיוטה כתוכנית כלכלית לשנתיים הקרובות, שבבסיסה אחריות פיסקלית וייצוב החוב הלאומי לשמירה על אמון השווקים. לפי האוצר, המהלכים בתחום המזון יחסכו כמיליארד שקל בפירות וירקות וכ-1.5 מיליארד שקל בענף החלב. גלובס מדווח שביטול תקופת ההמתנה של שישה חודשים בהפרשות לפנסיה נועד לסייע בעיקר לעובדים צעירים ובעלי שכר נמוך.\n\nבן חורין אמרה כי \"הציבור העובד והמשרת ישרת פחות ויקבל יותר\". מנגד, הפרשן סבר פלוצקר כתב ב-ynet שהטיוטה נראית כאסופה מבולגנת של רעיונות, שחלקם שייכים למשרדים אחרים. לדבריו, פירוק משרד החינוך והפרטת הרכבת מחייבים דיון ציבורי מעמיק, והוא הזכיר שהפרטת רכבות נכשלה בבריטניה וביזור החינוך כשל בארצות הברית.\n\nהממשלה צפויה לאשר את החוק בעוד כחודש, ולאחריה הכנסת. פלוצקר מזהיר שהזמן הקצר לאישור התקציב משדר חיפזון. גורם באוצר אמר שביטולי הפטורים שהמליצה ועדת השלושה, ובהם מיסוי קרנות השתלמות והשכרת דירות מהשקל הראשון, ייכללו בחוק, אך בנוסח הנוכחי הם מופיעים בשורה אחת בלבד.",
+          "tag": "חוק ההסדרים",
+          "sources": [
+            "ynet כלכלה",
+            "גלובס"
+          ],
+          "url": "https://www.ynet.co.il/economy/article/byrfgbszml",
+          "qr": true,
+          "flag": true,
+          "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/SJ6uzQhemg/SJ6uzQhemg_0_0_1280_721_0_cid_3_medium.jpg"
+        },
+        {
+          "headline": "חשבונות האנרגיה בבריטניה זינקו ב-26%",
+          "body": "מחירי האנרגיה למשקי בית בבריטניה עלו ב-26% מה-1 בינואר, עם כניסת תקרת המחיר החדשה של הרגולטור Ofgem לתוקף. לפי BBC, העלייה משקפת את התייקרות הגז הסיטונאי, שנבעה בעיקר מהמלחמה באיראן. משק בית טיפוסי ששולם בהוראת קבע ישלם 2,166 פאונד בשנה במקום 1,723, אם המחירים יישארו כך לאורך שנה. התקרה חלה על מחיר היחידה ולא על החשבון הכולל, והיא נקבעת אחת לשלושה חודשים.\n\nהממשלה תעביר תשלום חד-פעמי של 100 פאונד לכ-20 מיליון משקי בית בדרגות ארנונה A עד D. ארגון Energy UK, המייצג את הספקים, טען שהמהלך מכוון טוב אך ממוקד גרוע. חברת הייעוץ Cornwall Insight צופה שבאפריל החשבונות ירדו בפחות מ-1%, כך שהמחירים יישארו קרובים לשיא מאז 2023.",
+          "tag": "אנרגיה",
+          "sources": [
+            "BBC Business",
+            "The Guardian Business"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "headline": "מתקפת סייבר עלתה ל-Woolworths מיליארד דולר אוסטרלי",
+          "body": "רשת הסופרמרקטים הגדולה באוסטרליה, Woolworths, מסרה כי מתקפת סייבר גרמה לה להפסדים של מיליארד דולר אוסטרלי (כ-647 מיליון דולר אמריקאי) בין 8 ל-30 בדצמבר. לפי BBC, בתחילת החודש נחשף מאגר עם פרטי 14 מיליון לקוחות. ימים אחר כך זוהתה פעילות לא מורשית נוספת, והחברה סגרה את אתרי המכירה המקוונת שלה. ההפסד הכבד ביותר נרשם בשבוע שלפני חג המולד, כשהביקוש היה בשיאו והזמינות מוגבלת.\n\nכ-860 מיליון מהסכום קשורים למכירות מזון באוסטרליה, ועוד 80 מיליון לרשת Big W. החנויות הפיזיות נשארו פתוחות, אך הפרעות בהפצה הותירו מדפים ריקים, בעיקר באזורים מרוחקים. החברה מעריכה שהקנייה המקוונת תחזור לפעול עד סוף ינואר.",
+          "tag": "סייבר",
+          "sources": [
+            "BBC Business"
+          ],
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "qr": false,
+          "flag": false,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+        }
+      ],
+      "box": {
+        "title": "מושג היום",
+        "term": "תקרת מחיר",
+        "text": "תקרת מחיר היא הגבלה שהרגולטור קובע על המחיר המרבי שמותר לגבות עבור מוצר או שירות. בבריטניה, תקרת Ofgem חלה על מחיר יחידת החשמל והגז למשקי בית בתעריף משתנה, ולא על החשבון הכולל, ולכן הוצאתו של משק בית תלויה גם בצריכה שלו. כשהתקרה עלתה ב-26%, משק בית טיפוסי צפוי לשלם 2,166 פאונד בשנה במקום 1,723."
+      },
+      "channels": null,
+      "also": []
+    },
+    {
+      "key": "sports",
+      "title": "היציע",
+      "title_en": "The Bleachers",
+      "subtitle": "ברצלונה, ליגת האלופות, בית\"ר ירושלים וליגת העל",
+      "numbered": false,
+      "tables": [
+        {
+          "title": "ליגת העל",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "מכבי ת\"א",
+              "played": 16,
+              "pts": 40,
+              "gd": 30,
+              "mine": false
+            },
+            {
+              "pos": 2,
+              "team": "הפועל ת\"א",
+              "played": 16,
+              "pts": 31,
+              "gd": 16,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "מכבי נתניה",
+              "played": 16,
+              "pts": 29,
+              "gd": 13,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "הפועל ב\"ש",
+              "played": 16,
+              "pts": 29,
+              "gd": 5,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "מכבי חיפה",
+              "played": 16,
+              "pts": 28,
+              "gd": 6,
+              "mine": false
+            },
+            {
+              "pos": 6,
+              "team": "בית\"ר ירושלים",
+              "played": 16,
+              "pts": 28,
+              "gd": 4,
+              "mine": true
+            }
+          ]
+        },
+        {
+          "title": "לה ליגה",
+          "rows": [
+            {
+              "pos": 1,
+              "team": "ברצלונה",
+              "played": 18,
+              "pts": 51,
+              "gd": 53,
+              "mine": true
+            },
+            {
+              "pos": 2,
+              "team": "ריאל מדריד",
+              "played": 18,
+              "pts": 43,
+              "gd": 33,
+              "mine": false
+            },
+            {
+              "pos": 3,
+              "team": "אתלטיקו מדריד",
+              "played": 18,
+              "pts": 38,
+              "gd": 17,
+              "mine": false
+            },
+            {
+              "pos": 4,
+              "team": "בטיס",
+              "played": 17,
+              "pts": 31,
+              "gd": 4,
+              "mine": false
+            },
+            {
+              "pos": 5,
+              "team": "סביליה",
+              "played": 17,
+              "pts": 29,
+              "gd": 9,
+              "mine": false
+            }
+          ]
+        }
+      ],
+      "board": [
+        {
+          "team": "ברצלונה",
+          "last": {
+            "comp": "ליגה ספרדית",
+            "home": "ברצלונה",
+            "away": "ריאל סוסיאדד",
+            "date": "19.12",
+            "time": "22:00",
+            "hs": 3,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגה ספרדית",
+            "home": "אספניול",
+            "away": "ברצלונה",
+            "date": "02.01",
+            "time": "22:00",
+            "tv": "ערוץ ONE"
+          }
+        },
+        {
+          "team": "בית\"ר ירושלים",
+          "last": {
+            "comp": "ליגת העל Winner",
+            "home": "בית\"ר ירושלים",
+            "away": "בני סכנין",
+            "date": "29.12",
+            "time": "20:00",
+            "hs": 2,
+            "as": 0
+          },
+          "next": {
+            "comp": "ליגת העל Winner",
+            "home": "מכבי פ\"ת",
+            "away": "בית\"ר ירושלים",
+            "date": "02.01",
+            "time": "19:30",
+            "tv": "ספורט 3"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "title": "ברצלונה",
+          "updates": [
+            {
+              "text": "לקראת הדרבי מול אספניול: האנזי פליק אמר במסיבת העיתונאים שאריק גרסיה זמין למשחק. לדבריו הוא סבל בימים האחרונים מכמה בעיות, התאמן בנפרד ונשאר אופציה. בארסה מאניה מצטטת את קרלוס מונפור, שלפיו גרסיה חולה ולא ייפתח בהרכב.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "לפי בארסה מאניה, לא ברור אם לאמין ימאל יפתח מול אספניול, אבל הוא כשיר לשחק.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "בבארסה מאניה הציגו את רוברטו פרננדס, חלוץ אספניול בן ה-24 שנמצא בכושר הטוב בקריירה שלו: 9 שערים ובישול אחד ב-17 הופעות בהרכב, שער בממוצע כל 164 דקות.",
+              "source": "בארסה מאניה"
+            },
+            {
+              "text": "איקר קסיאס סיפר בתוכנית היוטיוב שלו שצ'אבי סיפר לו שיש במחלקת הנוער של ברצלונה שחקן שהוא אפילו טוב יותר מלאמין ימאל ושעוד לא ערך בכורה בבוגרים. קסיאס לא חשף את שמו, והוסיף שהוא מקנא בברצלונה על האמון שהיא נותנת לשחקנים שעולים מלה מאסיה.",
+              "source": "ONE, בארסה מאניה"
+            }
+          ]
+        },
+        {
+          "title": "בית\"ר ירושלים",
+          "updates": [
+            {
+              "text": "לקראת המשחק בפתח תקווה: יוג'ין אנסה, שנפצע בעינו במשחק מול סכנין, סובל מחבלה ויחמיץ אותו. לפי BeitarNews, בריאן קארבלי צפוי לחזור למרכז ההגנה, וירדן שועה, אלכסיס סרנה ומיגל סילבה ימשיכו להיעדר.",
+              "source": "beitarfans, BeitarNews"
+            },
+            {
+              "text": "אלמוג כהן התלבט לגבי ההרכב בעקבות המלצות הצוות הרפואי ונתוני העומסים, בעיקר לגבי ירדן כהן, דניאל וורקו ואורי עזו, לקראת משחק שלישי בתוך שבוע. איש מהם לא היה משחק יותר מ-60 דקות. אם וורקו לא היה פותח, תומר יוספי היה חוזר להרכב, וגורפינקל, שכבש בבכורתו מול סכנין, היה בכוננות.",
+              "source": "BeitarNews, beitarfans"
+            },
+            {
+              "text": "לפי ספורט 5, קמילו דוראן, מלך השערים של הליגה הסקוטית, הוצע לבית\"ר ירושלים. הוא מעורב ב-29 שערים ב-30 משחקים, שחקן נבחרת קולומביה ושווה 16 מיליון יורו.",
+              "source": "beitarfans, HaMenorahBeitar"
+            },
+            {
+              "text": "עידן ורד, קפטן בית\"ר לשעבר, הודיע רשמית על פרישה מכדורגל בגיל 37.",
+              "source": "BeitarNews, HaMenorahBeitar"
+            }
+          ]
+        },
+        {
+          "title": "ליגת העל",
+          "updates": [
+            {
+              "text": "בעקבות פתיחת המבצע באיראן במהלך הלילה ושינוי מדיניות ההתגוננות של פיקוד העורף, כל משחקי ליגת העל ליום שבת בוטלו. משרד התרבות והספורט הודיע שכל אירועי הספורט בכל הענפים מבוטלים עד לשינוי ההנחיות, שתקפות לפחות עד מחר ב-20:00. מועדים חלופיים טרם נקבעו.",
+              "source": "ynet ספורט, ONE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "curious",
+      "title": "עוד משהו",
+      "title_en": "Odds & Ends",
+      "subtitle": "ידיעות מעניינות שלא תמצא בכותרות",
+      "numbered": true,
+      "stories": [
+        {
+          "headline": "שברי עץ בני 4,300 שנה מחדשים חיפוש בהר אררט",
+          "body": "משלחת מחקר בין-לאומית מדווחת על שברי עץ בני כ-4,300 שנה ועל תבניות תת-קרקעיות המזכירות מבנה מעשה ידי אדם, בגבעה באזור הר אררט שבמזרח טורקיה. לדברי חברי המשלחת, הממצאים מעניקים תנופה חדשה לחיפוש אחר תיבת נח.\n\nהחיפוש נשען על תצלום מ-1949: מטוס סיור אמריקני, שטס סמוך לגבול עם בריה\"מ, צילם כשני קילומטרים ממערב לפסגה צורה כהה ומוארכת, בעלת מתאר מלבני לכאורה. כבר אז נשאלה השאלה אם זו תופעת טבע או מבנה שבנה אדם.\n\nבריאיון לאפוק התייחסו חברי המשלחת גם לטענות מבקריהם.\n\nלדבריהם, המבחן המכריע של המחקר צפוי בקיץ הקרוב.",
+          "tag": "ארכיאולוגיה",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/history/638052/",
+          "qr": true,
+          "flag": true,
+          "image": ""
+        },
+        {
+          "headline": "מחקר: כל אדם מתיש במעגל החברתי קשור להזדקנות מהירה",
+          "body": "מחקר חדש קושר בין מספר האנשים המתישים במעגל החברתי לקצב הזדקנות ביולוגית: על פי הממצאים, כל אדם כזה נוסף נקשר להזדקנות מהירה יותר.\n\nהתוצאה מנוגדת לתפיסה המקובלת, שלפיה קשרים חברתיים מגנים על הבריאות. בדוח מ-2023 תיאר ראש שירותי בריאות הציבור בארה\"ב, ד\"ר ויווק מרת'י, בדידות ובידוד חברתי כבעיה של ממש בבריאות הציבור. מטא-אנליזה מ-2010 מצאה שלבעלי קשרים חזקים היה סיכוי גבוה בכ-50 אחוז להישאר בחיים בתקופת המעקב. המחקר החדש מפנה את תשומת הלב לאיכות הקשרים ולא רק לכמותם.",
+          "tag": "בריאות",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/science-and-technology/630109/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        },
+        {
+          "headline": "חוק ברוקס: תוספת עובדים לפרויקט מאחר רק מאטה אותו",
+          "body": "כשפרויקט נקלע לפיגור, הפתרון שנראה מתבקש הוא להוסיף עובדים. חוק ברוקס מתאר מה קורה בפועל: במקום להאיץ, התוספת מאטה את העבודה.\n\nהסיבה, כפי שמתואר באפוק, היא שהעובדים הוותיקים נדרשים להסביר למצטרפים כיצד המערכת בנויה, מה כבר נוסה, מדוע התקבלו החלטות מסוימות ואילו חלקים מסוכן לשנות. זמנם מוסט מהעבודה עצמה, והפרויקט מתקדם לאט יותר.",
+          "tag": "ניהול",
+          "sources": [
+            "אפוק"
+          ],
+          "url": "https://epoch.org.il/psychology/632024/",
+          "qr": false,
+          "flag": false,
+          "image": ""
+        }
+      ],
+      "box": null,
+      "channels": null,
+      "also": []
+    }
+  ],
+  "english": {
+    "title": "The Year Software Learned to Loop",
+    "standfirst": "Simon Willison's review of 2026 argues that one simple pattern, AI tools running in a loop toward a goal, reshaped programming, company budgets and the business of the AI labs.",
+    "why_read_he": "מאמר שמסביר איך \"סוכני AI\" באמת עובדים ולמה קוד הפך למנוע הכסף של חברות ה-AI, עם אוצר מילים עסקי שימושי.",
+    "topic": "AI",
+    "paragraphs": [
+      "Simon Willison has made a habit of taking stock of the AI industry each New Year, and his verdict on 2026 is blunt: it was extraordinary. In his telling, the labs found a business model, agents became a genuinely useful kind of software, and writing code by hand stopped being the default. The thread running through his review is a deceptively plain idea, which he sums up as tools in a loop.",
+      "The idea is easy to state and worth understanding properly. According to Willison, an agent is a language model that uses tools, such as a code editor or a test runner, over and over to reach a goal. After each step it looks at the result and decides what to do next. What matters most is not raw cleverness but staying on target across many rounds of conversation. An agent that forgets its goal halfway through produces poor results, and one that keeps hold of it becomes dependable. Willison traces the first reliable models of this kind to November 2025, when they could drive coding tools well enough to become daily companions for engineers.",
+      "Since then, he argues, the models have climbed through three stages. The first were agent-class models. Next came goal-class models, which can reach an objective by sheer persistence if given the right tools. The newest are what he calls imagination-class models, defined in his words as systems where \"if you can imagine software, and it's possible to build, they can build it for you.\" His own [[backlog]] of ambitious projects, he says, has been falling like dominoes. In one example, he asked a model to test whether Wales's Brecon Beacons would fit inside the Grand Canyon. After some follow-up prompts he got a detailed 3D tool, and it was better than what he had pictured, because the model made creative decisions along the way.",
+      "The change in daily work was abrupt. Willison quotes Andrej Karpathy, who wrote in February that \"coding agents basically didn't work before December and basically work since.\" Individual developers spent the winter getting to grips with the new tools, and from February companies began to follow. That month StrongDM [[came out of stealth]] with a radical approach in which humans neither write nor read the code. Willison treats this as raising the hardest question of the year: if nobody reads the code, how can you confidently put it [[in production]]? Verification, he says, remains one of the most interesting unsolved problems.",
+      "The shift also exposed a split among developers. One group, which includes Willison, loves solving problems by building software and will take any route to a good result. The other loves the craft of writing the code itself. Jeremy Scheff described the old bargain: clients brought tricky puzzles, and \"they needed us.\" For that second group, watching agents do the work brings what Adam Leventhal named Deep Blue, a mix of discomfort and dread. Willison says he has mostly moved past it, because he has never felt so intellectually challenged, and he compares the experience to being handed a jetpack with no manual.",
+      "Why did code become the labs' business model? Willison's explanation is concrete. Code can be checked automatically: does it compile, and do the tests pass? That makes it ideal for a training method in which the model's output is scored against a verifiable result and good behaviour is reinforced. Code also turned out to be the most commercially valuable use of these models. Anthropic's [[head start]] with Claude Code, he writes, produced the fastest organic revenue growth of any company in history. According to its IPO prospectus, its run-rate revenue rose from $1bn in January 2025 to $9bn a year later and $81bn by October, and the company went public at a valuation of $1.5 trillion.",
+      "The spending side was messier. Companies encouraged staff to use as many tokens as possible so they would learn the tools, a trend Willison calls tokenmaxxing, and some received surprise monthly bills of a million dollars. Many then introduced per-employee [[budget caps]]. Willison notes that Uber's cap of $1,500 per employee per tool shows how much value even cost-cutting firms believed they were getting. OpenAI, he says, was [[caught flat-footed]]: it shut down its Sora video platform in March to redirect computing power to Codex, and Google DeepMind turned its attention to code in August. Willison had already argued in May that the two leaders had found [[product-market fit]].",
+      "The economics look different for individuals. Willison pays $200 a month each to OpenAI and Anthropic, yet estimates that on just two of his machines he would have run up at least $25,000 in API charges this year. His conclusion is that large companies have to pay the [[sticker price]], while the generous subscription deals are reserved for individuals. Meanwhile, open-weight models that run on your own hardware trail the closed frontier by only three to six months, and agent swarms, where a model splits a task into many sub-tasks for other models, are producing striking results, though they burn through tokens. The loop, it seems, is only getting bigger."
+    ],
+    "vocab": [
+      {
+        "phrase": "backlog",
+        "pos": "noun",
+        "meaning_he": "רשימת משימות או פרויקטים שנצברו וממתינים לטיפול",
+        "example": "Our backlog has grown to 60 tickets, so we need to prioritise before the sprint starts.",
+        "n": 1
+      },
+      {
+        "phrase": "came out of stealth",
+        "pos": "phrasal verb (past)",
+        "meaning_he": "יצאה ממצב חשאי וחשפה לראשונה את המוצר או החברה לציבור",
+        "example": "The startup came out of stealth last week with a tool for forecasting demand.",
+        "n": 2
+      },
+      {
+        "phrase": "in production",
+        "pos": "prepositional phrase",
+        "meaning_he": "פועל בסביבה החיה, אצל משתמשים אמיתיים (ולא רק בבדיקות)",
+        "example": "We can't push this change in production until QA has signed it off.",
+        "n": 3
+      },
+      {
+        "phrase": "head start",
+        "pos": "noun",
+        "meaning_he": "יתרון התחלתי, זה שהתחיל קודם ולכן מקדים את המתחרים",
+        "example": "Our early pilot gave us a head start over competitors in this segment.",
+        "n": 4
+      },
+      {
+        "phrase": "budget caps",
+        "pos": "noun",
+        "meaning_he": "תקרות תקציב, מגבלה על הסכום שמותר להוציא",
+        "example": "Finance has introduced budget caps on cloud spending for each team.",
+        "n": 5
+      },
+      {
+        "phrase": "caught flat-footed",
+        "pos": "idiom (adjective phrase)",
+        "meaning_he": "נתפס לא מוכן, הופתע",
+        "example": "The sudden change in regulation caught us flat-footed, and we had to rework the plan.",
+        "n": 6
+      },
+      {
+        "phrase": "product-market fit",
+        "pos": "noun",
+        "meaning_he": "התאמת מוצר לשוק, מצב שבו יש ביקוש אמיתי למוצר",
+        "example": "Before we hire more sales staff, we should confirm we have product-market fit.",
+        "n": 7
+      },
+      {
+        "phrase": "sticker price",
+        "pos": "noun",
+        "meaning_he": "מחיר מחירון, המחיר המלא לפני הנחות",
+        "example": "No enterprise client pays the sticker price, so let's prepare a discount range.",
+        "n": 8
+      }
+    ],
+    "phrase_of_day": {
+      "phrase": "get to grips with",
+      "meaning_he": "להתחיל להבין ולשלוט בנושא או בכלי חדש",
+      "example": "It took the team a few weeks to get to grips with the new reporting tool.",
+      "note_he": "מתאים לשיחות ומיילים בעבודה כשמדברים על לימוד נושא מורכב. פחות מתאים לדברים פשוטים שלא דורשים מאמץ, ובאנגלית אמריקאית נפוץ יותר \"get a handle on\"."
+    },
+    "say_it_better": {
+      "plain": "We didn't expect the new rule and we weren't ready.",
+      "better": "The new rule caught us flat-footed, so we're now drafting a response plan."
+    },
+    "questions": [
+      "According to Willison, what makes an agent useful rather than error-prone?",
+      "Why is code such a good target for training these models, and how did this affect the AI labs' business?",
+      "What happened with company AI spending in 2026, and what does Uber's cap suggest?"
+    ],
+    "answers": [
+      "Its ability to drive tools in a loop toward a goal over many rounds without losing track of that goal.",
+      "Code can be verified automatically (does it compile, do tests pass), so good results can be reinforced during training. It was also the most commercially valuable use, which drove Anthropic's rapid revenue growth.",
+      "Spending went from a footnote to a serious expense, with some surprise million-dollar monthly bills, followed by per-employee caps. Uber's $1,500 cap suggests that even cost-cutting firms saw real value."
+    ],
+    "your_turn": "In two sentences, explain to your manager what an AI agent is (tools in a loop) and name one task in your field where it could help.",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "level": "C1",
+    "words": 849,
+    "minutes": 6,
+    "review": []
+  },
+  "almanac": {
+    "word": "pragmatic",
+    "word_ipa": "/præɡˈmætɪk/",
+    "word_meaning": "פרגמטי, מעשי: מתמקד במה שעובד בפועל ולא בתיאוריה או בעקרונות מופשטים",
+    "word_example": "Given the tight deadline, we chose a pragmatic solution that covers the core needs first.",
+    "quote": "הדבר היחיד שעלינו לפחד ממנו הוא הפחד עצמו. (תרגום מאנגלית; מתוך נאומו הפתיחה של פרנקלין ד. רוזוולט, 4 במרץ 1933)",
+    "quote_author": "Franklin D. Roosevelt",
+    "prompt": "איזו החלטה קטנה ומעשית תוכל לקבל היום, שתקדם אותך לאורך השנה?"
+  },
+  "weather": {
+    "max": 20,
+    "min": 6,
+    "rain": 0,
+    "code": 3
+  },
+  "date": "2027-01-02",
+  "date_he": "יום שבת, 2 בינואר 2027",
+  "number": 15
+}

@@ -640,5 +640,53 @@
   "phrase": "reverse course",
   "meaning_he": "לשנות כיוון ולחזור בו מהחלטה קודמת",
   "example": "After the customer complaints, management decided to reverse course and restore the old pricing."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "backlog",
+  "meaning_he": "רשימת משימות או פרויקטים שנצברו וממתינים לטיפול",
+  "example": "Our backlog has grown to 60 tickets, so we need to prioritise before the sprint starts."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "came out of stealth",
+  "meaning_he": "יצאה ממצב חשאי וחשפה לראשונה את המוצר או החברה לציבור",
+  "example": "The startup came out of stealth last week with a tool for forecasting demand."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "in production",
+  "meaning_he": "פועל בסביבה החיה, אצל משתמשים אמיתיים (ולא רק בבדיקות)",
+  "example": "We can't push this change in production until QA has signed it off."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "head start",
+  "meaning_he": "יתרון התחלתי, זה שהתחיל קודם ולכן מקדים את המתחרים",
+  "example": "Our early pilot gave us a head start over competitors in this segment."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "budget caps",
+  "meaning_he": "תקרות תקציב, מגבלה על הסכום שמותר להוציא",
+  "example": "Finance has introduced budget caps on cloud spending for each team."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "caught flat-footed",
+  "meaning_he": "נתפס לא מוכן, הופתע",
+  "example": "The sudden change in regulation caught us flat-footed, and we had to rework the plan."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "product-market fit",
+  "meaning_he": "התאמת מוצר לשוק, מצב שבו יש ביקוש אמיתי למוצר",
+  "example": "Before we hire more sales staff, we should confirm we have product-market fit."
+ },
+ {
+  "date": "2027-01-02",
+  "phrase": "sticker price",
+  "meaning_he": "מחיר מחירון, המחיר המלא לפני הנחות",
+  "example": "No enterprise client pays the sticker price, so let's prepare a discount range."
  }
 ]
